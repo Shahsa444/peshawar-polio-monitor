@@ -1899,10 +1899,13 @@ async function dermBuild(E, ee) {
           re.get(H.uc) || re.set(H.uc, { t: H.tehsil, n: 0, m: 0 }).get(H.uc);
         te.n++, (te.m += H.v.a1 + H.v.a2 - H.v.a1c - H.v.a2c);
       }
-      for (const [H, te] of [...R].sort((le, Te) =>
-        (le[1] + le[0]).localeCompare(Te[1] + Te[0]),
-      ))
-        re.has(H) || xe.push([te, H, h]);
+      {
+        // Same UC list and same ICM day set as the ICM map, so the table and the map agree.
+        const ok = new Set(ie.map((r) => ucKey(r)));
+        for (const u of D.U)
+          u.district === d && !ok.has(d + "|" + u.name) && xe.push([u.tehsil, u.name, h]);
+        xe.sort((le, Te) => (le[0] + le[1]).localeCompare(Te[0] + Te[1]));
+      }
       for (const [H, te] of [...re].sort((le, Te) =>
         (le[1].t + le[0]).localeCompare(Te[1].t + Te[0]),
       ))
