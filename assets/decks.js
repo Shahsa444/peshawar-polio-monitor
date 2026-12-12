@@ -1955,16 +1955,6 @@ async function dermBuild(E, ee) {
         0.9,
         0.21,
       );
-      const sl2 = de(`Combined total against ${PAIR[0]} only ${V}`, "Combined");
-      M(
-        sl2,
-        [
-          ["Key indicators", [row2("NEAP target", "neap"), row2("HH covered", "hhCov"), row2("HH coverage % of NEAP target", "hhcovPct", pctT, true), row2("Same-day coverage %", "dailyPct", pctT), row2("Total still missed", "still", numT, true)]],
-        ],
-        cols2,
-        1.0,
-        0.36,
-      );
       const icmRaw = (c) => {
           const o = Object.fromEntries(ICM_F.map((f) => [f, 0]));
           for (const r of dermIcm(d, c, dermIcmSet(L, A))) {
