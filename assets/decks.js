@@ -549,10 +549,30 @@ async function dermBuild(E, ee) {
       text: W == null ? "" : String(W),
       options: { align: "center", valign: "middle", ...I },
     }),
-    M = (W, I, N, j = 0.95, he = 0.3) => {
-      const ye = [
-        [u("Category"), u("Indicator"), ...N.map((se) => u(campUp(se)))],
-      ];
+    M = (W, I, N, j = 0.95, he = 0.3, HX = null) => {
+      const hc = (t, o = {}) => {
+          const c = u(t);
+          c.options = { ...c.options, ...o };
+          return c;
+        },
+        ye =
+          HX && HX.grp
+            ? [
+                [
+                  hc("Category", { rowspan: 2 }),
+                  hc("Indicator", { rowspan: 2 }),
+                  ...HX.heads.slice(0, -3).map((h) => hc(h, { rowspan: 2 })),
+                  hc(HX.grp, { colspan: 3 }),
+                ],
+                HX.heads.slice(-3).map((h) => hc(h)),
+              ]
+            : [
+                [
+                  u("Category"),
+                  u("Indicator"),
+                  ...(HX && HX.heads ? HX.heads : N.map((se) => campUp(se))).map((h) => u(h)),
+                ],
+              ];
       for (const [se, fe] of I)
         fe.forEach(([Y, v, B], ue) => {
           const ge = [];
@@ -582,11 +602,13 @@ async function dermBuild(E, ee) {
         x: 0.45,
         y: j,
         w: 9.1,
-        colW: [1.7, 3, ...N.map(() => 4.4 / N.length)],
+        colW: HX
+          ? [1.6, 2.4, ...N.map(() => 5.1 / N.length)]
+          : [1.7, 3, ...N.map(() => 4.4 / N.length)],
         fontFace: G,
         fontSize: 10.5,
         color: n.ink,
-        rowH: he,
+        rowH: HX ? Math.min(he, he > 0.3 ? 0.36 : 0.25) : he,
         border: { type: "solid", pt: 0.6, color: n.grid },
         autoPage: !1,
       });
@@ -783,6 +805,47 @@ async function dermBuild(E, ee) {
     await new Promise((W) => setTimeout(W, 0)),
     E.cov)
   ) {
+    const cxPX = ["NID December 2026", "Ext. Age - NID Dec 2026"],
+      cxOn =
+        (z === cxPX[0] || z === cxPX[1]) &&
+        ["KHYBER", "PESHAWAR"].includes(d) &&
+        cxPX.every((c) => D.covCamps.includes(c) && dermDays(d, c).length > 0),
+      cxPrev = cxOn
+        ? dermPrevCamps(d, cxPX[0], D.covCamps).filter((c) => !cxPX.includes(c))
+        : [],
+      cxZero = () => covM(Object.fromEntries(COV_F.map((f) => [f, 0]))),
+      cxSum = (mode, day) => {
+        const s = Object.fromEntries(COV_F.map((f) => [f, 0]));
+        for (const c of cxPX) {
+          const set = Se(c, mode, day);
+          for (const r of D.cov)
+            if (r.camp === c && r.district === d && (!set || set.has(r.day)))
+              for (const f of COV_F) s[f] += r.v[f] || 0;
+        }
+        return s;
+      },
+      cxCols = (mode, day) =>
+        cxOn
+          ? [
+              ...cxPrev.map((c) => me(Se(c, mode, day), c) || cxZero()),
+              me(Se(cxPX[0], mode, day), cxPX[0]) || cxZero(),
+              me(Se(cxPX[1], mode, day), cxPX[1]) || cxZero(),
+              covM(cxSum(mode, day)),
+            ]
+          : w.map((c) => me(Se(c, mode, day), c) || cxZero()),
+      cxHX = cxOn
+        ? {
+            heads: [
+              ...cxPrev.map(campUp),
+              campUp(cxPX[0]),
+              campUp(cxPX[1]),
+              "NID Dec & Ext Combined Total",
+            ],
+            grp: "DECEMBER 2026",
+          }
+        : null,
+      cxWN = cxOn ? cxHX.heads : w,
+      g = cxCols(L, A);
     const W = (v) => [
         ["Daily Target (HH)", k(v, (B) => B.tsTarget)],
         ["Total coverage (HH)", k(v, (B) => B.hhCov)],
@@ -811,16 +874,16 @@ async function dermBuild(E, ee) {
         ["Total Still Missed", k(v, (B) => B.stillNA + B.stillRef), 1],
       ];
     let j = de(
-      `Summary of HH coverage ${V} - comparison with last ${w.length - 1} campaigns`,
+      `Summary of HH coverage ${V} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
       "Coverages",
     );
     if (
-      (M(j, [["HH Coverage", W(g)]], w, 0.95, 0.44),
+      (M(j, [["HH Coverage", W(g)]], cxWN, 0.95, 0.44, cxHX),
       (j = de(
-        `Summary of other coverages ${V} - comparison with last ${w.length - 1} campaigns`,
+        `Summary of other coverages ${V} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
         "Coverages",
       )),
-      M(j, [["Other Coverages", I(g)]], w, 1.1, 0.5),
+      M(j, [["Other Coverages", I(g)]], cxWN, 1.1, 0.5, cxHX),
       j.addText(
         "Note: MMP coverage is not included in total coverage (Admin)",
         {
@@ -835,19 +898,15 @@ async function dermBuild(E, ee) {
         },
       ),
       (j = de(
-        `Summary of Rec, Cov and Missed ${V} - comparison with last ${w.length - 1} campaigns`,
+        `Summary of Rec, Cov and Missed ${V} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
         "Coverages",
       )),
-      M(j, [["Rec, Cov and Missed", N(g)]], w, 1.05, 0.5),
+      M(j, [["Rec, Cov and Missed", N(g)]], cxWN, 1.05, 0.5, cxHX),
       L === "upto" && A > 1)
     ) {
-      const v = w.map(
-        (B) =>
-          me(Se(B, "only", A), B) ||
-          covM(Object.fromEntries(COV_F.map((ue) => [ue, 0]))),
-      );
+      const v = cxCols("only", A);
       (j = de(
-        `Summary of HH and other coverages Day-${A} - comparison with last ${w.length - 1} campaigns`,
+        `Summary of HH and other coverages Day-${A} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
         "Coverages",
       )),
         M(
@@ -856,18 +915,19 @@ async function dermBuild(E, ee) {
             ["HH Coverage", W(v)],
             ["Other Coverages", I(v)],
           ],
-          w,
+          cxWN,
           0.85,
           0.29,
+          cxHX,
         ),
         (j = de(
-          `Summary of Rec, Cov and Missed Day-${A} - comparison with last ${w.length - 1} campaigns`,
+          `Summary of Rec, Cov and Missed Day-${A} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
           "Coverages",
         )),
-        M(j, [["Rec, Cov and Missed", N(v)]], w, 1.05, 0.5);
+        M(j, [["Rec, Cov and Missed", N(v)]], cxWN, 1.05, 0.5, cxHX);
     }
     (j = de(
-      `Summary of missed children ${V} - comparison with last ${w.length - 1} campaigns`,
+      `Summary of missed children ${V} - comparison with last ${cxOn ? cxPrev.length : w.length - 1} campaigns`,
       "Missed children",
     )),
       M(
@@ -919,9 +979,10 @@ async function dermBuild(E, ee) {
             ],
           ],
         ],
-        w,
+        cxWN,
         0.85,
         0.268,
+        cxHX,
       );
     const he = w.at(-1),
       ye = [...dermCov(d, he, Se(he, L, A), ucKey)].map(([v, B]) => ({
@@ -1429,15 +1490,29 @@ async function dermBuild(E, ee) {
           )
           .map((h) => h.uc),
       ),
-      ye = I.map((h) => j(dermIcm(d, h, W))),
-      se = I.map((h) => j(dermIcm(d, h, W, (C) => he.has(C.uc)))),
-      fe = I.map(campUp).join(" & ");
+      icPX = ["NID December 2026", "Ext. Age - NID Dec 2026"],
+      icOn =
+        (Q === icPX[0] || Q === icPX[1]) &&
+        ["KHYBER", "PESHAWAR"].includes(d) &&
+        icPX.every((c) => D.icmCamps.includes(c)),
+      icPrev = icOn ? dermPrevCamps(d, icPX[0], D.icmCamps).filter((c) => !icPX.includes(c)) : [],
+      icCols = icOn ? [...icPrev, icPX[0], icPX[1], "COMB"] : I,
+      icRows = (h, flt) =>
+        h === "COMB"
+          ? [...dermIcm(d, icPX[0], W, flt), ...dermIcm(d, icPX[1], W, flt)]
+          : dermIcm(d, h, W, flt),
+      icLab = (h) => (h === "COMB" ? "NID Dec & Ext Combined" : campUp(h)),
+      icHX = icOn ? { heads: icCols.map(icLab), grp: "DECEMBER 2026" } : null,
+      icSIAs = icOn ? icPrev.length + 2 : I.length,
+      ye = icCols.map((h) => j(icRows(h))),
+      se = icCols.map((h) => j(icRows(h, (C) => he.has(C.uc)))),
+      fe = icCols.map(icLab).join(" & ");
     X(
       "ICM Cluster Data Analysis",
       `${N.replace("Day-", "Day ")} - ${campUp(Q)}`,
     );
     let Y = de(
-      `ICM by Recall and Finger-marking in Last ${I.length} SIAs (${N})`,
+      `ICM by Recall and Finger-marking in Last ${icSIAs} SIAs (${N})`,
       "ICM",
     );
     Y.addChart(
@@ -1445,12 +1520,12 @@ async function dermBuild(E, ee) {
       [
         {
           name: "ICM By Recall",
-          labels: I.map(campUp),
+          labels: icCols.map(icLab),
           values: ye.map((h) => h.recallPct || 0),
         },
         {
           name: "ICM By F.M",
-          labels: I.map(campUp),
+          labels: icCols.map(icLab),
           values: ye.map((h) => h.seenPct || 0),
         },
       ],
@@ -1520,11 +1595,11 @@ async function dermBuild(E, ee) {
         bold: !0,
         color: n.mute,
       }),
-      M(Y, v(ye), I, 1, 0.285),
+      M(Y, v(ye), icCols, 1, 0.285, icHX),
       he.size &&
         se.some((h) => h.clusters) &&
         ((Y = de(
-          `Summary of ICM for ${he.size} Tier-1 (priority) UCs - last ${I.length} SIAs`,
+          `Summary of ICM for ${he.size} Tier-1 (priority) UCs - last ${icSIAs} SIAs`,
           "ICM",
         )),
         Y.addText(`ICM performance - ${N} \xB7 ${fe}`, {
@@ -1537,7 +1612,7 @@ async function dermBuild(E, ee) {
           bold: !0,
           color: n.mute,
         }),
-        M(Y, v(se), I, 1, 0.285));
+        M(Y, v(se), icCols, 1, 0.285, icHX));
     const B = (h) => {
       const C = (R, ie) => pctT(div(ie(R), R.missed));
       return [
@@ -1583,12 +1658,12 @@ async function dermBuild(E, ee) {
         bold: !0,
         color: n.mute,
       }),
-      M(Y, B(ye), I, 1.05, 0.38),
+      M(Y, B(ye), icCols, 1.05, 0.38, icHX),
       (Y = de(
-        `ICM vaccinated and reasons of missed children by recall in last ${I.length} SIAs (${N})`,
+        `ICM vaccinated and reasons of missed children by recall in last ${icSIAs} SIAs (${N})`,
         "ICM",
       ));
-    const ue = I.map(campUp);
+    const ue = icCols.map(icLab);
     Y.addChart(
       oe.ChartType.bar,
       [
@@ -1615,21 +1690,21 @@ async function dermBuild(E, ee) {
       },
     );
     const ge = [
-      ...new Set(I.flatMap((h) => dermIcm(d, h, W).map((C) => C.tehsil))),
+      ...new Set((icOn ? [...icPrev, ...icPX] : I).flatMap((h) => dermIcm(d, h, W).map((C) => C.tehsil))),
     ]
       .filter(Boolean)
       .sort();
     (Y = de(
-      `ICM recall coverage by tehsil in last ${I.length} SIAs (${N})`,
+      `ICM recall coverage by tehsil in last ${icSIAs} SIAs (${N})`,
       "ICM",
     )),
       Y.addChart(
         oe.ChartType.bar,
-        I.map((h) => ({
-          name: campUp(h),
+        icCols.map((h) => ({
+          name: icLab(h),
           labels: ge.map(tc),
           values: ge.map(
-            (C) => j(dermIcm(d, h, W, (R) => R.tehsil === C)).recallPct || 0,
+            (C) => j(icRows(h, (R) => R.tehsil === C)).recallPct || 0,
           ),
         })),
         {
