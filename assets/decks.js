@@ -1914,6 +1914,85 @@ async function dermBuild(E, ee) {
     Le("UCs with zero ICM clusters", xe),
       Le("UCs where ICM found no missed children", Ne);
   }
+  // TEMPORARY (December 2026 only): Khyber and Peshawar run two age groups in this campaign.
+  // Adds three combined slides: all indicators for NID Dec + Ext., combined total against NID Dec alone, and ICM + coverage.
+  // Other districts and other campaigns are not touched.
+  {
+    const PAIR = ["NID December 2026", "Ext. Age - NID Dec 2026"];
+    if (
+      ["KHYBER", "PESHAWAR"].includes(d) &&
+      PAIR.includes(z) &&
+      PAIR.every((c) => D.covCamps.includes(c) && dermDays(d, c).length)
+    ) {
+      ee("Combined totals (both age groups)…"), await new Promise((W) => setTimeout(W, 0));
+      const rawOf = (c) => {
+          const s = Object.fromEntries(COV_F.map((f) => [f, 0])),
+            set = Se(c, L, A);
+          for (const r of D.cov)
+            if (r.camp === c && r.district === d && (!set || set.has(r.day)))
+              for (const f of COV_F) s[f] += r.v[f] || 0;
+          return s;
+        },
+        rA = rawOf(PAIR[0]),
+        rB = rawOf(PAIR[1]),
+        rT = Object.fromEntries(COV_F.map((f) => [f, rA[f] + rB[f]])),
+        cA = covM(rA),
+        cB = covM(rB),
+        cT = covM(rT),
+        row3 = (lab, key, fmt = numT, bold = false) => [lab, [fmt(cA[key]), fmt(cB[key]), fmt(cT[key])], bold],
+        row2 = (lab, key, fmt = numT, bold = false) => [lab, [fmt(cA[key]), fmt(cT[key])], bold],
+        cols3 = [PAIR[0], PAIR[1], "Both age groups combined"],
+        cols2 = [PAIR[0], "Both age groups combined"];
+      const sl1 = de(`Combined totals ${V} — all indicators, both age groups`, "Combined");
+      M(
+        sl1,
+        [
+          ["HH coverage", [row3("NEAP target", "neap"), row3("Daily micro-plan target", "hhmp"), row3("HH covered", "hhCov"), row3("HH coverage % of NEAP target", "hhcovPct", pctT, true), row3("Same-day coverage %", "dailyPct", pctT)]],
+          ["Other coverages", [row3("Vaccinated in streets", "outhh"), row3("Vaccinated at transit points", "transit"), row3("Vaccinated at fixed centers", "fix"), row3("School", "school"), row3("Guests", "guest")]],
+          ["Missed children", [row3("Recorded NA", "recna"), row3("Covered NA", "covna"), row3("Still NA", "stillNA"), row3("Recorded refusals", "recref"), row3("Covered refusals", "covref"), row3("Still refusals", "stillRef"), row3("Recorded leftover", "reclo"), row3("Still leftover", "stillLO"), row3("Total still missed", "still", numT, true)]],
+        ],
+        cols3,
+        0.9,
+        0.21,
+      );
+      const sl2 = de(`Combined total against ${PAIR[0]} only ${V}`, "Combined");
+      M(
+        sl2,
+        [
+          ["Key indicators", [row2("NEAP target", "neap"), row2("HH covered", "hhCov"), row2("HH coverage % of NEAP target", "hhcovPct", pctT, true), row2("Same-day coverage %", "dailyPct", pctT), row2("Total still missed", "still", numT, true)]],
+        ],
+        cols2,
+        1.0,
+        0.36,
+      );
+      const icmRaw = (c) => {
+          const o = Object.fromEntries(ICM_F.map((f) => [f, 0]));
+          for (const r of dermIcm(d, c, dermIcmSet(L, A))) {
+            o.clusters++;
+            for (const f of ICM_F) f !== "clusters" && (o[f] += r.v[f]);
+          }
+          return o;
+        },
+        iA = icmRaw(PAIR[0]),
+        iB = icmRaw(PAIR[1]),
+        iT = Object.fromEntries(ICM_F.map((f) => [f, iA[f] + iB[f]])),
+        mA = icmM(iA),
+        mB = icmM(iB),
+        mT = icmM(iT),
+        irow = (lab, key, fmt = numT, bold = false) => [lab, [fmt(mA[key]), fmt(mB[key]), fmt(mT[key])], bold];
+      const sl3 = de(`ICM and coverage combined ${V} — both age groups`, "Combined");
+      M(
+        sl3,
+        [
+          ["Coverage", [row3("HH covered", "hhCov"), row3("HH coverage % of NEAP target", "hhcovPct", pctT, true), row3("Total still missed", "still", numT, true)]],
+          ["ICM (recall check)", [irow("Clusters", "clusters"), irow("Children checked at ICM", "children"), irow("Vaccinated at ICM", "vaccinated"), irow("ICM recall %", "recallPct", pctT, true), irow("Missed at ICM", "missed")]],
+        ],
+        cols3,
+        0.95,
+        0.3,
+      );
+    }
+  }
   if (E.tuc && dermDays(d, z).length) {
     ee("Tehsil and UC comparison…"), await new Promise((W) => setTimeout(W, 0));
     X("Tehsil and UC comparison", `${V} \u00b7 ${campUp(z)}`);
