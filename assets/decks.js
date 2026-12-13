@@ -2327,6 +2327,33 @@ async function dermBuild(E, ee) {
       );
       ftxt(s, "Children still missed for the selected days, by reason. Leftovers = security, boycott and other leftovers.");
     }
+    // Leftover reasons (security, boycott, snow bound, other, postponed): one series per reason that has data.
+    const LO_R = [
+        ["bycots", "Boycott"],
+        ["security_na", "Security: not available"],
+        ["security_aval_noteam", "Security: available, no team"],
+        ["security_other", "Security: other"],
+        ["snow_bound", "Snow bound"],
+        ["other", "Other"],
+        ["postpone", "Postponed"],
+      ],
+      LO_C = ["C00000", "F4B183", "FFD966", "A9D18E", "9DC3E6", "7F7F7F", "7030A0"],
+      loMaps = Object.fromEntries(LO_R.map(([f]) => [f, vmap(sp.cons, "cov", "sl_" + f)])),
+      loUse = LO_R.filter(([f]) => [...loMaps[f].values()].some((v) => (v || 0) > 0)),
+      loColsUse = loUse.map(([f]) => LO_C[LO_R.findIndex((x) => x[0] === f)]);
+    if (loUse.length) {
+      const s = de(`Leftover children still missed by reason — tehsil · ${tillLab} · ${campUp(z)}`, "TEH");
+      bars(
+        s,
+        loUse.map(([f, name]) => ({
+          name,
+          labels: tehRows.map((r) => r.name),
+          values: tehRows.map((r) => cell(sp.cons, r.lv, "cov", r.k, "sl_" + f) || 0),
+        })),
+        { grouping: "stacked", colors: loColsUse, fmt: "#,##0" },
+      );
+      ftxt(s, "Leftover children still missed for the selected days, split by the reason recorded on the leftover form.");
+    }
     if (hasIcm) {
       const s = de(`ICM recall by tehsil — ${tillLab} · ${campUp(z)}`, "ICM");
       twoBar(
@@ -2393,13 +2420,39 @@ async function dermBuild(E, ee) {
       for (let q = 0; q < P.length; q++) {
         const part = P[q],
           s = de(pg(`Leftover children still missed by UC — ${tillLab} · ${campUp(z)}`, q, tot), "UC");
-        bars(s, [{ name: "Leftovers", labels: part.map((r) => `${r.name} · ${tc(r.t)}`), values: part.map((r) => r.v) }], {
-          colors: [RED],
-          fmt: "#,##0",
-          w: 6.0,
-        });
+        bars(
+          s,
+          loUse.length
+            ? loUse.map(([f, name]) => ({ name, labels: part.map((r) => `${r.name} · ${tc(r.t)}`), values: part.map((r) => loMaps[f].get(r.k) || 0) }))
+            : [{ name: "Leftovers", labels: part.map((r) => `${r.name} · ${tc(r.t)}`), values: part.map((r) => r.v) }],
+          {
+            colors: loUse.length ? loColsUse : [RED],
+            grouping: "stacked",
+            fmt: "#,##0",
+            w: 6.0,
+          },
+        );
         await addMap(s, lf, lfBand, [["Leftovers reported", "fail"], ["No leftovers", "pass"], ["No data", null]], numT);
         ftxt(s, "Leftovers = security, boycott and other leftovers still not vaccinated.");
+      }
+      if (loUse.length) {
+        const s = de(`Leftover children still missed by reason — ${tillLab} · ${campUp(z)}`, "UC");
+        const tot = (f) => ucRows.reduce((a, r) => a + (loMaps[f].get(r.k) || 0), 0),
+          all = loUse.reduce((a, [f]) => a + tot(f), 0),
+          hd = (t) => ({ text: t, options: { bold: true, color: "FFFFFF", fill: { color: n.head }, align: "center" } });
+        s.addTable(
+          [
+            [hd("Reason for leftover"), hd("Still missed"), hd("% of leftovers")],
+            ...loUse.map(([f, name]) => [name, numT(tot(f)), pctT(div(tot(f), all))]),
+            [
+              { text: "Total leftovers still missed", options: { bold: true } },
+              { text: numT(all), options: { bold: true } },
+              { text: "100%", options: { bold: true } },
+            ],
+          ],
+          { x: 0.45, y: 1.0, w: 9.1, colW: [5.1, 2.0, 2.0], fontFace: G, fontSize: 12, color: n.ink, rowH: 0.36, border: { type: "solid", pt: 0.5, color: n.grid }, autoPage: false },
+        );
+        ftxt(s, "Leftovers = security, boycott and other leftovers still not vaccinated, by the reason recorded on the leftover form.");
       }
     }
     if (hasIcm) {
