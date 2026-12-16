@@ -1195,15 +1195,68 @@ async function dermBuild(E, ee) {
       "Children still missed as a share of the NEAP target, UC by UC, for the same period.",
     );
   }
-  // Day 4 missed-children slides (supplied image pack) placed in the coverage section, shown only for Peshawar and Khyber on the NID Dec 2026 campaigns.
+  // Still-missed UC comparison slides for Peshawar and Khyber on the NID Dec 2026 campaigns, built from the same website data as the rest of the deck.
+  // One slide for 0-59 months (NID December 2026) and one for 60-120 months (Ext. Age Peshawar/Khyber Dec 26), each with three top-15 tables.
   if (["KHYBER", "PESHAWAR"].includes(d) && (z === "NID December 2026" || z === "Ext. Age Peshawar/Khyber Dec 26")) {
-    const d4 = ["day4/day4-1.jpg", "day4/day4-2.jpg", "day4/day4-3.jpg"];
-    for (const f of d4) {
-      const img = await dataURL("assets/" + f);
-      if (!img) continue;
-      const N = oe.addSlide();
-      N.addImage({ data: img, x: 0, y: 0, w: 10, h: 5.625 });
-      pe++;
+    for (const [p4camp, p4band] of [["NID December 2026", "0-59"], ["Ext. Age Peshawar/Khyber Dec 26", "60-120"]]) {
+      const p4rows = [...dermCov(d, p4camp, Se(p4camp, L, A), ucKey)].map(([p4k, p4m]) => ({
+        uc: p4k.split("|")[1],
+        m: p4m,
+      }));
+      const p4tot = p4rows.reduce((a, r) => a + r.m.stillNA + r.m.stillRef, 0);
+      if (!p4rows.length || p4tot <= 0) continue;
+      const p4top = (fn) =>
+        p4rows
+          .filter((r) => fn(r.m) > 0)
+          .sort((a, b) => fn(b.m) - fn(a.m))
+          .slice(0, 15);
+      const s4 = de(`${nf.format(p4tot)} total still missed children (${p4band})m remained unvaccinated on ${V}`, "Missed children");
+      s4.addText(p4camp, { x: 0.3, y: 0.62, w: 8.3, h: 0.25, fontFace: G, fontSize: 9, italic: !0, color: n.mute });
+      const p4tbl = (x, head, sub, rows, c2, c3) => {
+        s4.addText(
+          [
+            { text: head, options: { bold: !0, breakLine: !0, fontSize: 11 } },
+            { text: sub, options: { italic: !0, fontSize: 8, color: n.mute } },
+          ],
+          { x, y: 0.92, w: 3.05, h: 0.5, fontFace: G, color: n.ink },
+        );
+        s4.addTable(
+          [
+            [u("UC", n.red), u(c2, n.red), u(c3, n.red)],
+            ...rows.map((r) => [e(r.uc, { align: "left" }), e(r.v2, { bold: !0 }), e(r.v3)]),
+          ],
+          {
+            x,
+            y: 1.45,
+            w: 3.05,
+            colW: [1.35, 0.9, 0.8],
+            fontFace: G,
+            fontSize: 8,
+            rowH: 0.22,
+            border: { type: "solid", pt: 0.5, color: "9E9E9E" },
+            autoPage: !1,
+          },
+        );
+      };
+      const p4missed = p4top((m) => m.stillNA + m.stillRef).map((r) => ({
+        uc: r.uc,
+        v2: nf.format(r.m.stillNA + r.m.stillRef),
+        v3: pctT(div(r.m.stillNA + r.m.stillRef, r.m.tsTarget)),
+      }));
+      const p4na = p4top((m) => m.stillNA).map((r) => ({
+        uc: r.uc,
+        v2: nf.format(r.m.stillNA),
+        v3: pctT(div(r.m.covna, r.m.recna)),
+      }));
+      const p4ref = p4top((m) => m.stillRef).map((r) => ({
+        uc: r.uc,
+        v2: nf.format(r.m.stillRef),
+        v3: pctT(div(r.m.covref, r.m.recref)),
+      }));
+      p4tbl(0.3, `Highest Still Missed Children (${p4band} months)`, "Still missed and % of microplan HH", p4missed, "Still missed", "% of HH");
+      p4tbl(3.5, `Highest Still NA Children (${p4band} months)`, "Still NA and SD NA% (covered NA / recorded NA)", p4na, "Still NA", "SD NA%");
+      p4tbl(6.7, `Highest Still Refusals Children (${p4band} months)`, "Still refusals and SD Ref% (covered ref / recorded ref)", p4ref, "Still Ref", "SD Ref%");
+      s4.addText(`Source: IDIMIS as of ${T}`, { x: 0.3, y: 5.3, w: 6, h: 0.22, fontFace: G, fontSize: 7.5, italic: !0, color: n.mute });
     }
   }
   if (E.mon) {
