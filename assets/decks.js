@@ -1195,6 +1195,17 @@ async function dermBuild(E, ee) {
       "Children still missed as a share of the NEAP target, UC by UC, for the same period.",
     );
   }
+  // Day 4 missed-children slides (supplied image pack) placed in the coverage section, shown only for Peshawar and Khyber on the NID Dec 2026 campaigns.
+  if (["KHYBER", "PESHAWAR"].includes(d) && (z === "NID December 2026" || z === "Ext. Age Peshawar/Khyber Dec 26")) {
+    const d4 = ["day4/day4-1.jpg", "day4/day4-2.jpg", "day4/day4-3.jpg"];
+    for (const f of d4) {
+      const img = await dataURL("assets/" + f);
+      if (!img) continue;
+      const N = oe.addSlide();
+      N.addImage({ data: img, x: 0, y: 0, w: 10, h: 5.625 });
+      pe++;
+    }
+  }
   if (E.mon) {
     ee("Team and AIC monitoring…");
     await new Promise((W) => setTimeout(W, 0));
@@ -2532,17 +2543,6 @@ async function dermBuild(E, ee) {
       }
     }
     // Section divider placed before the comparative slides.
-  }
-  // Day 4 missed-children slides (supplied image pack), shown only for Peshawar and Khyber on the NID Dec 2026 campaigns.
-  if (["KHYBER", "PESHAWAR"].includes(d) && (z === "NID December 2026" || z === "Ext. Age Peshawar/Khyber Dec 26")) {
-    const d4 = ["day4/day4-1.jpg", "day4/day4-2.jpg", "day4/day4-3.jpg"];
-    for (const f of d4) {
-      const img = await dataURL("assets/" + f);
-      if (!img) continue;
-      const N = oe.addSlide();
-      N.addImage({ data: img, x: 0, y: 0, w: 10, h: 5.625 });
-      pe++;
-    }
   }
   ee("Saving the file\u2026");
   const Ue = `ERM ${tc(d)} ${V.replace("'", "")} ${z}.pptx`.replace(
