@@ -805,7 +805,7 @@ async function dermBuild(E, ee) {
     await new Promise((W) => setTimeout(W, 0)),
     E.cov)
   ) {
-    const cxPX = ["NID December 2026", "Ext. Age - NID Dec 2026"],
+    const cxPX = ["NID December 2026", "Ext. Age Peshawar/Khyber Dec 26"],
       cxOn =
         (z === cxPX[0] || z === cxPX[1]) &&
         ["KHYBER", "PESHAWAR"].includes(d) &&
@@ -1490,7 +1490,7 @@ async function dermBuild(E, ee) {
           )
           .map((h) => h.uc),
       ),
-      icPX = ["NID December 2026", "Ext. Age - NID Dec 2026"],
+      icPX = ["NID December 2026", "Ext. Age Peshawar/Khyber Dec 26"],
       icOn =
         (Q === icPX[0] || Q === icPX[1]) &&
         ["KHYBER", "PESHAWAR"].includes(d) &&
@@ -1993,7 +1993,7 @@ async function dermBuild(E, ee) {
   // Adds three combined slides: all indicators for NID Dec + Ext., combined total against NID Dec alone, and ICM + coverage.
   // Other districts and other campaigns are not touched.
   {
-    const PAIR = ["NID December 2026", "Ext. Age - NID Dec 2026"];
+    const PAIR = ["NID December 2026", "Ext. Age Peshawar/Khyber Dec 26"];
     if (
       ["KHYBER", "PESHAWAR"].includes(d) &&
       PAIR.includes(z) &&
