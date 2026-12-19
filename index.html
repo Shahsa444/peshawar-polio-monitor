@@ -183,10 +183,11 @@ const LOADERS={async cov(){const TGTTXT=await optData("data/targets.csv"),t=pars
     <div class="card"><div class="card-h"><div><h3>Top 12 UCs by shortfall, HH planned vs visited</h3><p>${esc(d)} \xB7 most negative first</p></div></div><div class="tw" id="rk3"></div></div>
     <div class="card"><div class="card-h"><div><h3>Top 10 UCs: HH target vs coverage + still missed</h3><p>${esc(d)} \xB7 biggest gap either way</p></div></div><div class="tw" id="rk4"></div></div>
   </div>
-  ${footer(["hhcovPct","overallPct","sdc","msTar","msRec","mmpPct","score","wastage","zeroPct","lockedPct"])}`;const f=m=>t.filter(C=>fullRound(C,c)).map(C=>({label:C,v:h.get(C)?.[m],hl:C===c}));barsSVG($("#ch1"),f("overallPct"),IND.overallPct),barsSVG($("#ch2"),f("hhcovPct"),IND.hhcovPct),barsSVG($("#ch3"),f("sdc"),IND.sdc);const k=[...o].map(([m,C])=>({_k:m,...C})),H={k:"_k",t:"Union council",l:1,fn:m=>ucLabel(m._k)},A=(m,C,u)=>m.filter(b=>C(b)!=null&&isFinite(C(b))).sort((b,w)=>C(w)-C(b)).slice(0,u);$("#rk1").innerHTML=tableHTML([H,{k:"still"},{k:"stillNA"},{k:"stillRef"},{k:"msRec",bg:1},{k:"msTar",bg:1}],A(k,m=>m.still,10),{rank:1,onRow:1}),$("#rk2").innerHTML=tableHTML([H,{k:"sdc",bg:1},{k:"recna"},{k:"recref"},{k:"cd",t:"Covered same day"}],A(k.filter(m=>m.recna+m.recref>0),m=>-m.sdc,12),{rank:1,onRow:1}),$("#rk3").innerHTML=tableHTML([H,{k:"hhplan"},{k:"hhvisit"},{k:"diffHH"},{k:"zeroh"},{k:"locked"},{k:"zeroPct",bg:1},{k:"lockedPct",bg:1}],A(k.filter(m=>m.hhplan>0),m=>-m.diffHH,12),{rank:1,onRow:1}),$("#rk4").innerHTML=tableHTML([H,{k:"neap",t:"HH target"},{k:"covStill"},{k:"targetGap",t:"Difference",fn:c=>`<span class="${c.targetGap<0?"bad":""}">${nf.format(c.targetGap)}</span>`}],A(k.filter(m=>m.neap>0),m=>Math.abs(m.targetGap),10),{rank:1,onRow:1}),$$("#rk1,#rk2,#rk3,#rk4").forEach(m=>wireTable(m,null,pickUC)),$("#rank-camp").onchange=m=>{S.cov.rankCamp=m.target.value,render()},wireScoreCards(),wireZeroDose(),wireHeatStrip(),drawRadial($("#radial")),drawRiver($("#river"),l)}const COV_DEFAULT_PANELS=["hhcovPct","sdc","stillNA","stillRef","msTar","msRec","mmpPct","reg","mob"];const INTEL={layer:"score",uc:""};
+  ${footer(["hhcovPct","overallPct","sdc","msTar","msRec","mmpPct","score","wastage","zeroPct","lockedPct"])}`;const f=m=>t.filter(C=>fullRound(C,c)).map(C=>({label:C,v:h.get(C)?.[m],hl:C===c}));barsSVG($("#ch1"),f("overallPct"),IND.overallPct),barsSVG($("#ch2"),f("hhcovPct"),IND.hhcovPct),barsSVG($("#ch3"),f("sdc"),IND.sdc);const k=[...o].map(([m,C])=>({_k:m,...C})),H={k:"_k",t:"Union council",l:1,fn:m=>ucLabel(m._k)},A=(m,C,u)=>m.filter(b=>C(b)!=null&&isFinite(C(b))).sort((b,w)=>C(w)-C(b)).slice(0,u);$("#rk1").innerHTML=tableHTML([H,{k:"still"},{k:"stillNA"},{k:"stillRef"},{k:"msRec",bg:1},{k:"msTar",bg:1}],A(k,m=>m.still,10),{rank:1,onRow:1}),$("#rk2").innerHTML=tableHTML([H,{k:"sdc",bg:1},{k:"recna"},{k:"recref"},{k:"cd",t:"Covered same day"}],A(k.filter(m=>m.recna+m.recref>0),m=>-m.sdc,12),{rank:1,onRow:1}),$("#rk3").innerHTML=tableHTML([H,{k:"hhplan"},{k:"hhvisit"},{k:"diffHH"},{k:"zeroh"},{k:"locked"},{k:"zeroPct",bg:1},{k:"lockedPct",bg:1}],A(k.filter(m=>m.hhplan>0),m=>-m.diffHH,12),{rank:1,onRow:1}),$("#rk4").innerHTML=tableHTML([H,{k:"neap",t:"HH target"},{k:"covStill"},{k:"targetGap",t:"Difference",fn:c=>`<span class="${c.targetGap<0?"bad":""}">${nf.format(c.targetGap)}</span>`}],A(k.filter(m=>m.neap>0),m=>Math.abs(m.targetGap),10),{rank:1,onRow:1}),$$("#rk1,#rk2,#rk3,#rk4").forEach(m=>wireTable(m,null,pickUC)),$("#rank-camp").onchange=m=>{S.cov.rankCamp=m.target.value,render()},wireScoreCards(),wireZeroDose(),wireHeatStrip(),drawRadial($("#radial")),drawRiver($("#river"),l)}const COV_DEFAULT_PANELS=["hhcovPct","sdc","stillNA","stillRef","msTar","msRec","mmpPct","reg","mob"];const INTEL={layer:"score",uc:"",heat:!0};
 const INTEL_W={m:.25,z:.25,f:.2,i:.2,c:.1},INTEL_CAP={m:.05,z:.05,f:1,i:.5,c:.5};
 const intelCamps=()=>D.covCamps.filter(x=>!isSpecial(x)&&!/^ext\./i.test(x));
 const ipct=v=>v==null||!isFinite(v)?"\u2013":(v*100).toFixed(1)+"%";
+const inum=v=>v==null||!isFinite(v)?"\u2013":nf.format(Math.round(v));
 const icap=(v,m)=>v==null||!isFinite(v)?null:Math.max(0,Math.min(1,v/m));
 const icls=s=>s==null?"No data":s>=75?"Critical":s>=50?"High":s>=25?"Moderate":"Low";
 const icol=s=>s==null?"inherit":s>=75?"var(--fail)":s>=50?"#c2410c":s>=25?"#b45309":"var(--pass)";
@@ -216,6 +217,34 @@ function intelHist(){
 function intelLayers(){
   return{score:{k:"score",t:"Overall risk score (0\u2013100)",f:N},msTar:IND.msTar,hhcovPct:IND.hhcovPct,zdT:{k:"zdT",t:"Zero dose % of NEAP target",f:P},fnd:{k:"fnd",t:"ICM findings % of clusters",f:P},rep:{k:"rep",t:"Rounds with ICM findings (of last 3)",f:N}};
 }
+function intelDonut(parts){
+  const tot=parts.reduce((a,p)=>a+(p.v||0),0);
+  if(!tot)return'<p class="muted">No data for this round.</p>';
+  let a0=-Math.PI/2,paths="";
+  const R=54,r=34,cx=60,cy=60;
+  for(const p of parts){
+    if(!p.v)continue;
+    const a1=Math.min(a0+2*Math.PI*p.v/tot,a0+2*Math.PI-1e-4),large=a1-a0>Math.PI?1:0;
+    const P0=[cx+R*Math.cos(a0),cy+R*Math.sin(a0)],P1=[cx+R*Math.cos(a1),cy+R*Math.sin(a1)],Q1=[cx+r*Math.cos(a1),cy+r*Math.sin(a1)],Q0=[cx+r*Math.cos(a0),cy+r*Math.sin(a0)];
+    paths+=`<path d="M${P0} A${R} ${R} 0 ${large} 1 ${P1} L${Q1} A${r} ${r} 0 ${large} 0 ${Q0} Z" fill="${p.c}"/>`;
+    a0=a1;
+  }
+  const lg=parts.map(p=>`<div class="ilg"><i style="background:${p.c}"></i>${esc(p.l)} <b>${inum(p.v)}</b> <span class="muted">${ipct(p.v/tot)}</span></div>`).join("");
+  return`<div class="idonut"><svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Still-missed children by reason">${paths}<text x="60" y="65" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">${inum(tot)}</text></svg><div>${lg}</div></div>`;
+}
+function intelBars(rows){
+  const m=Math.max(1,...rows.map(r=>r.v||0));
+  return rows.map(r=>`<div class="ibar"><span>${esc(r.l)}</span><div class="ibt"><i style="width:${((r.v||0)/m*100).toFixed(1)}%;background:${r.c}"></i></div><b>${inum(r.v)}</b></div>`).join("");
+}
+function intelHeat(svg,pts){
+  const vb=(svg.match(/viewBox="([^"]+)"/)||[])[1];if(!vb||!pts.length)return svg;
+  const[x,y,w,h]=vb.split(" ").map(Number),rad=Math.max(w,h)/40,s=Math.cos(34*Math.PI/180);
+  let g=`<g class="iheat" opacity=".8"><defs><radialGradient id="iheatG"><stop offset="0" stop-color="#ef4444" stop-opacity=".65"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></radialGradient></defs>`;
+  for(const[lon,lat,wt]of pts){g+=`<circle cx="${(lon*s*100).toFixed(1)}" cy="${(-lat*100).toFixed(1)}" r="${(rad*(0.6+0.4*Math.min(wt,4)/4)).toFixed(1)}" fill="url(#iheatG)"/>`}
+  g+="</g>";
+  const i=svg.lastIndexOf("</svg>");
+  return i<0?svg:svg.slice(0,i)+g+svg.slice(i);
+}
 function pgCovIntel(r){
   const camp=S.cov.camp,H=intelHist(),cur=intelMetrics(camp),scope=new Set(scopeUCs().map(u=>u.key));
   const rounds=H.last.map(intelMetrics),nR=H.last.length;
@@ -225,12 +254,28 @@ function pgCovIntel(r){
     const rs=rounds.map(m=>m.get(k)).filter(Boolean);
     rows.push({...c,_k:k,name:k.split("|")[1],rep:rs.filter(x=>x.fnd!=null&&x.fnd>0).length,hot:nR>0&&rs.length===nR&&rs.every(x=>x.score!=null&&x.score>=50)});
   }
-  const sc=rows.filter(x=>x.score!=null),top=[...sc].sort((a,b)=>b.score-a.score);
-  const hi=sc.filter(x=>x.score>=50).length,cr=sc.filter(x=>x.score>=75).length,hot=top.filter(x=>x.hot);
+  const sc=rows.filter(x=>x.score!=null),top=[...sc].sort((a,b)=>b.score-a.score),hot=top.filter(x=>x.hot);
+  const hi=sc.filter(x=>x.score>=50).length;
+  const sum=k=>rows.reduce((a,x)=>a+(+x[k]||0),0);
+  const stillT=sum("still"),naT=sum("stillNA"),refT=sum("stillRef"),loT=sum("stillLO"),zdT=sum("zerod");
+  const icmR=icmRows({camp,geo:"noUC"}).filter(x=>scope.has(ucKey(x)));
+  let clus=0;const ch={ma:0,pc:0,ff:0,nt:0,tv:0},des={},bandN={"Under 500 m":0,"500 m \u2013 1 km":0,"1\u20132 km":0,"2 km and above":0},pts=[];
+  for(const x of icmR){
+    const v=x.v||{};
+    clus+=+v.clusters||0;
+    const ma=+v.ma||0,pc=+v.pc||0,ff=+v.ff||0,nt=+v.nt||0,f=ma+pc+ff;
+    ch.ma+=ma;ch.pc+=pc;ch.ff+=ff;ch.nt+=nt;ch.tv+=+v.tv||0;
+    des[x.designation]=(des[x.designation]||0)+1;
+    if(f>0||nt>0)if(isFinite(x.lat)&&isFinite(x.lon)&&x.lat&&x.lon)pts.push([x.lon,x.lat,f+nt]);
+    const sd=+x.sd;
+    if(f>0&&isFinite(sd)&&sd>0){const b=sd<500?"Under 500 m":sd<1000?"500 m \u2013 1 km":sd<2000?"1\u20132 km":"2 km and above";bandN[b]++}
+  }
+  const withF=rows.filter(x=>x.fnd!=null).length;
   const L=intelLayers();
   if(!L[INTEL.layer])INTEL.layer="score";
   const def=L[INTEL.layer],mp=new Map(rows.map(x=>[x._k,x]));
   const d=mapSVG(mp,def,{});
+  const mapSvg=INTEL.heat?intelHeat(d.svg,pts):d.svg;
   const cols=[{k:"name",t:"Union council",l:1},{k:"score",t:"Risk score",fn:c=>`<b style="color:${icol(c.score)}">${c.score}</b> <span class="muted">${icls(c.score)}</span>`},{k:"msTar",t:"Missed % of target",fn:c=>ipct(c.msTar)},{k:"zdT",t:"Zero dose % of target",fn:c=>ipct(c.zdT)},{k:"fnd",t:"ICM findings %",fn:c=>ipct(c.fnd)},{k:"hhcovPct",t:"HH coverage",fn:c=>ipct(c.hhcovPct)},{k:"rep",t:"Rounds with ICM findings",fn:c=>`${c.rep} of ${nR}`}];
   const hrows=hot.map(x=>({name:x.name,trail:H.last.map(cm=>intelMetrics(cm).get(x._k)?.score)}));
   const hcols=[{k:"name",t:"Union council",l:1},{k:"trail",t:"Risk score by round",fn:c=>c.trail.map(v=>v==null?"\u2013":v).join(" \u2192 ")}];
@@ -240,23 +285,40 @@ function pgCovIntel(r){
   const ccols=[{k:"camp",t:"Round",l:1,fn:c=>`<b>${esc(c.camp)}</b>`},{k:"score",t:"Risk score",fn:c=>c.score==null?"\u2013":`<b style="color:${icol(c.score)}">${c.score}</b> <span class="muted">${c.cls}</span>`},{k:"msTar",t:"Missed % of target",fn:c=>ipct(c.msTar)},{k:"zdT",t:"Zero dose % of target",fn:c=>ipct(c.zdT)},{k:"fnd",t:"ICM findings %",fn:c=>ipct(c.fnd)},{k:"hhcovPct",t:"HH coverage",fn:c=>ipct(c.hhcovPct)}];
   const lopts=Object.entries(L).map(([k,v])=>`<option value="${k}"${k===INTEL.layer?" selected":""}>${esc(v.t)}</option>`).join("");
   const histTxt=H.last.length?H.last.map(shortCamp).join(" \u2192 "):"No comparable rounds for this campaign";
+  const rank=top.slice(0,10).map((x,i)=>`<div class="irk"><span class="irn">${i+1}</span><span class="irname" title="${esc(x.name)}">${esc(x.name)}</span><div class="ibt"><i style="width:${x.score}%;background:${icol(x.score)}"></i></div><b style="color:${icol(x.score)}">${x.score}</b></div>`).join("")||'<p class="muted">No scored union councils.</p>';
+  const chips=[["Missed areas (ICM)",ch.ma],["Poorly covered areas",ch.pc],["Fake finger-marked",ch.ff],["Houses not visited (NT)",ch.nt],["Team visited, child missed (TVBMC)",ch.tv],["Zero dose recorded",zdT]].map(([l,v])=>`<span class="ichip"><b>${inum(v)}</b> ${esc(l)}</span>`).join("");
+  const desRows=Object.entries(des).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([l,v])=>({l:l||"Not stated",v,c:"#2563eb"}));
+  const bandRows=Object.entries(bandN).map(([l,v],i)=>({l,v,c:["#dc2626","#f59e0b","#2563eb","#64748b"][i]}));
+  const donut=intelDonut([{l:"Still NA",v:naT,c:"#2563eb"},{l:"Still refusals",v:refT,c:"#f59e0b"},{l:"Still leftover",v:loT,c:"#dc2626"}]);
   const tw=h=>`<div style="overflow-x:auto;max-width:100%">${h}</div>`;
-  r.innerHTML=`<div class="callout"><div><b>UC intelligence, built from the data already on this site.</b> Coverage, ICM monitoring and NEAP targets are combined into one risk score per union council. The weights and thresholds are proposed for discussion, not official programme standards. Ext. Age and special rounds are not used for hotspots.</div></div>
-  <div class="frow" style="justify-content:space-between">
+  const style=`<style>.igrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin:14px 0}.igrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}@media (max-width:900px){.igrid,.igrid3{grid-template-columns:1fr}}.irk{display:grid;grid-template-columns:22px minmax(0,1fr) 90px 34px;gap:8px;align-items:center;padding:5px 0;font-size:13px}.irn{opacity:.6}.irname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ibt{height:8px;border-radius:4px;background:rgba(127,127,127,.18);overflow:hidden}.ibt i{display:block;height:100%;border-radius:4px}.ibar{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr) 56px;gap:8px;align-items:center;padding:6px 0;font-size:13px}.ibar .ibt{height:12px}.ichips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.ichip{font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid rgba(127,127,127,.35)}.idonut{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.ilg{font-size:13px;margin:4px 0;display:flex;gap:6px;align-items:center}.ilg i{width:10px;height:10px;border-radius:3px;display:inline-block}</style>`;
+  r.innerHTML=`${style}<div class="callout"><div><b>UC intelligence, built from the data already on this site.</b> Coverage, ICM monitoring and NEAP targets are combined into one risk score per union council. The weights and thresholds are proposed for discussion, not official programme standards. Ext. Age and special rounds are not used for hotspots.</div></div>
+  <div class="frow" style="justify-content:space-between;align-items:flex-end">
     <div class="fld"><label for="intel-layer">Map layer</label><select id="intel-layer">${lopts}</select></div>
-    <div class="muted">${esc(scopeName())} \u00b7 ${esc(shortCamp(camp))} \u00b7 ICM findings available for ${rows.filter(x=>x.fnd!=null).length} of ${rows.length} UCs</div>
+    <label class="muted" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="intel-heat"${INTEL.heat?" checked":""}> Heat of ICM findings</label>
+    <div class="muted">${esc(scopeName())} \u00b7 ${esc(shortCamp(camp))} \u00b7 ICM data for ${withF} of ${rows.length} UCs</div>
   </div>
-  <div class="kband">${kpi({t:"UCs scored",f:N},sc.length)}${kpi({t:"High or critical UCs",f:N},hi)}${kpi({t:"Critical UCs",f:N},cr)}${kpi({t:"Hotspots (High in last 3 rounds)",f:N},hot.length)}</div>
-  <div class="card mp"><div class="mp-h"><h3>${esc(def.t)}</h3></div><div class="mwrap">${d.svg}</div><div class="legend">${d.legend}</div></div>
+  <div class="kband">${kpi({t:"UCs scored",f:N},sc.length)}${kpi({t:"High or critical UCs",f:N},hi)}${kpi({t:"Hotspots (High in last 3 rounds)",f:N},hot.length)}${kpi({t:"Still-missed children",f:N},stillT)}${kpi({t:"Zero-dose children",f:N},zdT)}${kpi({t:"ICM findings (MA + PC + fake finger)",f:N},ch.ma+ch.pc+ch.ff)}</div>
+  <div class="igrid">
+    <div class="card mp"><div class="mp-h"><h3>${esc(def.t)}${INTEL.heat?" \u00b7 heat of ICM findings":""}</h3></div><div class="mwrap">${mapSvg}</div><div class="legend">${d.legend}</div></div>
+    <div class="card"><div class="card-h"><div><h3>Ranking \u2014 highest risk</h3><p>Score 0\u2013100 \u00b7 top 10 \u00b7 ${esc(shortCamp(camp))}</p></div></div>${rank}
+      <div class="card-h" style="margin-top:16px"><div><h3>Predominant risk factors</h3><p>ICM findings and zero dose, this round</p></div></div><div class="ichips">${chips}</div></div>
+  </div>
+  <div class="igrid3">
+    <div class="card"><div class="card-h"><div><h3>Still-missed children by reason</h3><p>NA, refusals and leftovers, this round</p></div></div>${donut}</div>
+    <div class="card"><div class="card-h"><div><h3>ICM visits by designation</h3><p>Monitoring records, top 8</p></div></div>${intelBars(desRows)}</div>
+    <div class="card"><div class="card-h"><div><h3>ICM findings by distance to nearest cluster</h3><p>Records with a finding, by the distance field (metres)</p></div></div>${intelBars(bandRows)}</div>
+  </div>
   <div class="card lift"><div class="card-h"><div><h3>Highest-risk union councils</h3><p>Top 15 by overall risk score \u00b7 ${esc(shortCamp(camp))}</p></div></div>${tw(tableHTML(cols,top.slice(0,15),{rank:1}))}</div>
   <div class="card lift"><div class="card-h"><div><h3>Hotspots \u2014 High risk in every recent round</h3><p>${esc(histTxt)}</p></div></div>${hrows.length?tw(tableHTML(hcols,hrows,{rank:1})):'<p class="muted">No union council is High risk in all of the last three rounds.</p>'}</div>
   <div class="card lift"><div class="card-h"><div><h3>One union council across rounds</h3><p>How the score and its parts changed round by round</p></div><div class="fld"><label for="intel-uc">Union council</label><select id="intel-uc">${ucOpts}</select></div></div>${tw(tableHTML(ccols,crow,{}))}</div>
   <div class="card" style="padding:12px 16px"><details class="defs"><summary>How the risk score is calculated</summary><div class="defs-g">
     <div><b>Overall risk score (0\u2013100)</b><br>Weighted average of five indicators, each scaled to 0\u2013100 against a proposed cap: missed children 25% (cap 5% of NEAP target), zero dose 25% (cap 5% of target), ICM findings 20% (cap: all clusters with a missed area, poorly covered area or fake finger-mark), ICM recall gap 20% (cap 50%), coverage gap 10% (cap 50%). An indicator with no data is left out and the rest are re-weighted.<br><b>Bands (proposed):</b> Low under 25, Moderate 25\u201349, High 50\u201374, Critical 75 and above.</div>
     <div><b>Hotspot</b><br>High risk (score 50 or more) in each of the last three comparable rounds. Ext. Age and special rounds are not used.</div>
-    <div><b>Rounds with ICM findings</b><br>Number of the last three rounds in which the union council had at least one ICM finding.</div>
+    <div><b>Heat of ICM findings</b><br>Red glow on each ICM cluster location with a missed area, poorly covered area, fake finger-mark or no-team house. Brighter = more findings.</div>
   </div></details></div>`;
   const ls=$("#intel-layer",r);if(ls)ls.onchange=e=>{INTEL.layer=e.target.value;render()};
+  const hs=$("#intel-heat",r);if(hs)hs.onchange=e=>{INTEL.heat=e.target.checked;render()};
   const us=$("#intel-uc",r);if(us)us.onchange=e=>{INTEL.uc=e.target.value;render()};
   const card=$(".card.mp",r);if(card)bindMap(card,mp,def,{campLabel:shortCamp(camp),extra:["msTar","hhcovPct","zerod"]});
 }
