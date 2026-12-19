@@ -5549,7 +5549,7 @@ NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD1,1,Outbreak Districts,,,COMNet,2
 NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD2,1,Outbreak Districts,,,COMNet,227,26,2,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,55,,,,,,9,,,,,60,8,277,,,,,,,,,,3,,,187,,,496,497,,,,65,,,418,,,319,,
 NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD3,1,Outbreak Districts,,,COMNet,140,39,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,107,,,10,,,14,,,,23,50,4,177,,,,,,,,,,1,,,181,,,455,454,,,,72,,,635,,,349,,
 NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD4,1,Outbreak Districts,,,COMNet,101,48,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,,43,,,5,,,10,,,,9,73,11,191,,,,,,,,,,,,,166,,,418,420,,,,72,,,346,,,224,,
-NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD5,1,Outbreak Districts,,,COMNet,129,30,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,36,,,11,,,6,,,,19,50,9,174,,,,,,,,,,,,,149,,,416,416,,,,67,,,288,,,196,,
+NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CD5,1,Outbreak Districts,,,COMNet,129,30,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,36,,,11,,,6,,,,19,50,9,174,,,,,,,,,,1,,,149,,,416,416,,,,67,,,288,,,196,,
 NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CD1,1,Outbreak Districts,,,COMNet,363,58,13,,,,,,,,,,,,,,,,,,,,,,,,,33,,,,33,,,14,,,42,,,,8,120,40,514,2476,144,,,180,,,,,2,,,259,,,798,798,,,,133,,,751,,,601,,
 NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CD2,1,Outbreak Districts,,,COMNet,335,95,9,,,,,,,,,,,,,,,,,,,,,,,,,47,,,,50,,,1,,,45,,,,,165,27,509,,134,,,162,,,,,16,,,305,,,757,757,,,,117,,,789,,,622,,
 NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CD3,1,Outbreak Districts,,,COMNet,375,102,7,,,,,,,,,,,,,,,,,,,,,,,,,39,,,,69,,,12,,,32,,,,64,131,20,524,,167,,,180,,,,,5,,,245,,,726,726,,,,85,,,918,,,723,,
@@ -6357,8 +6357,8 @@ NID December 2026,KHYBER,BARA,MILWARD B,CD5,1,Risk Reduction,,,COMNet,757,51,,,,
 NID December 2026,KHYBER,BARA,NOGAZI BABA,CD1,1,Risk Reduction,,,COMNet,816,61,3,,,,,,,,,,,,,,,,,,,,,,,,,35,,,,,,,,,,50,,,,10,148,12,962,4599,113,,,108,,,,,14,,,88,,,549,549,,,,35,,,1220,,,1022,,
 NID December 2026,KHYBER,BARA,NOGAZI BABA,CD2,1,Risk Reduction,,,COMNet,821,69,,,,,,,,,,,,,,,,,,,,,,,,,,50,,,,,,,,,,48,,,,5,173,3,977,,108,,,102,,,,,17,,,58,,,541,537,,,,48,,,1263,,,1039,,
 NID December 2026,KHYBER,BARA,NOGAZI BABA,CD3,1,Risk Reduction,,,COMNet,746,63,1,,,,,,,,,,,,,,,,,,,,,,,,,31,,,,,,,,,,62,,,,,129,2,862,,100,,,86,,,,,10,,,89,,,520,520,,,,35,,,1152,,,920,,
-NID December 2026,KHYBER,BARA,NOGAZI BABA,CD4,1,Risk Reduction,,,COMNet,744,71,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,,,,,46,,,,10,129,13,875,,97,,,94,,,,,17,,,58,,,476,476,,,,36,,,1115,,,945,,
-NID December 2026,KHYBER,BARA,NOGAZI BABA,CD5,1,Risk Reduction,,,COMNet,758,77,,,,,,,,,,,,,,,,,,,,,,,,,,29,,,,,,,,,,34,,,,5,170,20,923,,82,,,90,,,,,7,,,51,,,467,467,,,,41,,,1230,,,948,,
+NID December 2026,KHYBER,BARA,NOGAZI BABA,CD4,1,Risk Reduction,,,COMNet,744,71,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,,,,,46,,,,10,129,13,875,,97,,,94,,,,,7,,,58,,,476,476,,,,36,,,1115,,,945,,
+NID December 2026,KHYBER,BARA,NOGAZI BABA,CD5,1,Risk Reduction,,,COMNet,758,77,,,,,,,,,,,,,,,,,,,,,,,,,,29,,,,,,,,,,34,,,,5,170,20,923,,82,,,90,,,,,8,,,51,,,467,467,,,,41,,,1230,,,948,,
 NID December 2026,KHYBER,BARA,SHALOBAR,CD1,1,Risk Reduction,,,COMNet,813,17,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,43,,,,7,114,13,939,4082,74,,,84,,,,,1,,,28,,,503,503,,,,25,,,1120,,,929,,
 NID December 2026,KHYBER,BARA,SHALOBAR,CD2,1,Risk Reduction,,,COMNet,703,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,28,,,,,106,,800,,71,,,73,,,,,5,,,33,,,411,411,,,,25,,,960,,,786,,
 NID December 2026,KHYBER,BARA,SHALOBAR,CD3,1,Risk Reduction,,,COMNet,734,44,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,33,,,,9,102,11,835,,119,,,125,,,,,16,,,32,,,439,438,,,,15,,,1040,,,858,,
@@ -6745,7 +6745,7 @@ Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD1,1,Risk Reduction,,,CO
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD2,1,Risk Reduction,,,COMNet,878,65,1,,,,,,,,,,,,,,,,,,,,,,,,,29,,,,,,,,,,30,,,,29,118,1,937,,12,,,14,,,,,,,,88,,,616,616,,,,56,,,1340,,,1125,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD3,1,Risk Reduction,,,COMNet,802,134,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,15,,,20,,,,1541,213,1,991,,14,,,14,,,,,,,,64,,,606,606,,,,49,,,2930,,,2770,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD4,1,Risk Reduction,,,COMNet,784,100,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,6,,,30,,,,393,180,,926,,14,,,12,,,,,,,,84,,,625,624,,,,60,,,1670,,,1446,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD5,1,Risk Reduction,,,COMNet,697,129,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,180,187,11,868,,16,,,16,,,,,,,,75,,,656,655,,,,89,,,1360,,,1141,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CD5,1,Risk Reduction,,,COMNet,697,19,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,180,60,3,868,,16,,,16,,,,,,,,75,,,656,655,,,,89,,,1360,,,1141,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CD1,1,Risk Reduction,,,COMNet,633,169,2,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,,12,,,,1003,457,4,1080,4978,23,,,23,,,,,,,,76,,,719,719,,,,68,,,2520,,,1958,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CD2,1,Risk Reduction,,,COMNet,875,44,4,,,,,,,,,,,,,,,,,,,,,,,,,24,,,,,,,,,,29,,,,81,164,24,1018,,4,,,5,,,,,,,,54,,,642,642,,,,36,,,1242,,,1055,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CD3,1,Risk Reduction,,,COMNet,706,149,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,,,,,,,,12,,,,917,317,,995,,5,,,5,,,,,,,,54,,,640,640,,,,57,,,2188,,,1958,,
@@ -6903,7 +6903,7 @@ Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 2,CD4,1,Outbreak Distri
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 2,CD5,1,Outbreak Districts,,,COMNet,171,84,8,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,10,,,,,,7,,,,246,106,34,355,,,,,,,,,,,,,157,,,536,536,,,,71,,,588,,,429,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD1,1,Outbreak Districts,,,COMNet,83,13,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,69,,,4,,,6,,,,,35,20,135,796,,,,,,,,,,,,140,,,458,445,,,,13,,,350,,,223,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD2,1,Outbreak Districts,,,COMNet,136,24,5,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,92,,,7,,,12,,,,,42,16,180,,2,,,2,,,,,,,,229,,,433,433,,,,25,,,370,,,295,,
-Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD3,1,Outbreak Districts,,,COMNet,92,11,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,63,,,3,,,13,,,,,90,64,129,,6,,,6,,,,,,,,212,,,414,413,,,,34,,,253,,,200,,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD3,1,Outbreak Districts,,,COMNet,92,64,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,63,,,3,,,13,,,,,90,11,129,,6,,,6,,,,,,,,212,,,414,413,,,,34,,,307,,,243,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD4,1,Outbreak Districts,,,COMNet,61,79,2,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,73,,,19,,,8,,,,228,97,13,148,,5,,,5,,,,,,,,213,,,386,386,,,,32,,,407,,,347,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CD5,1,Outbreak Districts,,,COMNet,77,80,5,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,58,,,,,,4,,,,199,95,12,166,,3,,,5,,,,,,,,194,,,368,368,,,,34,,,518,,,407,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 4,CD1,1,Outbreak Districts,,,COMNet,369,25,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,42,,,,,,4,,,,,67,40,262,947,,,,,,,,,,,,136,,,494,496,,,,85,,,454,,,333,,
@@ -9589,7 +9589,7 @@ NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR A,CU1,1,Risk Reduction,,,COMNet
 NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR A,CU2,1,Risk Reduction,,,COMNet,,,,63,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,272,,,66,
 NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR B,CU1,1,Risk Reduction,,,COMNet,,,,67,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,263,,,71,
 NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR B,CU2,1,Risk Reduction,,,COMNet,,,,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,214,,,31,
-NID December 2026,KHYBER,LANDI KOTAL,TORA WELA,CU1,1,Risk Reduction,,,COMNet,,,,113,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,384,,,113,
+NID December 2026,KHYBER,LANDI KOTAL,TORA WELA,CU1,1,Risk Reduction,,,COMNet,,,,183,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,384,,,186,
 NID December 2026,KHYBER,LANDI KOTAL,TORKHAM,CU1,1,Risk Reduction,,,COMNet,,,,91,7,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,255,,,106,
 NID December 2026,KHYBER,LANDI KOTAL,TORKHAM,CU2,1,Risk Reduction,,,COMNet,,,,19,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,195,,,25,
 NID December 2026,MOHMAND,AMBAR,CHARGOLAI,CU1,2,Outbreak Districts,,,COMNet,,,,248,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,588,,,289,
@@ -9662,8 +9662,8 @@ NID December 2026,PESHAWAR,CITY,CANTT WARD 3,CU1,1,Outbreak Districts,,,COMNet,,
 NID December 2026,PESHAWAR,CITY,CANTT WARD 3,CU2,1,Outbreak Districts,,,COMNet,,,,25,2,7,,,,,,,,,,,,,,,,,,,,,,,,,,,44,,,5,,,3,,,208,,,,,,,,,,,,,,,,,407,,,,,,,,66,,,478,,,299,
 NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CU1,1,Outbreak Districts,,,COMNet,,,,63,8,9,,,,,,,,,,,,,,,,,,,,,,,,,,,24,,,4,,,9,,,175,,,,,,,,,,,,,,,1,,324,,,,,,,,139,,,287,,,144,
 NID December 2026,PESHAWAR,CITY,CANTT WARD 4,CU2,1,Outbreak Districts,,,COMNet,,,,25,3,8,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,5,,,13,,,,,,,,,,,,,,,,,,,,444,,,,,,,,203,,,102,,,23,
-NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CU1,1,Outbreak Districts,,,COMNet,,,,127,47,11,,,,,,,,,,,,,,,,,,,,,,,,,,,37,,,4,,,6,,,23,,,,,,55,,,,,,,,,2,,809,,,,,,,,335,,,449,,,208,
-NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CU2,1,Outbreak Districts,,,COMNet,,,,39,15,8,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,1,,,2,,,7,,,,,,13,,,,,,,,,,,486,,,,,,,,257,,,279,,,86,
+NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CU1,1,Outbreak Districts,,,COMNet,,,,127,47,11,,,,,,,,,,,,,,,,,,,,,,,,,,,37,,,4,,,6,,,23,,,,,,65,,,,,,,,,2,,809,,,,,,,,335,,,449,,,208,
+NID December 2026,PESHAWAR,CITY,FAQIR ABAD,CU2,1,Outbreak Districts,,,COMNet,,,,39,15,8,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,1,,,2,,,7,,,,,,23,,,,,,,,,,,486,,,,,,,,257,,,279,,,86,
 NID December 2026,PESHAWAR,CITY,GULBAHAR,CU1,1,Outbreak Districts,,,COMNet,,,,128,23,4,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,8,,,9,,,,,,,,,19,,,,,,,,,,,824,,,,,,,,133,,,207,,,150,
 NID December 2026,PESHAWAR,CITY,GULBAHAR,CU2,1,Outbreak Districts,,,COMNet,,,,37,10,4,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,7,,,12,,,3,,,,,,9,,,,,,,,,,,820,,,,,,,,197,,,75,,,50,
 NID December 2026,PESHAWAR,CITY,GUNJ,CU1,1,Outbreak Districts,,,COMNet,,,,158,21,2,,,,,,,,,,,,,,,,,,,,,,,,,,,90,,,11,,,6,,,5,,,,,,27,,,,,,,,,2,,679,,,,,,,,123,,,353,,,264,
@@ -9675,7 +9675,7 @@ NID December 2026,PESHAWAR,CITY,HASAN GARHI 2,CU2,1,Outbreak Districts,,,COMNet,
 NID December 2026,PESHAWAR,CITY,HAYAT ABAD 1,CU1,1,Outbreak Districts,,,COMNet,,,,329,86,36,,,,,,,,,,,,,,,,,,,,,,,,,,,335,,,13,,,75,,,97,,,,,,155,,,,,,,,,2,,2798,,,,,,,,676,,,1761,,,1017,
 NID December 2026,PESHAWAR,CITY,HAYAT ABAD 1,CU2,1,Outbreak Districts,,,COMNet,,,,103,39,24,,,,,,,,,,,,,,,,,,,,,,,,,,,258,,,8,,,36,,,87,,,,,,55,,,,,,,,,4,,2009,,,,,,,,297,,,1310,,,586,
 NID December 2026,PESHAWAR,CITY,HAYAT ABAD 2,CU1,1,Outbreak Districts,,,COMNet,,,,763,206,27,,,,,,,,,,,,,,,,,,,,,,,,,,,77,,,2,,,93,,,45,,,,,,472,,,,,,,,,,,5675,,,,,,,,316,,,1775,,,1378,
-NID December 2026,PESHAWAR,CITY,HAYAT ABAD 2,CU2,1,Outbreak Districts,,,COMNet,,,,313,77,19,,,,,,,,,,,,,,,,,,,,,,,,,,,60,,,1,,,62,,,50,,,,,,157,,,,,,,,,6,,3611,,,,,,,,218,,,993,,,560,
+NID December 2026,PESHAWAR,CITY,HAYAT ABAD 2,CU2,1,Outbreak Districts,,,COMNet,,,,313,77,19,,,,,,,,,,,,,,,,,,,,,,,,,,,60,,,1,,,62,,,48,,,,,,157,,,,,,,,,6,,3611,,,,,,,,218,,,993,,,560,
 NID December 2026,PESHAWAR,CITY,JEHANGIR PURA,CU1,1,Outbreak Districts,,,COMNet,,,,93,22,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,1,,,,,,15,,,,,,,,,3,,738,,,,,,,,328,,,322,,,118,
 NID December 2026,PESHAWAR,CITY,JEHANGIR PURA,CU2,1,Outbreak Districts,,,COMNet,,,,8,9,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,9,,,,,,10,,,,,,,,,,,433,,,,,,,,174,,,170,,,22,
 NID December 2026,PESHAWAR,CITY,KAKSHAL,CU1,1,Outbreak Districts,,,COMNet,,,,262,39,2,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,7,,,8,,,36,,,,,,107,,,,,,,,,,,671,,,,,,,,66,,,692,,,384,
@@ -9701,7 +9701,7 @@ NID December 2026,PESHAWAR,CITY,PAWAKA,CU2,1,Outbreak Districts,,,COMNet,,,,134,
 NID December 2026,PESHAWAR,CITY,REGI,CU1,1,Outbreak Districts,,,COMNet,,,,458,28,27,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,2,,,26,,,11,,,,,,17,,,,,,,,,8,,859,,,,,,,,434,,,862,,,580,
 NID December 2026,PESHAWAR,CITY,REGI,CU2,1,Outbreak Districts,,,COMNet,,,,193,4,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,4,,,,,,,,,10,,,,,,,,,4,,471,,,,,,,,312,,,368,,,254,
 NID December 2026,PESHAWAR,CITY,SHAHEEN TOWN,CU1,1,Outbreak Districts,,,COMNet,,,,249,22,5,,,,,,,,,,,,,,,,,,,,,,,,,,,27,,,4,,,11,,,205,,,,,,30,,,,,,,,,5,,958,,,,,,,,958,,,634,,,415,
-NID December 2026,PESHAWAR,CITY,SHAHEEN TOWN,CU2,1,Outbreak Districts,,,COMNet,,,,128,41,3,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,3,,,4,,,,,,20,,,,,,,,,1,,1270,,,,,,,,296,,,329,,,176,
+NID December 2026,PESHAWAR,CITY,SHAHEEN TOWN,CU2,1,Outbreak Districts,,,COMNet,,,,128,31,3,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,3,,,6,,,,,,20,,,,,,,,,1,,1270,,,,,,,,296,,,329,,,176,
 NID December 2026,PESHAWAR,CITY,SHAHI BAGH,CU1,1,Outbreak Districts,,,COMNet,,,,235,24,16,,,,,,,,,,,,,,,,,,,,,,,,,,,111,,,4,,,9,,,,,,,,,112,,,,,,,,,1,,910,,,,,,,,214,,,483,,,375,
 NID December 2026,PESHAWAR,CITY,SHAHI BAGH,CU2,1,Outbreak Districts,,,COMNet,,,,48,11,6,,,,,,,,,,,,,,,,,,,,,,,,,,,39,,,3,,,3,,,,,,,,,15,,,,,,,,,,,556,,,,,,,,165,,,189,,,103,
 NID December 2026,PESHAWAR,CITY,SIKANDAR TOWN,CU1,1,Outbreak Districts,,,COMNet,,,,127,7,19,,,,,,,,,,,,,,,,,,,,,,,,,,,110,,,32,,,24,,,,,,,,,36,,,,,,,,,,,910,,,,,,,,233,,,522,,,350,
@@ -9787,11 +9787,11 @@ NID December 2026,PESHAWAR,SHAH ALAM,KANKOLA,CU2,1,Outbreak Districts,,,COMNet,,
 NID December 2026,PESHAWAR,SHAH ALAM,KHAZANA,CU1,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,947,44,18,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,3,,,36,,,,,,,,,310,,,,,,,,,,,939,,,,,,,,599,,,1707,,,1106,
 NID December 2026,PESHAWAR,SHAH ALAM,KHAZANA,CU2,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,183,14,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,11,,,,,,,,,67,,,,,,,,,,,594,,,,,,,,397,,,567,,,226,
 NID December 2026,PESHAWAR,SHAH ALAM,LALA KALAY,CU1,1,Outbreak Districts,,,COMNet,,,,381,36,23,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,4,,,17,,,,,,,,,58,,,,,,,,,6,,1125,,,,,,,,526,,,669,,,411,
-NID December 2026,PESHAWAR,SHAH ALAM,LALA KALAY,CU2,1,Outbreak Districts,,,COMNet,,,,91,11,12,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,1,,,12,,,29,,,,,,22,,,,,,,,,7,,714,,,,,,,,281,,,154,,,57,
+NID December 2026,PESHAWAR,SHAH ALAM,LALA KALAY,CU2,1,Outbreak Districts,,,COMNet,,,,91,9,12,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,12,,,49,,,,,,29,,,,,,,,,2,,714,,,,,,,,281,,,154,,,57,
 NID December 2026,PESHAWAR,SHAH ALAM,LARAMA,CU1,1,Outbreak Districts,,,COMNet,,,,580,56,16,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,3,,,12,,,,,,,,,,,,,,,,,,3,,662,,,,,,,,476,,,1039,,,674,
 NID December 2026,PESHAWAR,SHAH ALAM,LARAMA,CU2,1,Outbreak Districts,,,COMNet,,,,205,16,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,10,,467,,,,,,,,267,,,391,,,228,
 NID December 2026,PESHAWAR,SHAH ALAM,MATHRA,CU1,1,Outbreak Districts,,,COMNet,,,,664,32,19,,,,,,,,,,,,,,,,,,,,,,,,,,,58,,,3,,,10,,,17,,,,,,110,,,,,,,,,,,865,,,,,,,,575,,,1365,,,814,
-NID December 2026,PESHAWAR,SHAH ALAM,MATHRA,CU2,1,Outbreak Districts,,,COMNet,,,,236,29,17,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,7,,,,,,,,,34,,,,,,,,,12,,113,,,,,,,,884,,,542,,,292,
+NID December 2026,PESHAWAR,SHAH ALAM,MATHRA,CU2,1,Outbreak Districts,,,COMNet,,,,236,29,17,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,7,,,,,,,,,34,,,,,,,,,12,,1113,,,,,,,,884,,,542,,,292,
 NID December 2026,PESHAWAR,SHAH ALAM,NAHAQI,CU1,1,Outbreak Districts,,,COMNet,,,,552,56,10,,,,,,,,,,,,,,,,,,,,,,,,,,,53,,,4,,,5,,,126,,,,,,174,,,,,,,,,,,1088,,,,,,,,559,,,1321,,,871,
 NID December 2026,PESHAWAR,SHAH ALAM,NAHAQI,CU2,1,Outbreak Districts,,,COMNet,,,,120,17,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,726,,,,,,50,,,,,,,,,,,733,,,,,,,,436,,,1403,,,948,
 NID December 2026,PESHAWAR,SHAH ALAM,PAJAGI,CU1,1,Outbreak Districts,,,COMNet,,,,775,146,51,,,,,,,,,,,,,,,,,,,,,,,,,,,63,,,1,,,40,,,,,,,,,541,,,,,,,,,,,1644,,,,,,,,802,,,1276,,,908,
@@ -9853,286 +9853,426 @@ Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,HASSAN KHEL,HASSAN KHEL,CU1,1,Outbreak 
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,HASSAN KHEL,KOHI,CU1,1,Outbreak Districts,,,COMNet,,,,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,,,22,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,ABDULLAH JAN,CU1,1,Risk Reduction,,,COMNet,,,,150,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,484,,,150,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,ABDULLAH JAN,CU2,1,Risk Reduction,,,COMNet,,,,102,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,316,,,102,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,ABDULLAH JAN,CU3,1,Risk Reduction,,,COMNet,,,,73,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,227,,,73,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AJAB TALAB,CU1,1,Risk Reduction,,,COMNet,,,,420,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,12,,,63,,,,,,,,,,,,,,,,,,,,,,,,,,,,1114,,,585,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AJAB TALAB,CU2,1,Risk Reduction,,,COMNet,,,,277,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,6,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,698,,,339,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AJAB TALAB,CU3,1,Risk Reduction,,,COMNet,,,,166,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,2,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,475,,,206,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AKAKHEL MAIRA,CU1,1,Risk Reduction,,,COMNet,,,,293,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,265,,,,,,,,,,,,,,,,,,,,,,,,,,,,1020,,,701,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AKAKHEL MAIRA,CU2,1,Risk Reduction,,,COMNet,,,,198,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,92,,,,,,,,,,,,,,,,,,,,,,,,,,,,550,,,303,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,AKAKHEL MAIRA,CU3,1,Risk Reduction,,,COMNet,,,,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,,,58,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,FORT SLOPE,CU1,1,Risk Reduction,,,COMNet,,,,147,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,200,,,,,,7,,,,,,,,,,,,,,,,,,,,,,901,,,360,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,FORT SLOPE,CU2,1,Risk Reduction,,,COMNet,,,,128,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,6,,,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,513,,,174,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,FORT SLOPE,CU3,1,Risk Reduction,,,COMNet,,,,187,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,2,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,435,,,240,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,GANDAO,CU1,1,Risk Reduction,,,COMNet,,,,148,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,290,,,,,,,,,,,,,,,,,,,,,,,,,,,,695,,,455,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,GANDAO,CU2,1,Risk Reduction,,,COMNet,,,,78,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50,,,,,,,,,,,,,,,,,,,,,,,,,,,,213,,,133,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,GANDAO,CU3,1,Risk Reduction,,,COMNet,,,,62,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,62,,,,,,,,,,,,,,,,,,,,,,,,,,,,120,,,65,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ A,CU1,1,Risk Reduction,,,COMNet,,,,398,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,2,,,113,,,,,,,,,,,,,,,,,,,,,,,,,,,,1268,,,563,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ A,CU2,1,Risk Reduction,,,COMNet,,,,254,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,1,,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,693,,,290,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ A,CU3,1,Risk Reduction,,,COMNet,,,,181,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,466,,,200,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,CU1,1,Risk Reduction,,,COMNet,,,,224,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,126,,,,,,2,,,,,,,,,,,,,,,,,,,,,,652,,,240,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,CU2,1,Risk Reduction,,,COMNet,,,,119,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,432,,,140,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,CU3,1,Risk Reduction,,,COMNet,,,,132,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,307,,,137,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MANDI KAS,CU1,1,Risk Reduction,,,COMNet,,,,271,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,872,,,299,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MANDI KAS,CU2,1,Risk Reduction,,,COMNet,,,,180,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,2,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,604,,,231,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MANDI KAS,CU3,1,Risk Reduction,,,COMNet,,,,155,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,425,,,189,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,CU1,1,Risk Reduction,,,COMNet,,,,94,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,387,,,100,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,CU2,1,Risk Reduction,,,COMNet,,,,52,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,335,,,57,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,CU3,1,Risk Reduction,,,COMNet,,,,72,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,150,,,78,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,CU1,1,Risk Reduction,,,COMNet,,,,199,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,143,,,,,,,,,,,,,,,,,,,,,,,,,,,,701,,,362,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,CU2,1,Risk Reduction,,,COMNet,,,,99,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,134,,,,,,,,,,,,,,,,,,,,,,,,,,,,468,,,237,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,CU3,1,Risk Reduction,,,COMNet,,,,49,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,68,,,,,,,,,,,,,,,,,,,,,,,,,,,,130,,,121,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD B,CU1,1,Risk Reduction,,,COMNet,,,,121,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,142,,,,,,,,,,,,,,,,,,,,,,,,,,,,470,,,273,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD B,CU2,1,Risk Reduction,,,COMNet,,,,66,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,,,,,,,,,,,,,,,,,,,,,,,,,,,,394,,,276,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD B,CU3,1,Risk Reduction,,,COMNet,,,,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,102,,,,,,,,,,,,,,,,,,,,,,,,,,,,271,,,250,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,NOGAZI BABA,CU1,1,Risk Reduction,,,COMNet,,,,251,32,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,8,,,,,,9,,,,,,,,,,,,,,,,,,,,,,800,,,346,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,NOGAZI BABA,CU2,1,Risk Reduction,,,COMNet,,,,205,,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,33,,,,,,11,,,,,,,,,,,,,,,,,,,,,,546,,,304,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,NOGAZI BABA,CU3,1,Risk Reduction,,,COMNet,,,,129,2,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,67,,,,,,2,,,,,,,,,,,,,,,,,,,,,,303,,,237,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SHALOBAR,CU1,1,Risk Reduction,,,COMNet,,,,255,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,4,,,323,,,,,,11,,,,,,,,,,,,,,,,,,,,,,780,,,484,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SHALOBAR,CU2,1,Risk Reduction,,,COMNet,,,,121,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,86,,,,,,,,,,,,,,,,,,,,,,,,,,,,320,,,126,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SHALOBAR,CU3,1,Risk Reduction,,,COMNet,,,,82,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,220,,,106,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SPEEN QABAR,CU1,1,Risk Reduction,,,COMNet,,,,225,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,3,,,155,,,,,,,,,,,,,,,,,,,,,,,,,,,,514,,,381,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SPEEN QABAR,CU2,1,Risk Reduction,,,COMNet,,,,96,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,172,,,,,,,,,,,,,,,,,,,,,,,,,,,,292,,,270,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SPEEN QABAR,CU3,1,Risk Reduction,,,COMNet,,,,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,140,,,66,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SRA CHEENA,CU1,1,Risk Reduction,,,COMNet,,,,314,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,302,,,,,,,,,,,,,,,,,,,,,,,,,,,,1286,,,652,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SRA CHEENA,CU2,1,Risk Reduction,,,COMNet,,,,139,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,717,,,206,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,SRA CHEENA,CU3,1,Risk Reduction,,,COMNet,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75,,,,,,,,,,,,,,,,,,,,,,,,,,,,570,,,121,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,TAUDA CHEENA,CU1,1,Risk Reduction,,,COMNet,,,,69,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,259,,,114,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,TAUDA CHEENA,CU2,1,Risk Reduction,,,COMNet,,,,34,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,,,62,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,TAUDA CHEENA,CU3,1,Risk Reduction,,,COMNet,,,,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,50,,,,,,1,,,,,,,,,,,,,,,,,,,,,,136,,,64,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID A,CU1,1,Risk Reduction,,,COMNet,,,,125,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,385,,,139,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID A,CU2,1,Risk Reduction,,,COMNet,,,,81,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,219,,,85,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID A,CU3,1,Risk Reduction,,,COMNet,,,,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,173,,,35,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID B,CU1,1,Risk Reduction,,,COMNet,,,,74,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,1,,,,,,66,,,,,,,,,,,,,,,,,,,,,,,,,,,,371,,,142,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID B,CU2,1,Risk Reduction,,,COMNet,,,,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,228,,,47,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,CHAPARI,CU1,1,Risk Reduction,,,COMNet,,,,139,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,260,,,149,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,CHAPARI,CU2,1,Risk Reduction,,,COMNet,,,,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,,,,,,,,,,,,,,165,,,110,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,ALI MASJID B,CU3,1,Risk Reduction,,,COMNet,,,,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,190,,,31,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,CHAPARI,CU1,1,Risk Reduction,,,COMNet,,,,100,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,260,,,149,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,CHAPARI,CU2,1,Risk Reduction,,,COMNet,,,,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,,,,,,,,,,,,,,165,,,110,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,CHAPARI,CU3,1,Risk Reduction,,,COMNet,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,109,,,,,,,,,,,,,,,,,,,,,,,,,,,,195,,,132,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CU1,1,Risk Reduction,,,COMNet,,,,272,6,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,83,,,,,,,,,,,,,,,,,,,,,,,,,,,,685,,,411,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CU2,1,Risk Reduction,,,COMNet,,,,110,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,298,,,130,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI A,CU3,1,Risk Reduction,,,COMNet,,,,32,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,146,,,48,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CU1,1,Risk Reduction,,,COMNet,,,,491,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,140,,,,,,,,,,,,,,,,,,,,,,,,,,,,994,,,714,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CU2,1,Risk Reduction,,,COMNet,,,,243,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,617,,,337,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,GHUNDI B,CU3,1,Risk Reduction,,,COMNet,,,,96,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,305,,,127,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,LOWARA MIANA,CU1,1,Risk Reduction,,,COMNet,,,,122,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,233,,,,,,,,,,,,,,,,,,,,,,,,,,,,498,,,356,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,LOWARA MIANA,CU2,1,Risk Reduction,,,COMNet,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,135,,,26,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,LOWARA MIANA,CU3,1,Risk Reduction,,,COMNet,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,85,,,4,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,MIA MORCHA,CU1,1,Risk Reduction,,,COMNet,,,,264,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,114,,,,,,,,,,,,,,,,,,,,,,,,,,,,530,,,401,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,MIA MORCHA,CU2,1,Risk Reduction,,,COMNet,,,,69,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,158,,,76,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,MIA MORCHA,CU3,1,Risk Reduction,,,COMNet,,,,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,102,,,32,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,NEW ABADI,CU1,1,Risk Reduction,,,COMNet,,,,660,15,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,283,,,,,,104,,,,,,,,,,,,,,,,,,,,,,1608,,,1007,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,NEW ABADI,CU2,1,Risk Reduction,,,COMNet,,,,314,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,22,,,,,,42,,,,,,,,,,,,,,,,,,,,,,750,,,381,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,NEW ABADI,CU3,1,Risk Reduction,,,COMNet,,,,92,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,31,,,,,,16,,,,,,,,,,,,,,,,,,,,,,392,,,148,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,PAINDI LALMA,CU1,1,Risk Reduction,,,COMNet,,,,206,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,395,,,,,,,,,,,,,,,,,,,,,,,,,,,,1010,,,636,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,PAINDI LALMA,CU2,1,Risk Reduction,,,COMNet,,,,88,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,121,,,,,,,,,,,,,,,,,,,,,,,,,,,,310,,,220,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,PAINDI LALMA,CU3,1,Risk Reduction,,,COMNet,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,85,,,3,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS A,CU1,1,Risk Reduction,,,COMNet,,,,191,23,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,85,,,,,,90,,,,,,,,,,,,,,,,,,,,,,603,,,351,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS A,CU2,1,Risk Reduction,,,COMNet,,,,131,5,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,54,,,,,,47,,,,,,,,,,,,,,,,,,,,,,344,,,149,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS A,CU3,1,Risk Reduction,,,COMNet,,,,70,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,31,,,,,,33,,,,,,,,,,,,,,,,,,,,,,255,,,107,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS B,CU1,1,Risk Reduction,,,COMNet,,,,372,6,3,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,250,,,,,,94,,,,,,,,,,,,,,,,,,,,,,1188,,,634,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS B,CU2,1,Risk Reduction,,,COMNet,,,,406,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,2,,,53,,,,,,128,,,,,,,,,,,,,,,,,,,,,,905,,,483,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SHAH KAS B,CU3,1,Risk Reduction,,,COMNet,,,,193,8,5,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,92,,,,,,44,,,,,,,,,,,,,,,,,,,,,,565,,,312,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SUR KAMAR,CU1,1,Risk Reduction,,,COMNet,,,,291,3,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,712,,,,,,10,,,,,,,,,,,,,,,,,,,,,,1643,,,1066,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SUR KAMAR,CU2,1,Risk Reduction,,,COMNet,,,,350,1,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,91,,,,,,3,,,,,,,,,,,,,,,,,,,,,,495,,,474,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,SUR KAMAR,CU3,1,Risk Reduction,,,COMNet,,,,76,3,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,61,,,,,,4,,,,,,,,,,,,,,,,,,,,,,260,,,171,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,TIDI BAZAR,CU1,1,Risk Reduction,,,COMNet,,,,330,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,4,,,59,,,,,,5,,,,,,,,,,,,,,,,,,,,,,770,,,401,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,TIDI BAZAR,CU2,1,Risk Reduction,,,COMNet,,,,182,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,2,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,522,,,213,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,JAMRUD,TIDI BAZAR,CU3,1,Risk Reduction,,,COMNet,,,,101,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,324,,,104,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KAM SHALMAN,CU1,1,Risk Reduction,,,COMNet,,,,60,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,1,,,171,,,,,,,,,,,,,,,,,,,,,,,,,,,,413,,,239,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KAM SHALMAN,CU2,1,Risk Reduction,,,COMNet,,,,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,233,,,,,,1,,,,,,,,,,,,,,,,,,,,,,177,,,49,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KAM SHALMAN,CU3,1,Risk Reduction,,,COMNet,,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,165,,,29,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KARAMNA,CU1,1,Risk Reduction,,,COMNet,,,,85,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,249,,,93,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KARAMNA,CU2,1,Risk Reduction,,,COMNet,,,,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,162,,,45,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KARAMNA,CU3,1,Risk Reduction,,,COMNet,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,137,,,7,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KHUGA KHEL,CU1,1,Risk Reduction,,,COMNet,,,,171,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,397,,,173,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KHUGA KHEL,CU2,1,Risk Reduction,,,COMNet,,,,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,7,,,,,,,,,,,,,,,,,,,,,,241,,,53,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,KHUGA KHEL,CU3,1,Risk Reduction,,,COMNet,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,235,,,13,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN A,CU1,1,Risk Reduction,,,COMNet,,,,244,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,420,,,244,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN A,CU2,1,Risk Reduction,,,COMNet,,,,64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,181,,,68,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN A,CU3,1,Risk Reduction,,,COMNet,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,149,,,18,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN B,CU1,1,Risk Reduction,,,COMNet,,,,125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,201,,,,,,,,,,,,,,,,,,,,,,,,,,,,557,,,326,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN B,CU2,1,Risk Reduction,,,COMNet,,,,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,173,,,29,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,LOE SHALMAN B,CU3,1,Risk Reduction,,,COMNet,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,157,,,7,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,MIRDAD KHEL,CU1,1,Risk Reduction,,,COMNet,,,,247,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,593,,,287,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,MIRDAD KHEL,CU2,1,Risk Reduction,,,COMNet,,,,99,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,398,,,140,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,MIRDAD KHEL,CU3,1,Risk Reduction,,,COMNet,,,,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,260,,,63,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,PIROKHEL,CU1,1,Risk Reduction,,,COMNet,,,,127,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,44,,,,,,3,,,,,,,,,,,,,,,,,,,,,,396,,,180,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,PIROKHEL,CU2,1,Risk Reduction,,,COMNet,,,,56,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,151,,,50,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,PIROKHEL,CU3,1,Risk Reduction,,,COMNet,,,,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,182,,,28,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SHEIKHMAL KHEL,CU1,1,Risk Reduction,,,COMNet,,,,140,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,619,,,,,,,,,,,,,,,,,,,,,,,,,,,,365,,,145,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SHEIKHMAL KHEL,CU2,1,Risk Reduction,,,COMNet,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,243,,,22,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SHEIKHMAL KHEL,CU3,1,Risk Reduction,,,COMNet,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,342,,,4,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,STATION,CU1,1,Risk Reduction,,,COMNet,,,,109,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,1,,,20,,,,,,45,,,,,,,,,,,,,,,,,,,,,,282,,,144,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,STATION,CU2,1,Risk Reduction,,,COMNet,,,,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,9,,,,,,,,,,,,,,,,,,,,,,209,,,40,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,STATION,CU3,1,Risk Reduction,,,COMNet,,,,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,2,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,183,,,24,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL A,CU1,1,Risk Reduction,,,COMNet,,,,191,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,122,,,,,,,,,,,,,,,,,,,,,,,,,,,,535,,,333,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL A,CU2,1,Risk Reduction,,,COMNet,,,,61,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,85,,,,,,1,,,,,,,,,,,,,,,,,,,,,,343,,,149,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL A,CU3,1,Risk Reduction,,,COMNet,,,,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,71,,,,,,,,,,,,,,,,,,,,,,,,,,,,205,,,86,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL B,CU1,1,Risk Reduction,,,COMNet,,,,280,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,6,,,64,,,,,,,,,,,,,,,,,,,,,,,,,,,,710,,,353,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL B,CU2,1,Risk Reduction,,,COMNet,,,,72,1,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,365,,,85,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,SULTAN KHEL B,CU3,1,Risk Reduction,,,COMNet,,,,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,318,,,34,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR A,CU1,1,Risk Reduction,,,COMNet,,,,106,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,370,,,120,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR A,CU2,1,Risk Reduction,,,COMNet,,,,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,243,,,68,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR A,CU3,1,Risk Reduction,,,COMNet,,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,176,,,8,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR B,CU1,1,Risk Reduction,,,COMNet,,,,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,265,,,52,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR B,CU2,1,Risk Reduction,,,COMNet,,,,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,223,,,50,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TORA WELA,CU1,1,Risk Reduction,,,COMNet,,,,76,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,347,,,,,,,,,,,,,,,,,,,,,,,,,,,,659,,,423,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TIRAH BAZAR B,CU3,1,Risk Reduction,,,COMNet,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,167,,,10,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TORA WELA,CU1,1,Risk Reduction,,,COMNet,,,,137,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,347,,,,,,,,,,,,,,,,,,,,,,,,,,,,659,,,502,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TORKHAM,CU1,1,Risk Reduction,,,COMNet,,,,109,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,285,,,115,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TORKHAM,CU2,1,Risk Reduction,,,COMNet,,,,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,195,,,27,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,LANDI KOTAL,TORKHAM,CU3,1,Risk Reduction,,,COMNet,,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,205,,,10,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,QAMBAR KHEL B TIRAH,CU1,1,Risk Reduction,,,COMNet,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,1,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ANDERSHEHER,CU1,1,Outbreak Districts,,,COMNet,,,,46,15,10,,,,,,,,,,,,,,,,,,,,,,,,,,,75,,,,,,1,,,32,,,,,,3,,,,,,,,,,,623,,,,,,,,88,,,291,,,190,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ANDERSHEHER,CU2,1,Outbreak Districts,,,COMNet,,,,20,9,2,,,,,,,,,,,,,,,,,,,,,,,,,,,36,,,,,,,,,100,,,,,,1,,,,,,,,,,,666,,,,,,,,86,,,270,,,176,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ANDERSHEHER,CU3,1,Outbreak Districts,,,COMNet,,,,4,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1289,,,,,,,,174,,,50,,,2,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ASIA DABGARI,CU1,1,Outbreak Districts,,,COMNet,,,,143,33,8,,,,,,,,,,,,,,,,,,,,,,,,,,,36,,,,,,8,,,50,,,,,,30,,,,,,,,,,,771,,,,,,,,87,,,354,,,192,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ASIA DABGARI,CU2,1,Outbreak Districts,,,COMNet,,,,79,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,24,,,,,,3,,,43,,,,,,12,,,,,,,,,,,602,,,,,,,,66,,,295,,,138,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,ASIA DABGARI,CU3,1,Outbreak Districts,,,COMNet,,,,32,20,1,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,5,,,240,,,,,,3,,,,,,,,,,,447,,,,,,,,58,,,195,,,50,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 1,CU1,1,Outbreak Districts,,,COMNet,,,,40,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,,,,,,4,,,330,,,,,,,,,,,,,,,,,1083,,,,,,,,117,,,716,,,426,
-Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 1,CU2,1,Outbreak Districts,,,COMNet,,,,32,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,,,,1,,,93,,,,,,6,,,,,,,,,,,748,,,,,,,,77,,,340,,,169,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 1,CU2,1,Outbreak Districts,,,COMNet,,,,32,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,,,,1,,,93,,,,,,6,,,,,,,,,,,748,,,,,,,,77,,,240,,,119,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 1,CU3,1,Outbreak Districts,,,COMNet,,,,2,1,4,,,,,,,,,,,,,,,,,,,,,,,,,,,24,,,,,,4,,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,185,,,40,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 2,CU1,1,Outbreak Districts,,,COMNet,,,,39,13,8,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,1,,,5,,,,,,,,,,,,,,,,,,,,522,,,,,,,,213,,,165,,,79,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 2,CU2,1,Outbreak Districts,,,COMNet,,,,44,24,35,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,1,,,,,,,,,,,,,,,,,,,,317,,,,,,,,170,,,162,,,105,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 2,CU3,1,Outbreak Districts,,,COMNet,,,,32,9,9,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,2,,,6,,,,,,,,,,,,,,,,,,,,706,,,,,,,,334,,,160,,,64,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CU1,1,Outbreak Districts,,,COMNet,,,,46,5,1,,,,,,,,,,,,,,,,,,,,,,,,,,,86,,,,,,,,,,,,,,,,,,,,,,,,,,709,,,,,,,,74,,,50,,,16,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CU2,1,Outbreak Districts,,,COMNet,,,,32,11,5,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,2,,,5,,,,,,,,,,,,,,,,,,,,407,,,,,,,,66,,,132,,,82,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 3,CU3,1,Outbreak Districts,,,COMNet,,,,5,1,6,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,3,,,,,,,,,,,,,,,,,,,,1195,,,,,,,,164,,,94,,,31,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 4,CU1,1,Outbreak Districts,,,COMNet,,,,61,16,4,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,2,,,7,,,93,,,,,,,,,,,,,,,,,324,,,,,,,,139,,,199,,,100,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 4,CU2,1,Outbreak Districts,,,COMNet,,,,16,12,7,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,2,,,7,,,364,,,,,,,,,,,,,,,,,444,,,,,,,,203,,,620,,,143,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,CANTT WARD 4,CU3,1,Outbreak Districts,,,COMNet,,,,3,8,1,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,2,,,,,,,,,,,,,,,,,,,,828,,,,,,,,344,,,102,,,20,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,FAQIR ABAD,CU1,1,Outbreak Districts,,,COMNet,,,,136,25,6,,,,,,,,,,,,,,,,,,,,,,,,,,,29,,,1,,,5,,,210,,,,,,44,,,,,,,,,,,809,,,,,,,,355,,,725,,,335,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,FAQIR ABAD,CU2,1,Outbreak Districts,,,COMNet,,,,55,34,18,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,,,,3,,,19,,,,,,18,,,,,,,,,,,486,,,,,,,,257,,,423,,,131,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,FAQIR ABAD,CU3,1,Outbreak Districts,,,COMNet,,,,29,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,19,,,,,,24,,,,,,,,,,,1295,,,,,,,,592,,,253,,,66,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GULBAHAR,CU1,1,Outbreak Districts,,,COMNet,,,,63,23,2,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,7,,,,,,88,,,,,,21,,,,,,,,,,,824,,,,,,,,133,,,213,,,153,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GULBAHAR,CU2,1,Outbreak Districts,,,COMNet,,,,38,120,1,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,3,,,2,,,253,,,,,,7,,,,,,,,,,,820,,,,,,,,197,,,335,,,224,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GULBAHAR,CU3,1,Outbreak Districts,,,COMNet,,,,24,85,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,797,,,,,,,,,,,,,,,,,,,,,,,,,,,,251,,,135,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GUNJ,CU1,1,Outbreak Districts,,,COMNet,,,,134,79,1,,,,,,,,,,,,,,,,,,,,,,,,,,,33,,,1,,,2,,,54,,,,,,16,,,,,,,,,,,679,,,,,,,,123,,,367,,,274,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GUNJ,CU2,1,Outbreak Districts,,,COMNet,,,,22,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,2,,,5,,,59,,,,,,2,,,,,,,,,,,1015,,,,,,,,125,,,206,,,90,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,GUNJ,CU3,1,Outbreak Districts,,,COMNet,,,,7,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,,,,1,,,45,,,,,,,,,,,,,,,,,338,,,,,,,,54,,,203,,,47,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 1,CU1,1,Outbreak Districts,,,COMNet,,,,664,155,24,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,,,,26,,,341,,,,,,504,,,,,,,,,,,1579,,,,,,,,492,,,1744,,,1228,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 1,CU2,1,Outbreak Districts,,,COMNet,,,,271,53,22,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,,,,18,,,39,,,,,,204,,,,,,,,,,,967,,,,,,,,377,,,1152,,,460,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 1,CU3,1,Outbreak Districts,,,COMNet,,,,125,61,24,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,6,,,14,,,,,,112,,,,,,,,,,,2404,,,,,,,,846,,,582,,,223,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 2,CU1,1,Outbreak Districts,,,COMNet,,,,572,88,11,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,15,,,545,,,,,,119,,,,,,,,,,,,,,,,,,,,,,1980,,,1073,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 2,CU2,1,Outbreak Districts,,,COMNet,,,,418,124,11,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,15,,,126,,,,,,95,,,,,,,,,,,,,,,,,,,,,,1471,,,728,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HASAN GARHI 2,CU3,1,Outbreak Districts,,,COMNet,,,,134,60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,54,,,,,,,,,,,,,,,,,,,,,,842,,,206,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 1,CU1,1,Outbreak Districts,,,COMNet,,,,306,97,16,,,,,,,,,,,,,,,,,,,,,,,,,,,333,,,,,,18,,,1295,,,,,,146,,,,,,,,,,,2798,,,,,,,,676,,,2425,,,1643,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 1,CU2,1,Outbreak Districts,,,COMNet,,,,190,52,41,,,,,,,,,,,,,,,,,,,,,,,,,,,270,,,,,,18,,,366,,,,,,76,,,,,,,,,,,2009,,,,,,,,297,,,2212,,,989,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 1,CU3,1,Outbreak Districts,,,COMNet,,,,64,38,18,,,,,,,,,,,,,,,,,,,,,,,,,,,188,,,,,,2,,,271,,,,,,33,,,,,,,,,,,,,,,,,,,,,,1253,,,446,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 2,CU1,1,Outbreak Districts,,,COMNet,,,,481,143,22,,,,,,,,,,,,,,,,,,,,,,,,,,,60,,,1,,,40,,,408,,,,,,256,,,,,,,,,,,5675,,,,,,,,316,,,1691,,,1313,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 2,CU2,1,Outbreak Districts,,,COMNet,,,,411,126,33,,,,,,,,,,,,,,,,,,,,,,,,,,,54,,,,,,39,,,68,,,,,,197,,,,,,,,,,,3611,,,,,,,,218,,,1277,,,720,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,HAYAT ABAD 2,CU3,1,Outbreak Districts,,,COMNet,,,,171,119,2,,,,,,,,,,,,,,,,,,,,,,,,,,,73,,,,,,5,,,275,,,,,,74,,,,,,,,,,,7837,,,,,,,,220,,,760,,,269,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,JEHANGIR PURA,CU1,1,Outbreak Districts,,,COMNet,,,,93,28,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,39,,,,,,22,,,,,,,,,,,738,,,,,,,,328,,,403,,,147,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,JEHANGIR PURA,CU2,1,Outbreak Districts,,,COMNet,,,,18,19,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,28,,,,,,16,,,,,,,,,,,433,,,,,,,,174,,,335,,,44,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,JEHANGIR PURA,CU3,1,Outbreak Districts,,,COMNet,,,,4,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,139,,,6,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KAKSHAL,CU1,1,Outbreak Districts,,,COMNet,,,,276,26,12,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,3,,,1,,,269,,,,,,59,,,,,,,,,,,671,,,,,,,,66,,,1128,,,627,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KAKSHAL,CU2,1,Outbreak Districts,,,COMNet,,,,177,10,7,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,1,,,,,,122,,,,,,47,,,,,,,,,,,553,,,,,,,,57,,,576,,,346,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KAKSHAL,CU3,1,Outbreak Districts,,,COMNet,,,,86,15,4,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,1,,,,,,74,,,,,,17,,,,,,,,,,,235,,,,,,,,21,,,372,,,181,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KARIM PURA,CU1,1,Outbreak Districts,,,COMNet,,,,136,49,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,,,,,,1,,,80,,,,,,13,,,,,,,,,,,608,,,,,,,,213,,,313,,,236,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KARIM PURA,CU2,1,Outbreak Districts,,,COMNet,,,,50,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,,,,6,,,,,,16,,,,,,,,,,,253,,,,,,,,88,,,166,,,109,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KARIM PURA,CU3,1,Outbreak Districts,,,COMNet,,,,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,9,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,73,,,28,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 1,CU1,1,Outbreak Districts,,,COMNet,,,,430,44,7,,,,,,,,,,,,,,,,,,,,,,,,,,,474,,,,,,16,,,,,,,,,117,,,,,,,,,,,1755,,,,,,,,470,,,1625,,,938,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 1,CU2,1,Outbreak Districts,,,COMNet,,,,148,33,20,,,,,,,,,,,,,,,,,,,,,,,,,,,258,,,,,,8,,,,,,,,,44,,,,,,,,,,,1095,,,,,,,,247,,,1227,,,503,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 1,CU3,1,Outbreak Districts,,,COMNet,,,,27,14,11,,,,,,,,,,,,,,,,,,,,,,,,,,,94,,,,,,,,,,,,,,,7,,,,,,,,,,,2850,,,,,,,,717,,,581,,,152,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 2,CU1,1,Outbreak Districts,,,COMNet,,,,769,86,72,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,38,,,,,,,,,249,,,,,,,,,,,,,,,,,,,,,,1278,,,935,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 2,CU2,1,Outbreak Districts,,,COMNet,,,,289,27,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,,,,,,,113,,,,,,,,,,,,,,,,,,,,,,601,,,324,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,KHALSA 2,CU3,1,Outbreak Districts,,,COMNet,,,,114,18,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,50,,,,,,,,,,,,,,,,,,,,,,478,,,187,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,LAHORI,CU1,1,Outbreak Districts,,,COMNet,,,,77,24,24,,,,,,,,,,,,,,,,,,,,,,,,,,,41,,,2,,,3,,,52,,,,,,5,,,,,,,,,,,524,,,,,,,,116,,,349,,,238,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,LAHORI,CU2,1,Outbreak Districts,,,COMNet,,,,51,4,8,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,,,,2,,,19,,,,,,,,,,,,,,,,,530,,,,,,,,129,,,287,,,116,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,LAHORI,CU3,1,Outbreak Districts,,,COMNet,,,,29,4,3,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,,,,,,,1,,,,,,,,,,,228,,,,,,,,55,,,90,,,48,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MALAKANDHER,CU1,1,Outbreak Districts,,,COMNet,,,,1211,154,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,89,,,,,,812,,,,,,,,,,,348,,,,,,,,284,,,2005,,,1403,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MALAKANDHER,CU2,1,Outbreak Districts,,,COMNet,,,,478,129,,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,4,,,11,,,,,,,,,259,,,,,,,,,,,1132,,,,,,,,816,,,950,,,638,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MALAKANDHER,CU3,1,Outbreak Districts,,,COMNet,,,,114,92,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,2,,,,,,,,,,,,75,,,,,,,,,2,,1132,,,,,,,,816,,,372,,,172,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 1,CU1,1,Outbreak Districts,,,COMNet,,,,255,156,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,,,,103,,,,,,,,,,,,,,,,,,,,,,674,,,456,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 1,CU2,1,Outbreak Districts,,,COMNet,,,,109,112,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,66,,,,,,30,,,,,,,,,,,,,,,,,,,,,,499,,,243,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 1,CU3,1,Outbreak Districts,,,COMNet,,,,48,183,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,1211,,,526,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 2,CU1,1,Outbreak Districts,,,COMNet,,,,702,160,27,,,,,,,,,,,,,,,,,,,,,,,,,,,104,,,,,,8,,,869,,,,,,212,,,,,,,,,,,1913,,,,,,,,482,,,2768,,,1891,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 2,CU2,1,Outbreak Districts,,,COMNet,,,,296,202,8,,,,,,,,,,,,,,,,,,,,,,,,,,,105,,,,,,11,,,1342,,,,,,107,,,,,,,,,,,1492,,,,,,,,403,,,2743,,,1867,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,MEHAL TERAI 2,CU3,1,Outbreak Districts,,,COMNet,,,,132,132,14,,,,,,,,,,,,,,,,,,,,,,,,,,,65,,,,,,4,,,361,,,,,,31,,,,,,,,,,,,,,,,,,,,,,1006,,,501,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PALOSI,CU1,1,Outbreak Districts,,,COMNet,,,,557,189,24,,,,,,,,,,,,,,,,,,,,,,,,,,,58,,,,,,13,,,220,,,,,,16,,,,,,,,,,,1472,,,,,,,,578,,,1501,,,1130,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PALOSI,CU2,1,Outbreak Districts,,,COMNet,,,,359,68,15,,,,,,,,,,,,,,,,,,,,,,,,,,,52,,,,,,7,,,163,,,,,,47,,,,,,,,,,,1198,,,,,,,,545,,,1112,,,739,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PALOSI,CU3,1,Outbreak Districts,,,COMNet,,,,143,63,4,,,,,,,,,,,,,,,,,,,,,,,,,,,134,,,,,,6,,,71,,,,,,7,,,,,,,,,,,,,,,,,,,,,,829,,,485,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PAWAKA,CU1,1,Outbreak Districts,,,COMNet,,,,404,106,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,7,,,166,,,,,,53,,,,,,,,,,,1704,,,,,,,,492,,,1293,,,683,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PAWAKA,CU2,1,Outbreak Districts,,,COMNet,,,,191,97,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,160,,,,,,21,,,,,,,,,,,2756,,,,,,,,770,,,1081,,,481,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,PAWAKA,CU3,1,Outbreak Districts,,,COMNet,,,,68,59,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,15,,,,,,,,,,,2879,,,,,,,,742,,,488,,,142,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,REGI,CU1,1,Outbreak Districts,,,COMNet,,,,463,43,26,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,1,,,12,,,82,,,,,,18,,,,,,,,,,,859,,,,,,,,434,,,982,,,661,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,REGI,CU2,1,Outbreak Districts,,,COMNet,,,,211,19,1,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,2,,,,,,,,,7,,,,,,,,,4,,471,,,,,,,,312,,,415,,,286,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,REGI,CU3,1,Outbreak Districts,,,COMNet,,,,42,3,4,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,1,,,1,,,,,,,,,3,,,,,,,,,,,1230,,,,,,,,746,,,208,,,69,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHEEN TOWN,CU1,1,Outbreak Districts,,,COMNet,,,,181,12,7,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,,,,5,,,360,,,,,,4,,,,,,,,,,,958,,,,,,,,205,,,717,,,468,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHEEN TOWN,CU2,1,Outbreak Districts,,,COMNet,,,,182,153,4,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,3,,,70,,,,,,21,,,,,,,,,,,1270,,,,,,,,296,,,731,,,392,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHEEN TOWN,CU3,1,Outbreak Districts,,,COMNet,,,,12,15,4,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,4,,,,,,,,,34,,,,,,,,,,,864,,,,,,,,146,,,256,,,44,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHI BAGH,CU1,1,Outbreak Districts,,,COMNet,,,,259,26,10,,,,,,,,,,,,,,,,,,,,,,,,,,,49,,,2,,,7,,,50,,,,,,125,,,,,,,,,,,910,,,,,,,,214,,,487,,,379,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHI BAGH,CU2,1,Outbreak Districts,,,COMNet,,,,68,14,6,,,,,,,,,,,,,,,,,,,,,,,,,,,39,,,3,,,5,,,38,,,,,,27,,,,,,,,,,,556,,,,,,,,165,,,296,,,161,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SHAHI BAGH,CU3,1,Outbreak Districts,,,COMNet,,,,16,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,27,,,1,,,,,,,,,,,,1,,,,,,,,,,,1466,,,,,,,,379,,,250,,,45,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SIKANDAR TOWN,CU1,1,Outbreak Districts,,,COMNet,,,,176,33,10,,,,,,,,,,,,,,,,,,,,,,,,,,,68,,,9,,,9,,,31,,,,,,58,,,,,,,,,,,910,,,,,,,,233,,,550,,,369,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SIKANDAR TOWN,CU2,1,Outbreak Districts,,,COMNet,,,,113,48,10,,,,,,,,,,,,,,,,,,,,,,,,,,,87,,,15,,,20,,,30,,,,,,48,,,,,,,,,,,547,,,,,,,,168,,,519,,,300,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SIKANDAR TOWN,CU3,1,Outbreak Districts,,,COMNet,,,,8,30,2,,,,,,,,,,,,,,,,,,,,,,,,,,,51,,,3,,,1,,,,,,,,,17,,,,,,,,,,,,,,,,,,,,,,97,,,65,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SUFAID DHERI,CU1,1,Outbreak Districts,Sufaid Dheri,Camp With In UC,COMNet,,,,1510,114,50,,,,,,,,,,,,,,,,,,,,,,,,,,,90,,,1,,,47,,,471,,,,,,621,,,,,,,,,,,2289,,,,,,,,1100,,,3184,,,2243,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SUFAID DHERI,CU2,1,Outbreak Districts,Sufaid Dheri,Camp With In UC,COMNet,,,,693,11,46,,,,,,,,,,,,,,,,,,,,,,,,,,,57,,,3,,,32,,,67,,,,,,237,,,,,,,,,,,1623,,,,,,,,865,,,1525,,,854,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,SUFAID DHERI,CU3,1,Outbreak Districts,Sufaid Dheri,Camp With In UC,COMNet,,,,174,3,12,,,,,,,,,,,,,,,,,,,,,,,,,,,49,,,,,,14,,,472,,,,,,81,,,,,,,,,,,,,,,,,,,,,,955,,,493,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL BALA,CU1,1,Outbreak Districts,,,COMNet,,,,557,145,18,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,1,,,4,,,,,,,,,96,,,,,,,,,,,1228,,,,,,,,318,,,1325,,,761,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL BALA,CU2,1,Outbreak Districts,,,COMNet,,,,300,64,11,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,2,,,3,,,92,,,,,,28,,,,,,,,,,,1365,,,,,,,,375,,,795,,,433,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL BALA,CU3,1,Outbreak Districts,,,COMNet,,,,81,17,2,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,2,,,,,,76,,,,,,5,,,,,,,,,,,,,,,,,,,,,,472,,,136,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN,CU1,1,Outbreak Districts,,,COMNet,,,,309,70,11,,,,,,,,,,,,,,,,,,,,,,,,,,,39,,,,,,7,,,47,,,,,,45,,,,,,,,,,,1021,,,,,,,,104,,,710,,,482,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN,CU2,1,Outbreak Districts,,,COMNet,,,,277,112,26,,,,,,,,,,,,,,,,,,,,,,,,,,,42,,,,,,6,,,107,,,,,,30,,,,,,,,,,,1021,,,,,,,,104,,,846,,,569,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN,CU3,1,Outbreak Districts,,,COMNet,,,,64,19,3,,,,,,,,,,,,,,,,,,,,,,,,,,,38,,,,,,,,,8,,,,,,11,,,,,,,,,,,,,,,,,,,,,,400,,,158,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN 2 IRRIG,CU1,1,Outbreak Districts,Kababian AR Camp,Camp With In UC,COMNet,,,,169,44,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,20,,,309,,,,,,53,,,,,,,,,,,593,,,,,,,,94,,,655,,,360,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN 2 IRRIG,CU2,1,Outbreak Districts,Kababian AR Camp,Camp With In UC,COMNet,,,,121,13,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,21,,,,,,,,,21,,,,,,,,,,,617,,,,,,,,129,,,434,,,201,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,TEHKAL PAYAN 2 IRRIG,CU3,1,Outbreak Districts,Kababian AR Camp,Camp With In UC,COMNet,,,,60,26,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,12,,,,,,,,,14,,,,,,,,,,,368,,,,,,,,76,,,410,,,166,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,UNIVERSITY TOWN,CU1,1,Outbreak Districts,,,COMNet,,,,104,12,8,,,,,,,,,,,,,,,,,,,,,,,,,,,115,,,1,,,1,,,598,,,,,,50,,,,,,,,,,,1343,,,,,,,,440,,,1466,,,855,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,UNIVERSITY TOWN,CU2,1,Outbreak Districts,,,COMNet,,,,28,11,2,,,,,,,,,,,,,,,,,,,,,,,,,,,45,,,,,,2,,,442,,,,,,2,,,,,,,,,,,858,,,,,,,,303,,,1218,,,604,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,CITY,UNIVERSITY TOWN,CU3,1,Outbreak Districts,,,COMNet,,,,19,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,36,,,,,,,,,7,,,,,,3,,,,,,,,,,,202,,,,,,,,15,,,319,,,72,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,ACHINI,CU1,1,Outbreak Districts,,,COMNet,,,,407,34,14,,,,,,,,,,,,,,,,,,,,,,,,,,,41,,,1,,,8,,,,,,,,,193,,,,,,,,,,,1025,,,,,,,,330,,,1330,,,558,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,ACHINI,CU2,1,Outbreak Districts,,,COMNet,,,,366,31,15,,,,,,,,,,,,,,,,,,,,,,,,,,,33,,,,,,8,,,143,,,,,,182,,,,,,,,,,,1007,,,,,,,,367,,,1428,,,631,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,ACHINI,CU3,1,Outbreak Districts,,,COMNet,,,,207,42,11,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,,,,4,,,115,,,,,,122,,,,,,,,,,,2041,,,,,,,,707,,,710,,,330,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,BAZID KHEL,CU1,1,Outbreak Districts,,,COMNet,,,,453,175,11,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,5,,,774,,,,,,72,,,,,,,,,,,690,,,,,,,,397,,,2507,,,1476,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,BAZID KHEL,CU2,1,Outbreak Districts,,,COMNet,,,,282,107,7,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,5,,,88,,,,,,38,,,,,,,,,,,615,,,,,,,,393,,,1037,,,499,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,BAZID KHEL,CU3,1,Outbreak Districts,,,COMNet,,,,105,65,3,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,1,,,214,,,,,,,,,,,,,,,,,291,,,,,,,,207,,,624,,,273,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MASHOGAGAR,CU1,1,Outbreak Districts,Zungli AR Camp,Camp With In UC,COMNet,,,,852,101,18,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,14,,,15,,,752,,,,,,427,,,,,,,,,11,,949,,,,,,,,569,,,2537,,,1758,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MASHOGAGAR,CU2,1,Outbreak Districts,Zungli AR Camp,Camp With In UC,COMNet,,,,553,73,14,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,4,,,8,,,166,,,,,,356,,,,,,,,,,,712,,,,,,,,392,,,1292,,,812,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MASHOGAGAR,CU3,1,Outbreak Districts,Zungli AR Camp,Camp With In UC,COMNet,,,,101,53,2,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,3,,,2,,,,,,,,,50,,,,,,,,,,,,,,,,,,,,,,495,,,180,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MATTANI,CU1,1,Outbreak Districts,,,COMNet,,,,896,92,5,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,5,,,647,,,,,,77,,,,,,,,,,,906,,,,,,,,702,,,2426,,,1578,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MATTANI,CU2,1,Outbreak Districts,,,COMNet,,,,378,57,8,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,12,,,,,,,,,53,,,,,,,,,,,296,,,,,,,,314,,,891,,,482,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,MATTANI,CU3,1,Outbreak Districts,,,COMNet,,,,102,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,2,,,,,,,,,22,,,,,,,,,,,835,,,,,,,,825,,,377,,,114,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,PISHTAKHARA,CU1,1,Outbreak Districts,,,COMNet,,,,757,274,12,,,,,,,,,,,,,,,,,,,,,,,,,,,48,,,3,,,26,,,,,,,,,35,,,,,,,,,,,1229,,,,,,,,554,,,2038,,,1172,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,PISHTAKHARA,CU2,1,Outbreak Districts,,,COMNet,,,,723,428,15,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,2,,,,,,,,,397,,,,,,,,,,,809,,,,,,,,278,,,1973,,,1277,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,PISHTAKHARA,CU3,1,Outbreak Districts,,,COMNet,,,,278,222,13,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,3,,,21,,,,,,,,,50,,,,,,,,,,,2029,,,,,,,,890,,,855,,,391,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SARBAND,CU1,1,Outbreak Districts,,,COMNet,,,,1084,159,17,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,11,,,29,,,183,,,,,,402,,,,,,,,,,,987,,,,,,,,332,,,2236,,,1349,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SARBAND,CU2,1,Outbreak Districts,,,COMNet,,,,487,122,15,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,1,,,21,,,,,,,,,237,,,,,,,,,,,630,,,,,,,,256,,,1357,,,624,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SARBAND,CU3,1,Outbreak Districts,,,COMNet,,,,145,81,4,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,3,,,13,,,,,,,,,145,,,,,,,,,,,,,,,,,,,,,,585,,,202,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKH MOHAMMADI,CU1,1,Outbreak Districts,,,COMNet,,,,506,155,19,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,10,,,1394,,,,,,65,,,,,,,,,,,884,,,,,,,,321,,,3419,,,2175,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKH MOHAMMADI,CU2,1,Outbreak Districts,,,COMNet,,,,254,148,13,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,,,,6,,,416,,,,,,61,,,,,,,,,,,523,,,,,,,,19,,,1743,,,1302,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKH MOHAMMADI,CU3,1,Outbreak Districts,,,COMNet,,,,92,107,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,484,,,,,,14,,,,,,,,,,,523,,,,,,,,219,,,1284,,,910,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKHAN,CU1,1,Outbreak Districts,,,COMNet,,,,516,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,41,,,8,,,2,,,796,,,,,,75,,,,,,,,,,,,,,,,,,,,,,1686,,,958,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKHAN,CU2,1,Outbreak Districts,,,COMNet,,,,396,50,,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,3,,,3,,,25,,,,,,26,,,,,,,,,,,,,,,,,,,,,,680,,,493,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SHEIKHAN,CU3,1,Outbreak Districts,,,COMNet,,,,98,38,,,,,,,,,,,,,,,,,,,,,,,,,,,,24,,,3,,,,,,124,,,,,,43,,,,,,,,,,,,,,,,,,,,,,355,,,203,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SULEMAN KHEIL,CU1,1,Outbreak Districts,,,COMNet,,,,609,68,18,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,1,,,12,,,335,,,,,,183,,,,,,,,,,,327,,,,,,,,299,,,1935,,,993,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SULEMAN KHEIL,CU2,1,Outbreak Districts,,,COMNet,,,,380,54,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,6,,,128,,,,,,98,,,,,,,,,,,250,,,,,,,,183,,,994,,,575,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,MATTANI,SULEMAN KHEIL,CU3,1,Outbreak Districts,,,COMNet,,,,128,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,38,,,,,,,,,,,608,,,,,,,,454,,,460,,,177,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,ADEZAI,CU1,1,Outbreak Districts,,,COMNet,,,,427,24,3,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,7,,,14,,,300,,,,,,48,,,,,,,,,,,559,,,,,,,,402,,,1326,,,621,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,ADEZAI,CU2,1,Outbreak Districts,,,COMNet,,,,130,26,5,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,2,,,1,,,75,,,,,,22,,,,,,,,,,,344,,,,,,,,253,,,264,,,251,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,ADEZAI,CU3,1,Outbreak Districts,,,COMNet,,,,62,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,293,,,76,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,AZAKHEL TELABAND,CU1,1,Outbreak Districts,,,COMNet,,,,359,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,34,,,,,,6,,,,,,,,,,,359,,,,,,,,202,,,580,,,386,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,AZAKHEL TELABAND,CU2,1,Outbreak Districts,,,COMNet,,,,277,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,6,,,,,,,,,,,284,,,,,,,,219,,,494,,,294,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,AZAKHEL TELABAND,CU3,1,Outbreak Districts,,,COMNet,,,,92,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,27,,,,,,,,,,,,,,,,,107,,,,,,,,95,,,253,,,116,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER HUREZAI,CU1,1,Outbreak Districts,Badaber AR Camp,Camp With In UC,COMNet,,,,562,77,5,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,5,,,387,,,,,,201,,,,,,,,,,,362,,,,,,,,272,,,1494,,,968,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER HUREZAI,CU2,1,Outbreak Districts,Badaber AR Camp,Camp With In UC,COMNet,,,,177,50,5,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,6,,,352,,,,,,79,,,,,,,,,,,212,,,,,,,,147,,,709,,,422,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER HUREZAI,CU3,1,Outbreak Districts,Badaber AR Camp,Camp With In UC,COMNet,,,,46,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,109,,,,,,23,,,,,,,,,,,,,,,,,,,,,,233,,,70,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER MARYAMZAI,CU1,1,Outbreak Districts,,,COMNet,,,,394,69,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,,,,13,,,44,,,,,,15,,,,,,,,,,,,,,,,,,,,,,800,,,516,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER MARYAMZAI,CU2,1,Outbreak Districts,,,COMNet,,,,208,32,7,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,1,,,3,,,130,,,,,,,,,,,,,,,,,311,,,,,,,,153,,,725,,,371,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,BADABER MARYAMZAI,CU3,1,Outbreak Districts,,,COMNet,,,,60,64,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,13,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,407,,,140,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,CHAMKANI,CU1,1,Outbreak Districts,,,COMNet,,,,437,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,11,,,487,,,,,,111,,,,,,,,,,,1253,,,,,,,,525,,,1577,,,450,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,CHAMKANI,CU2,1,Outbreak Districts,,,COMNet,,,,330,41,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,10,,,259,,,,,,47,,,,,,,,,,,787,,,,,,,,281,,,1159,,,397,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,CHAMKANI,CU3,1,Outbreak Districts,,,COMNet,,,,139,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,43,,,,,,,,,,,2036,,,,,,,,786,,,483,,,101,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MARYAM ZAI,CU1,1,Outbreak Districts,,,COMNet,,,,334,40,1,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,6,,,,,,65,,,,,,2,,,,,,,,,,,313,,,,,,,,332,,,615,,,436,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MARYAM ZAI,CU2,1,Outbreak Districts,,,COMNet,,,,183,43,4,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,1,,,3,,,,,,,,,,,,,,,,,,,,187,,,,,,,,230,,,498,,,251,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MARYAM ZAI,CU3,1,Outbreak Districts,,,COMNet,,,,80,71,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,1,,,,,,,,,,,,2,,,,,,,,,,,477,,,,,,,,520,,,210,,,102,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA KACHORI,CU1,1,Outbreak Districts,Mera Kachori AR Camp,Camp With In UC,COMNet,,,,801,275,9,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,2,,,16,,,375,,,,,,417,,,,,,,,,,,1412,,,,,,,,968,,,2352,,,1349,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA KACHORI,CU2,1,Outbreak Districts,Mera Kachori AR Camp,Camp With In UC,COMNet,,,,409,181,6,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,3,,,13,,,597,,,,,,269,,,,,,,,,,,1073,,,,,,,,560,,,1308,,,589,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA KACHORI,CU3,1,Outbreak Districts,Mera Kachori AR Camp,Camp With In UC,COMNet,,,,113,132,8,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,4,,,10,,,,,,119,,,,,,,,,,,,,,,,,,,,,,721,,,198,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA SUREZAI PAYAN,CU1,1,Outbreak Districts,,,COMNet,,,,292,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,,,,2,,,131,,,,,,196,,,,,,,,,,,652,,,,,,,,193,,,912,,,429,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA SUREZAI PAYAN,CU2,1,Outbreak Districts,,,COMNet,,,,189,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,,,,649,,,,,,100,,,,,,,,,,,380,,,,,,,,177,,,1333,,,890,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MERA SUREZAI PAYAN,CU3,1,Outbreak Districts,,,COMNet,,,,49,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,2,,,,,,108,,,,,,20,,,,,,,,,,,,,,,,,,,,,,299,,,130,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MUSAZAI,CU1,1,Outbreak Districts,Zindai AR Camp,Camp With In UC,COMNet,,,,684,269,6,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,,,,7,,,411,,,,,,387,,,,,,,,,,,665,,,,,,,,343,,,2165,,,1471,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MUSAZAI,CU2,1,Outbreak Districts,Zindai AR Camp,Camp With In UC,COMNet,,,,429,127,1,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,2,,,,,,,,,193,,,,,,,,,,,441,,,,,,,,189,,,1035,,,584,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,MUSAZAI,CU3,1,Outbreak Districts,Zindai AR Camp,Camp With In UC,COMNet,,,,71,135,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,,,,,63,,,,,,,,,,,1106,,,,,,,,532,,,410,,,162,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SHERAKERA,CU1,1,Outbreak Districts,,,COMNet,,,,121,8,10,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,2,,,,,,,,,,,,8,,,,,,,,,,,329,,,,,,,,223,,,317,,,163,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SHERAKERA,CU2,1,Outbreak Districts,,,COMNet,,,,140,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,47,,,,,,14,,,,,,,,,,,182,,,,,,,,143,,,403,,,211,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SHERAKERA,CU3,1,Outbreak Districts,,,COMNet,,,,59,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,125,,,55,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI BALA,CU1,1,Outbreak Districts,,,COMNet,,,,112,52,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,2,,,184,,,,,,,,,,,,,,,,,295,,,,,,,,139,,,499,,,291,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI BALA,CU2,1,Outbreak Districts,,,COMNet,,,,115,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,2,,,,,,,,,,,,,,,,,,,,269,,,,,,,,108,,,347,,,169,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI BALA,CU3,1,Outbreak Districts,,,COMNet,,,,23,31,3,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,55,,,,,,,,92,,,121,,,42,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI PAYAN,CU1,1,Outbreak Districts,,,COMNet,,,,342,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,5,,,,,,,,,116,,,,,,,,,,,345,,,,,,,,439,,,604,,,396,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI PAYAN,CU2,1,Outbreak Districts,,,COMNet,,,,210,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,3,,,127,,,,,,25,,,,,,,,,,,246,,,,,,,,221,,,609,,,388,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,SUREZAI PAYAN,CU3,1,Outbreak Districts,,,COMNet,,,,70,31,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,,,,,,,,,,,,,,,,,192,,,108,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR BALA,CU1,1,Outbreak Districts,"Miskeen AR Camp, Maulvi Khalis AR Camp, Nusrat Maina AR Camp and Baghbanan AR Camp",Camp With In UC,COMNet,,,,558,42,5,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,11,,,13,,,,,,,,,330,,,,,,,,,,,515,,,,,,,,578,,,1268,,,643,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR BALA,CU2,1,Outbreak Districts,"Miskeen AR Camp, Maulvi Khalis AR Camp, Nusrat Maina AR Camp and Baghbanan AR Camp",Camp With In UC,COMNet,,,,310,9,7,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,7,,,,,,,,,150,,,,,,,,,,,474,,,,,,,,493,,,997,,,354,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR BALA,CU3,1,Outbreak Districts,"Miskeen AR Camp, Maulvi Khalis AR Camp, Nusrat Maina AR Camp and Baghbanan AR Camp",Camp With In UC,COMNet,,,,131,7,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,60,,,,,,,,,,,1144,,,,,,,,722,,,349,,,67,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR MIANA,CU1,1,Outbreak Districts,,,COMNet,,,,254,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,473,,,,,,,,177,,,583,,,252,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR MIANA,CU2,1,Outbreak Districts,,,COMNet,,,,53,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,28,,,,,,,,,,,290,,,,,,,,135,,,218,,,61,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR MIANA,CU3,1,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,171,,,,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR PAYAN,CU1,1,Outbreak Districts,,,COMNet,,,,307,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,10,,,9,,,18,,,,,,5,,,,,,,,,,,323,,,,,,,,159,,,540,,,368,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR PAYAN,CU2,1,Outbreak Districts,,,COMNet,,,,242,36,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,6,,,,,,,,,,,190,,,,,,,,108,,,433,,,305,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SADDAR,URMAR PAYAN,CU3,1,Outbreak Districts,,,COMNet,,,,26,7,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,543,,,,,,,,261,,,147,,,35,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,BUDHNI,CU1,1,Outbreak Districts,,,COMNet,,,,229,105,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,340,,,,,,28,,,,,,,,,,,758,,,,,,,,316,,,1207,,,691,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,BUDHNI,CU2,1,Outbreak Districts,,,COMNet,,,,85,49,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,104,,,,,,,,,,,,,,,,,529,,,,,,,,236,,,610,,,263,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,BUDHNI,CU3,1,Outbreak Districts,,,COMNet,,,,33,25,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,95,,,,,,5,,,,,,,,,,,1295,,,,,,,,554,,,580,,,198,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,CHAGARMATI,CU1,1,Outbreak Districts,,,COMNet,,,,216,49,3,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,3,,,100,,,,,,6,,,,,,,,,,,638,,,,,,,,210,,,764,,,401,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,CHAGARMATI,CU2,1,Outbreak Districts,,,COMNet,,,,186,46,35,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,4,,,16,,,,,,3,,,,,,,,,,,502,,,,,,,,169,,,555,,,143,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,CHAGARMATI,CU3,1,Outbreak Districts,,,COMNet,,,,39,5,5,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,11,,,,,,1,,,,,,,,,,,,,,,,,,,,,,129,,,46,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,DAG,CU1,1,Outbreak Districts,,,COMNet,,,,435,66,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,17,,,106,,,,,,156,,,,,,,,,,,877,,,,,,,,464,,,1288,,,637,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,DAG,CU2,1,Outbreak Districts,,,COMNet,,,,253,70,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,37,,,,,,120,,,,,,,,,,,624,,,,,,,,305,,,830,,,403,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,DAG,CU3,1,Outbreak Districts,,,COMNet,,,,60,59,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,478,,,127,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GARHI SHER DAD,CU1,1,Outbreak Districts,,,COMNet,,,,181,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,57,,,,,,2,,,278,,,,,,15,,,,,,,,,,,579,,,,,,,,249,,,954,,,574,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GARHI SHER DAD,CU2,1,Outbreak Districts,,,COMNet,,,,116,8,1,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,,,,,,,53,,,,,,11,,,,,,,,,,,332,,,,,,,,171,,,447,,,207,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GARHI SHER DAD,CU3,1,Outbreak Districts,,,COMNet,,,,18,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,145,,,22,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GULBELA,CU1,1,Outbreak Districts,Naguman AR Camp,Camp With In UC,COMNet,,,,306,53,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,21,,,,,,,,,,,,,,,,,947,,,,,,,,715,,,590,,,384,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GULBELA,CU2,1,Outbreak Districts,Naguman AR Camp,Camp With In UC,COMNet,,,,228,18,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,,,,83,,,,,,,,,,,651,,,,,,,,401,,,483,,,298,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,GULBELA,CU3,1,Outbreak Districts,Naguman AR Camp,Camp With In UC,COMNet,,,,33,4,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,643,,,,,,,,327,,,102,,,40,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,HARYANA PAYAN,CU1,1,Outbreak Districts,Khurasan AR Camp,Camp With In UC,COMNet,,,,750,77,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,527,,,,,,244,,,,,,,,,,,1256,,,,,,,,436,,,1857,,,1138,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,HARYANA PAYAN,CU2,1,Outbreak Districts,Khurasan AR Camp,Camp With In UC,COMNet,,,,303,58,54,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,,,,,,,134,,,,,,,,,,,656,,,,,,,,295,,,878,,,420,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,HARYANA PAYAN,CU3,1,Outbreak Districts,Khurasan AR Camp,Camp With In UC,COMNet,,,,106,55,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,18,,,,,,35,,,,,,,,,,,1981,,,,,,,,696,,,200,,,49,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,JOGANI,CU1,1,Outbreak Districts,,,COMNet,,,,183,29,2,,,,,,,,,,,,,,,,,,,,,,,,,,,61,,,,,,2,,,484,,,,,,95,,,,,,,,,,,548,,,,,,,,278,,,940,,,678,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,JOGANI,CU2,1,Outbreak Districts,,,COMNet,,,,86,9,4,,,,,,,,,,,,,,,,,,,,,,,,,,,27,,,,,,,,,32,,,,,,41,,,,,,,,,,,279,,,,,,,,131,,,366,,,171,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,JOGANI,CU3,1,Outbreak Districts,,,COMNet,,,,7,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,1,,,7,,,,,,1,,,,,,,,,,,932,,,,,,,,401,,,179,,,37,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KAFOOR DHERI,CU1,1,Outbreak Districts,,,COMNet,,,,462,77,7,,,,,,,,,,,,,,,,,,,,,,,,,,,35,,,,,,2,,,276,,,,,,86,,,,,,,,,,,334,,,,,,,,161,,,1621,,,888,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KAFOOR DHERI,CU2,1,Outbreak Districts,,,COMNet,,,,236,59,4,,,,,,,,,,,,,,,,,,,,,,,,,,,25,,,,,,,,,54,,,,,,103,,,,,,,,,,,184,,,,,,,,89,,,787,,,393,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KAFOOR DHERI,CU3,1,Outbreak Districts,,,COMNet,,,,102,55,1,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,,,,1,,,52,,,,,,15,,,,,,,,,,,,,,,,,,,,,,500,,,243,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANIZA,CU1,1,Outbreak Districts,,,COMNet,,,,379,63,22,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,,,,,,,264,,,,,,110,,,,,,,,,,,1038,,,,,,,,524,,,946,,,557,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANIZA,CU2,1,Outbreak Districts,,,COMNet,,,,149,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,,,,,,,,,,36,,,,,,,,,,,652,,,,,,,,304,,,430,,,190,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANIZA,CU3,1,Outbreak Districts,,,COMNet,,,,79,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,2,,,44,,,,,,5,,,,,,,,,,,,,,,,,,,,,,244,,,129,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANKOLA,CU1,1,Outbreak Districts,,,COMNet,,,,237,50,15,,,,,,,,,,,,,,,,,,,,,,,,,,,48,,,,,,3,,,574,,,,,,77,,,,,,,,,,,1260,,,,,,,,488,,,1418,,,919,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANKOLA,CU2,1,Outbreak Districts,,,COMNet,,,,95,35,8,,,,,,,,,,,,,,,,,,,,,,,,,,,29,,,,,,7,,,140,,,,,,48,,,,,,,,,,,869,,,,,,,,356,,,702,,,306,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KANKOLA,CU3,1,Outbreak Districts,,,COMNet,,,,43,52,9,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,1,,,,,,67,,,,,,123,,,,,,,,,,,,,,,,,,,,,,321,,,109,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KHAZANA,CU1,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,1061,82,13,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,17,,,,,,,,,328,,,,,,,,,,,939,,,,,,,,599,,,1913,,,1240,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KHAZANA,CU2,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,338,38,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,98,,,,,,,,,,,594,,,,,,,,397,,,979,,,391,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,KHAZANA,CU3,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,67,13,5,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,40,,,,,,,,,,,79,,,,,,,,57,,,557,,,106,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LALA KALAY,CU1,1,Outbreak Districts,,,COMNet,,,,438,108,5,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,13,,,9,,,115,,,,,,25,,,,,,,,,,,1125,,,,,,,,536,,,1017,,,625,
-Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LALA KALAY,CU2,1,Outbreak Districts,,,COMNet,,,,221,161,3,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,3,,,3,,,293,,,,,,49,,,,,,,,,,,714,,,,,,,,281,,,659,,,243,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LALA KALAY,CU2,1,Outbreak Districts,,,COMNet,,,,136,51,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,293,,,,,,49,,,,,,,,,,,714,,,,,,,,281,,,406,,,150,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LALA KALAY,CU3,1,Outbreak Districts,,,COMNet,,,,37,24,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,26,,,,,,22,,,,,,,,,,,1839,,,,,,,,817,,,274,,,58,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LARAMA,CU1,1,Outbreak Districts,,,COMNet,,,,816,59,28,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,2,,,4,,,123,,,,,,,,,,,,,,,,,662,,,,,,,,476,,,1621,,,1052,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LARAMA,CU2,1,Outbreak Districts,,,COMNet,,,,442,18,9,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,5,,,53,,,,,,,,,,,,,,,,,467,,,,,,,,267,,,944,,,551,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,LARAMA,CU3,1,Outbreak Districts,,,COMNet,,,,90,29,1,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,,,,,1134,,,,,,,,,,,1126,,,,,,,,686,,,309,,,117,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,MATHRA,CU1,1,Outbreak Districts,,,COMNet,,,,614,116,6,,,,,,,,,,,,,,,,,,,,,,,,,,,60,,,1,,,3,,,833,,,,,,114,,,,,,,,,,,865,,,,,,,,575,,,2780,,,1657,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,MATHRA,CU2,1,Outbreak Districts,,,COMNet,,,,370,79,4,,,,,,,,,,,,,,,,,,,,,,,,,,,43,,,,,,6,,,398,,,,,,74,,,,,,,,,,,1113,,,,,,,,884,,,1723,,,928,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,MATHRA,CU3,1,Outbreak Districts,,,COMNet,,,,111,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,3,,,,,,70,,,,,,4,,,,,,,,,,,36,,,,,,,,18,,,508,,,199,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,NAHAQI,CU1,1,Outbreak Districts,,,COMNet,,,,701,98,5,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,6,,,,,,,,,,,,,,,,,,,,1088,,,,,,,,559,,,1366,,,901,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,NAHAQI,CU2,1,Outbreak Districts,,,COMNet,,,,217,29,4,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,,,,,,,,,,,,,,,,,,,,,733,,,,,,,,436,,,427,,,289,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,NAHAQI,CU3,1,Outbreak Districts,,,COMNet,,,,74,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,842,,,564,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAJAGI,CU1,1,Outbreak Districts,,,COMNet,,,,1176,177,13,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,11,,,87,,,,,,788,,,,,,,,,,,1644,,,,,,,,802,,,2144,,,1535,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAJAGI,CU2,1,Outbreak Districts,,,COMNet,,,,517,112,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,376,,,,,,,,,,,995,,,,,,,,513,,,1249,,,729,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAJAGI,CU3,1,Outbreak Districts,,,COMNet,,,,121,161,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,162,,,,,,,,,,,995,,,,,,,,513,,,824,,,332,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAKHA GHULAM,CU1,1,Outbreak Districts,,,COMNet,,,,274,100,15,,,,,,,,,,,,,,,,,,,,,,,,,,,49,,,14,,,14,,,68,,,,,,81,,,,,,,,,,,1881,,,,,,,,898,,,1134,,,577,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAKHA GHULAM,CU2,1,Outbreak Districts,,,COMNet,,,,161,65,18,,,,,,,,,,,,,,,,,,,,,,,,,,,22,,,19,,,9,,,,,,,,,54,,,,,,,,,,,1269,,,,,,,,631,,,922,,,303,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PAKHA GHULAM,CU3,1,Outbreak Districts,,,COMNet,,,,20,42,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,15,,,,,,,,,,,,,,,,,,,,,,521,,,67,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PANAM DHERI,CU1,1,Outbreak Districts,,,COMNet,,,,415,101,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,151,,,,,,55,,,,,,,,,,,748,,,,,,,,310,,,1155,,,699,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PANAM DHERI,CU2,1,Outbreak Districts,,,COMNet,,,,330,101,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,75,,,,,,91,,,,,,,,,,,492,,,,,,,,221,,,962,,,526,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,PANAM DHERI,CU3,1,Outbreak Districts,,,COMNet,,,,67,60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,,,,,,,,,,,,,,,,,,,,,,453,,,128,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SAEEDABAD,CU1,1,Outbreak Districts,Adezai AR Camp,Camp With In UC,COMNet,,,,266,22,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,2,,,38,,,,,,11,,,,,,,,,,,614,,,,,,,,336,,,613,,,337,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SAEEDABAD,CU2,1,Outbreak Districts,Adezai AR Camp,Camp With In UC,COMNet,,,,116,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,2,,,24,,,,,,,,,,,,,,,,,370,,,,,,,,230,,,377,,,155,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SAEEDABAD,CU3,1,Outbreak Districts,Adezai AR Camp,Camp With In UC,COMNet,,,,31,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,115,,,,,,,,80,,,192,,,35,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SHAHI BALA,CU1,1,Outbreak Districts,,,COMNet,,,,440,150,3,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,4,,,,,,,,,136,,,,,,,,,,,932,,,,,,,,2440,,,1341,,,645,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SHAHI BALA,CU2,1,Outbreak Districts,,,COMNet,,,,228,159,1,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,14,,,53,,,,,,94,,,,,,,,,,,681,,,,,,,,435,,,984,,,437,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,SHAHI BALA,CU3,1,Outbreak Districts,,,COMNet,,,,128,316,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,45,,,,,,,,,,,,,,,,,,,,,,503,,,159,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,TUKHTABAD,CU1,1,Outbreak Districts,,,COMNet,,,,270,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,,,,6,,,95,,,,,,8,,,,,,,,,,,576,,,,,,,,255,,,762,,,371,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,TUKHTABAD,CU2,1,Outbreak Districts,,,COMNet,,,,184,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,4,,,50,,,,,,23,,,,,,,,,,,664,,,,,,,,290,,,543,,,268,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,TUKHTABAD,CU3,1,Outbreak Districts,,,COMNet,,,,43,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,3,,,450,,,,,,1,,,,,,,,,,,187,,,,,,,,78,,,718,,,361,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,WADPAGA,CU1,1,Outbreak Districts,,,COMNet,,,,414,109,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,19,,,525,,,,,,55,,,,,,,,,1,,1595,,,,,,,,711,,,1743,,,1107,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,WADPAGA,CU2,1,Outbreak Districts,,,COMNet,,,,150,69,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,5,,,234,,,,,,40,,,,,,,,,,,1110,,,,,,,,319,,,1044,,,507,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SHAH ALAM,WADPAGA,CU3,1,Outbreak Districts,,,COMNet,,,,44,63,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,48,,,,,,4,,,,,,,,,,,1590,,,,,,,,720,,,501,,,175,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,AKHOON ABAD,CU1,1,Outbreak Districts,,,COMNet,,,,393,160,13,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,11,,,,,,,,,560,,,,,,,,,,,429,,,,,,,,65,,,783,,,591,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,AKHOON ABAD,CU2,1,Outbreak Districts,,,COMNet,,,,176,128,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,3,,,,,,,,,247,,,,,,,,,,,196,,,,,,,,37,,,691,,,319,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,AKHOON ABAD,CU3,1,Outbreak Districts,,,COMNet,,,,32,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,36,,,,,,,,,,,739,,,,,,,,114,,,295,,,57,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,BHANA MARI,CU1,1,Outbreak Districts,,,COMNet,,,,242,69,,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,7,,,18,,,,,,47,,,,,,,,,,,738,,,,,,,,134,,,425,,,325,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,BHANA MARI,CU2,1,Outbreak Districts,,,COMNet,,,,139,42,3,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,,,,4,,,15,,,,,,54,,,,,,,,,,,552,,,,,,,,143,,,426,,,228,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,BHANA MARI,CU3,1,Outbreak Districts,,,COMNet,,,,32,26,8,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,,,,1,,,9,,,,,,3,,,,,,,,,,,,,,,,,,,,,,147,,,55,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,CANTT WARD 5,CU1,1,Outbreak Districts,,,COMNet,,,,95,24,3,,,,,,,,,,,,,,,,,,,,,,,,,,,26,,,7,,,22,,,,,,,,,,,,,,,,,,,,441,,,,,,,,60,,,226,,,200,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,CANTT WARD 5,CU2,1,Outbreak Districts,,,COMNet,,,,47,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,6,,,1,,,17,,,,,,,,,,,,,,,,,1120,,,,,,,,25,,,161,,,77,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,CANTT WARD 5,CU3,1,Outbreak Districts,,,COMNet,,,,21,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,5,,,7,,,,,,,,,,,,,,,,,,,,110,,,,,,,,12,,,175,,,50,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DEH BAHADAR,CU1,1,Outbreak Districts,,,COMNet,,,,696,89,44,,,,,,,,,,,,,,,,,,,,,,,,,,,164,,,9,,,26,,,404,,,,,,196,,,,,,,,,,,1371,,,,,,,,626,,,2650,,,1484,
-Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DEH BAHADAR,CU2,1,Outbreak Districts,,,COMNet,,,,642,87,39,,,,,,,,,,,,,,,,,,,,,,,,,,,112,,,2,,,11,,,157,,,,,,170,,,,,,,,,,,862,,,,,,,,440,,,2227,,,1141,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DEH BAHADAR,CU2,1,Outbreak Districts,,,COMNet,,,,642,85,39,,,,,,,,,,,,,,,,,,,,,,,,,,,112,,,2,,,11,,,157,,,,,,170,,,,,,,,,,,862,,,,,,,,440,,,2227,,,1141,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DEH BAHADAR,CU3,1,Outbreak Districts,,,COMNet,,,,248,38,14,,,,,,,,,,,,,,,,,,,,,,,,,,,90,,,,,,6,,,,,,,,,38,,,,,,,,,,,,,,,,,,,,,,1041,,,383,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DERI BAGHBANAN,CU1,1,Outbreak Districts,,,COMNet,,,,201,39,5,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,2,,,8,,,,,,,,,56,,,,,,,,,,,641,,,,,,,,126,,,616,,,291,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DERI BAGHBANAN,CU2,1,Outbreak Districts,,,COMNet,,,,81,17,5,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,1,,,6,,,55,,,,,,19,,,,,,,,,,,486,,,,,,,,91,,,516,,,182,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,DERI BAGHBANAN,CU3,1,Outbreak Districts,,,COMNet,,,,40,12,11,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,6,,,,,,,,,10,,,,,,,,,,,203,,,,,,,,71,,,290,,,65,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 1,CU1,1,Outbreak Districts,,,COMNet,,,,401,107,3,,,,,,,,,,,,,,,,,,,,,,,,,,,46,,,2,,,3,,,274,,,,,,191,,,,,,,,,,,537,,,,,,,,120,,,1782,,,830,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 1,CU2,1,Outbreak Districts,,,COMNet,,,,290,86,,,,,,,,,,,,,,,,,,,,,,,,,,,,39,,,2,,,,,,21,,,,,,98,,,,,,,,,,,330,,,,,,,,71,,,1236,,,449,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 1,CU3,1,Outbreak Districts,,,COMNet,,,,357,131,,,,,,,,,,,,,,,,,,,,,,,,,,,,28,,,7,,,,,,,,,,,,99,,,,,,,,,,,906,,,,,,,,200,,,937,,,360,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 2,CU1,1,Outbreak Districts,,,COMNet,,,,1413,224,29,,,,,,,,,,,,,,,,,,,,,,,,,,,18,,,27,,,8,,,269,,,,,,884,,,,,,,,,,,1463,,,,,,,,581,,,3634,,,2164,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 2,CU2,1,Outbreak Districts,,,COMNet,,,,1228,113,8,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,3,,,14,,,189,,,,,,621,,,,,,,,,,,747,,,,,,,,336,,,2523,,,1677,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,HAZARKHWANI 2,CU3,1,Outbreak Districts,,,COMNet,,,,520,92,2,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,9,,,3,,,88,,,,,,276,,,,,,,,,,,,,,,,,,,,,,841,,,527,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,KAKSHAL 2,CU1,1,Outbreak Districts,,,COMNet,,,,111,22,4,,,,,,,,,,,,,,,,,,,,,,,,,,,42,,,3,,,4,,,141,,,,,,36,,,,,,,,,,,228,,,,,,,,43,,,524,,,298,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,KAKSHAL 2,CU2,1,Outbreak Districts,,,COMNet,,,,91,17,11,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,3,,,3,,,29,,,,,,17,,,,,,,,,,,210,,,,,,,,44,,,398,,,164,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,KAKSHAL 2,CU3,1,Outbreak Districts,,,COMNet,,,,24,5,2,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,2,,,,,,63,,,,,,5,,,,,,,,,,,111,,,,,,,,25,,,232,,,52,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,LANDI ARBAB,CU1,1,Outbreak Districts,,,COMNet,,,,375,157,16,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,9,,,400,,,,,,113,,,,,,,,,,,1070,,,,,,,,334,,,1348,,,784,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,LANDI ARBAB,CU2,1,Outbreak Districts,,,COMNet,,,,274,119,10,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,2,,,9,,,183,,,,,,32,,,,,,,,,,,1203,,,,,,,,402,,,1174,,,531,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,LANDI ARBAB,CU3,1,Outbreak Districts,,,COMNet,,,,93,85,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,3,,,,,,,,,25,,,,,,,,,,,,,,,,,,,,,,442,,,143,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA JADEED,CU1,1,Outbreak Districts,,,COMNet,,,,536,114,3,,,,,,,,,,,,,,,,,,,,,,,,,,,27,,,,,,3,,,44,,,,,,301,,,,,,,,,,,1515,,,,,,,,317,,,2233,,,683,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA JADEED,CU2,1,Outbreak Districts,,,COMNet,,,,486,133,4,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,,,,,,,8,,,,,,331,,,,,,,,,,,952,,,,,,,,186,,,2177,,,650,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA JADEED,CU3,1,Outbreak Districts,,,COMNet,,,,135,77,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,5,,,3,,,,,,,,,150,,,,,,,,,,,,,,,,,,,,,,979,,,178,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA QADEEM,CU1,1,Outbreak Districts,,,COMNet,,,,127,46,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,4,,,80,,,,,,16,,,,,,,,,,,849,,,,,,,,111,,,620,,,270,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA QADEEM,CU2,1,Outbreak Districts,,,COMNet,,,,72,37,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,10,,,,,,,,,,,805,,,,,,,,106,,,440,,,115,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,NOTHIA QADEEM,CU3,1,Outbreak Districts,,,COMNet,,,,67,99,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,,,315,,,,,,,,42,,,284,,,118,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN1,CU1,1,Outbreak Districts,,,COMNet,,,,779,264,22,,,,,,,,,,,,,,,,,,,,,,,,,,,49,,,4,,,25,,,201,,,,,,264,,,,,,,,,,,1155,,,,,,,,348,,,2549,,,1402,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN1,CU2,1,Outbreak Districts,,,COMNet,,,,736,227,33,,,,,,,,,,,,,,,,,,,,,,,,,,,33,,,2,,,9,,,11,,,,,,167,,,,,,,,,,,1295,,,,,,,,346,,,1921,,,1082,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN1,CU3,1,Outbreak Districts,,,COMNet,,,,231,135,3,,,,,,,,,,,,,,,,,,,,,,,,,,,21,,,,,,4,,,,,,,,,82,,,,,,,,,,,,,,,,,,,,,,980,,,282,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN2,CU1,1,Outbreak Districts,,,COMNet,,,,412,32,19,,,,,,,,,,,,,,,,,,,,,,,,,,,23,,,4,,,4,,,,,,,,,215,,,,,,,,,,,246,,,,,,,,83,,,657,,,481,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN2,CU2,1,Outbreak Districts,,,COMNet,,,,181,18,29,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,1,,,1,,,30,,,,,,93,,,,,,,,,,,293,,,,,,,,122,,,495,,,266,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHAHEEN MUSLIM TWN2,CU3,1,Outbreak Districts,,,COMNet,,,,34,8,10,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,2,,,,,,10,,,,,,16,,,,,,,,,,,,,,,,,,,,,,228,,,59,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHEIKH JUNAID ABAD,CU1,1,Outbreak Districts,,,COMNet,,,,161,244,19,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,3,,,7,,,126,,,,,,138,,,,,,,,,,,763,,,,,,,,127,,,704,,,386,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHEIKH JUNAID ABAD,CU2,1,Outbreak Districts,,,COMNet,,,,88,128,8,,,,,,,,,,,,,,,,,,,,,,,,,,,13,,,,,,10,,,143,,,,,,82,,,,,,,,,,,434,,,,,,,,105,,,660,,,271,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,SHEIKH JUNAID ABAD,CU3,1,Outbreak Districts,,,COMNet,,,,51,62,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,39,,,,,,22,,,,,,,,,,,1197,,,,,,,,232,,,285,,,77,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,WAZIR BAGH,CU1,1,Outbreak Districts,,,COMNet,,,,198,19,7,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,8,,,451,,,,,,135,,,,,,,,,,,568,,,,,,,,104,,,1181,,,704,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,WAZIR BAGH,CU2,1,Outbreak Districts,,,COMNet,,,,159,49,1,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,185,,,,,,135,,,,,,,,,,,426,,,,,,,,103,,,712,,,425,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,WAZIR BAGH,CU3,1,Outbreak Districts,,,COMNet,,,,41,107,5,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,72,,,,,,,,,,,50,,,,,,,,20,,,336,,,165,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 1,CU1,1,Outbreak Districts,,,COMNet,,,,240,81,27,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,,,,,316,,,,,,,,,,,356,,,,,,,,,,,351,,,345,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 1,CU2,1,Outbreak Districts,,,COMNet,,,,115,78,16,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,3,,,20,,,,,,147,,,,,,,,,,,248,,,,,,,,,,,253,,,225,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 1,CU3,1,Outbreak Districts,,,COMNet,,,,85,162,13,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,106,,,,,,200,,,,,,,,,,,,,,,,,,,,,,223,,,211,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 2,CU1,1,Outbreak Districts,,,COMNet,,,,315,13,37,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,11,,,10,,,,,,,,,328,,,,,,,,,,,182,,,,,,,,50,,,532,,,375,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 2,CU2,1,Outbreak Districts,,,COMNet,,,,190,42,36,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,9,,,8,,,,,,,,,227,,,,,,,,,,,72,,,,,,,,43,,,388,,,285,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 2,CU3,1,Outbreak Districts,,,COMNet,,,,21,1,16,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,3,,,6,,,,,,,,,22,,,,,,,,,,,267,,,,,,,,92,,,131,,,48,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 3,CU1,1,Outbreak Districts,,,COMNet,,,,482,121,48,,,,,,,,,,,,,,,,,,,,,,,,,,,49,,,,,,18,,,100,,,,,,405,,,,,,,,,,,347,,,,,,,,66,,,1083,,,913,
 Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 3,CU2,1,Outbreak Districts,,,COMNet,,,,310,48,69,,,,,,,,,,,,,,,,,,,,,,,,,,,33,,,,,,20,,,40,,,,,,288,,,,,,,,,,,312,,,,,,,,69,,,741,,,560,
+Ext. Age Peshawar/Khyber Dec 26,PESHAWAR,SMT,YAKATOOT 3,CU3,1,Outbreak Districts,,,COMNet,,,,92,54,22,,,,,,,,,,,,,,,,,,,,,,,,,,,24,,,,,,10,,,47,,,,,,107,,,,,,,,,,,123,,,,,,,,37,,,285,,,203,
 NID FEB 2026,NOWSHERA,NOWSHERA,AMANGARH,AC1,2,Risk Reduction,,,Non COMNet,,,,,,,36,3,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,190,,,40
 NID FEB 2026,NOWSHERA,NOWSHERA,AZAKHEL BALA,AC1,2,Risk Reduction,,,COMNet,,,,,,,13,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,146,,,20
 NID FEB 2026,NOWSHERA,NOWSHERA,AZAKHEL PAYAN,AC1,2,Risk Reduction,,,Non COMNet,,,,,,,8,2,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,5,,,,,,,,,,,,,,,190,,,17
@@ -10749,6 +10889,167 @@ NID December 2026,MOHMAND,HALEEMZAI,KASSI,AC3,2,Outbreak Districts,,,COMNet,,,,,
 NID December 2026,MOHMAND,EKKAGHUND,EKKAGHUND,AC3,2,Outbreak Districts,AR CAMP,Camp With In UC,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,5
 NID December 2026,MOHMAND,HALEEMZAI,GHALLANAI,AC3,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,5
 NID December 2026,MOHMAND,KHAWEZAI,JUMA KHEL,AC3,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,7
+NID December 2026,CHARSADA,CHARSADDA,MC-1 CHARSADDA,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40,,,6
+NID December 2026,CHARSADA,CHARSADDA,AGRA,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,9
+NID December 2026,CHARSADA,CHARSADDA,HISARA YASENZAI,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,
+NID December 2026,CHARSADA,TANGI,DHAKKI,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,
+NID December 2026,CHARSADA,CHARSADDA,KHANMAI,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,2
+NID December 2026,CHARSADA,CHARSADDA,DHERI ZARDAD,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,2
+NID December 2026,CHARSADA,TANGI,MC TANGI,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40,,,10
+NID December 2026,CHARSADA,TANGI,SHERPAO,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,
+NID December 2026,CHARSADA,CHARSADDA,RAJJAR 1,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,6
+NID December 2026,CHARSADA,SHABQADAR,HAJIZAI,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,7
+NID December 2026,CHARSADA,CHARSADDA,UTMANZAI,,2,Maintenance,AR Camp Utmanzai,Camp With In UC,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,4
+NID December 2026,CHARSADA,SHABQADAR,MATA MUGHAL KHEL,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,4
+NID December 2026,CHARSADA,TANGI,HARICHAND,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,5
+NID December 2026,CHARSADA,SHABQADAR,MC-1 SHABQADAR,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,40,,,12
+NID December 2026,CHARSADA,CHARSADDA,MC-4 CHARSADDA,,2,Maintenance,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,
+NID December 2026,PESHAWAR,SADDAR,URMAR PAYAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,10,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,543,,,,,,,,261,,,60,,,14
+NID December 2026,CHARSADA,SHABQADAR,BATTAGRAM,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,11
+NID December 2026,PESHAWAR,SHAH ALAM,GARHI SHER DAD,AC1,1,Outbreak Districts,,,COMNet,,,,,,,29,1,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,1,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,225,,,35
+NID December 2026,CHARSADA,SHABQADAR,MC-2 SHABQADAR,,2,Maintenance,,,Non COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,6
+NID December 2026,PESHAWAR,SADDAR,SUREZAI PAYAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,75,18,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,14,,,,,,,1,,,,,,,,,,,,,,,178,,,101
+NID December 2026,PESHAWAR,SMT,YAKATOOT 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,14,12,26,,,,,,,,,,,,,,,,,,,,,,,,,6,,,16,,,3,,,,,,,,,26,,,,,,,,,,,267,,,,,,,,92,,,184,,,68
+NID December 2026,KHYBER,LANDI KOTAL,STATION,AC3,1,Risk Reduction,,,COMNet,,,,,,,24,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,3,,,3,,,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,217,,,32
+NID December 2026,KHYBER,LANDI KOTAL,KHUGA KHEL,AC3,1,Risk Reduction,,,COMNet,,,,,,,39,1,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,5,,,,,,,9,,,,,,,,,,,,,,,219,,,49
+NID December 2026,KHYBER,LANDI KOTAL,TORKHAM,AC3,1,Risk Reduction,,,COMNet,,,,,,,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,,,15
+NID December 2026,KHYBER,BARA,TAUDA CHEENA,AC3,1,Risk Reduction,,,COMNet,,,,,,,23,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,152,,,30
+NID December 2026,KHYBER,BARA,MILWARD A,AC3,1,Risk Reduction,,,COMNet,,,,,,,79,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,150,,,84
+NID December 2026,KHYBER,BARA,SPEEN QABAR,AC3,1,Risk Reduction,,,COMNet,,,,,,,53,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,172,,,63
+NID December 2026,KHYBER,BARA,GANDAO,AC3,1,Risk Reduction,,,COMNet,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,40,,,65,,,18
+NID December 2026,KHYBER,BARA,SHALOBAR,AC3,1,Risk Reduction,,,COMNet,,,,,,,60,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,205,,,64
+NID December 2026,KHYBER,BARA,AKAKHEL MAIRA,AC3,1,Risk Reduction,,,COMNet,,,,,,,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,220,,,29
+NID December 2026,KHYBER,LANDI KOTAL,PIROKHEL,AC3,1,Risk Reduction,,,COMNet,,,,,,,22,2,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,5,,,,,,,,,,,,,,,186,,,29
+NID December 2026,KHYBER,JAMRUD,PAINDI LALMA,AC3,1,Risk Reduction,,,COMNet,,,,,,,3,4,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,115,,,8
+NID December 2026,KHYBER,JAMRUD,LOWARA MIANA,AC3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,105,,,1
+NID December 2026,KHYBER,JAMRUD,GHUNDI A,AC3,1,Risk Reduction,,,COMNet,,,,,,,19,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,160,,,20
+NID December 2026,PESHAWAR,CITY,REGI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,26,2,5,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,1230,,,,,,,,746,,,128,,,42
+NID December 2026,KHYBER,JAMRUD,GHUNDI B,AC3,1,Risk Reduction,,,COMNet,,,,,,,38,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,270,,,46
+NID December 2026,PESHAWAR,SHAH ALAM,KAFOOR DHERI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,41,21,1,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,,,,,,,,,,14,,,,,,,2,,,,,,,,,,,,,,,160,,,77
+NID December 2026,KHYBER,JAMRUD,ALI MASJID B,AC3,1,Risk Reduction,,,COMNet,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,210,,,16
+NID December 2026,PESHAWAR,SHAH ALAM,NAHAQI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,45,14,2,,,,,,,,,,,,,,,,,,,,,,,,,11,,,2,,,,,,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,577,,,386
+NID December 2026,PESHAWAR,SMT,WAZIR BAGH,AC1,1,Outbreak Districts,,,COMNet,,,,,,,26,34,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,,,,,65,,,,,,,,,,,50,,,,,,,,20,,,140,,,68
+NID December 2026,KHYBER,LANDI KOTAL,LOE SHALMAN B,AC3,1,Risk Reduction,,,COMNet,,,,,,,7,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,152,,,8
+NID December 2026,KHYBER,LANDI KOTAL,SULTAN KHEL B,AC3,1,Risk Reduction,,,COMNet,,,,,,,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,302,,,34
+NID December 2026,KHYBER,LANDI KOTAL,MIRDAD KHEL,AC3,1,Risk Reduction,,,COMNet,,,,,,,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,250,,,13
+NID December 2026,KHYBER,LANDI KOTAL,SHEIKHMAL KHEL,AC3,1,Risk Reduction,,,COMNet,,,,,,,6,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,2,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,298,,,12
+NID December 2026,KHYBER,LANDI KOTAL,KAM SHALMAN,AC3,1,Risk Reduction,,,COMNet,,,,,,,5,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,153,,,11
+NID December 2026,KHYBER,LANDI KOTAL,LOE SHALMAN A,AC3,1,Risk Reduction,,,COMNet,,,,,,,20,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,156,,,21
+NID December 2026,KHYBER,JAMRUD,ALI MASJID A,AC3,1,Risk Reduction,,,COMNet,,,,,,,17,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,182,,,23
+NID December 2026,KHYBER,LANDI KOTAL,SULTAN KHEL A,AC3,1,Risk Reduction,,,COMNet,,,,,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,175,,,10
+NID December 2026,KHYBER,JAMRUD,SHAH KAS A,AC3,1,Risk Reduction,,,COMNet,,,,,,,36,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,206,,,39
+NID December 2026,KHYBER,BARA,SRA CHEENA,AC3,1,Risk Reduction,,,COMNet,,,,,,,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,492,,,30
+NID December 2026,KHYBER,BARA,FORT SLOPE,AC3,1,Risk Reduction,,,COMNet,,,,,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,194,,,46
+NID December 2026,KHYBER,BARA,JANBAZ A,AC3,1,Risk Reduction,,,COMNet,,,,,,,88,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,388,,,100
+NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR A,AC3,1,Risk Reduction,,,COMNet,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,176,,,2
+NID December 2026,KHYBER,LANDI KOTAL,TIRAH BAZAR B,AC3,1,Risk Reduction,,,COMNet,,,,,,,6,,5,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,177,,,16
+NID December 2026,KHYBER,JAMRUD,SHAH KAS B,AC3,1,Risk Reduction,,,COMNet,,,,,,,69,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,,,,,,,1,,,,,,,,,,,,,,,337,,,90
+NID December 2026,KHYBER,JAMRUD,SUR KAMAR,AC3,1,Risk Reduction,,,COMNet,,,,,,,37,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,188,,,41
+NID December 2026,KHYBER,LANDI KOTAL,KARAMNA,AC3,1,Risk Reduction,,,COMNet,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,124,,,12
+NID December 2026,KHYBER,BARA,AJAB TALAB,AC3,1,Risk Reduction,,,COMNet,,,,,,,103,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,393,,,126
+NID December 2026,PESHAWAR,CITY,JEHANGIR PURA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,2,10,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,277,,,13
+NID December 2026,PESHAWAR,CITY,KAKSHAL,AC1,1,Outbreak Districts,,,COMNet,,,,,,,80,9,2,,,,,,,,,,,,,,,,,,,,,,,,,4,,,1,,,,,5,,,,,,,13,,,,,,,,,,,235,,,,,,,,21,,,203,,,99
+NID December 2026,PESHAWAR,SADDAR,MERA SUREZAI PAYAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,74,23,1,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,,,,,,,65,,,,,,,,,,,,,,,,,,,,,,164,,,71
+NID December 2026,PESHAWAR,SHAH ALAM,DAG,AC1,1,Outbreak Districts,,,COMNet,,,,,,,49,7,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,255,,,68
+NID December 2026,PESHAWAR,SHAH ALAM,KHAZANA,AC1,1,Outbreak Districts,Khazana AR Camp,Camp With In UC,COMNet,,,,,,,89,13,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,,,,,,,43,,,,,,,,,,,79,,,,,,,,57,,,593,,,113
+NID December 2026,PESHAWAR,SHAH ALAM,PANAM DHERI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,46,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,,,,,,,,,,,,,,,,,,,,267,,,76
+NID December 2026,PESHAWAR,SHAH ALAM,SAEEDABAD,AC1,1,Outbreak Districts,Adezai AR Camp,Camp With In UC,COMNet,,,,,,,36,2,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,199,,,,,,,,90,,,231,,,43
+NID December 2026,PESHAWAR,SHAH ALAM,TUKHTABAD,AC1,1,Outbreak Districts,,,COMNet,,,,,,,35,7,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,2,,31,,,,,,,12,,,,,,,3,,,,187,,,,,,,,78,,,107,,,54
+NID December 2026,PESHAWAR,SMT,NOTHIA QADEEM,AC1,1,Outbreak Districts,,,COMNet,,,,,,,44,15,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,,,,,,,7,,,,,,,,,,,315,,,,,,,,42,,,157,,,65
+NID December 2026,PESHAWAR,CITY,KARIM PURA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,21,2,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,3,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,97,,,38
+NID December 2026,PESHAWAR,CITY,PAWAKA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,52,19,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,11,,,,,,,1,,,,2879,,,,,,,,747,,,289,,,84
+NID December 2026,PESHAWAR,CITY,SIKANDAR TOWN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,15,1,2,,,,,,,,,,,,,,,,,,,,,,,,,161,,,16,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,,,135
+NID December 2026,KHYBER,JAMRUD,MIA MORCHA,AC3,1,Risk Reduction,,,COMNet,,,,,,,7,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,86,,,13
+NID December 2026,PESHAWAR,MATTANI,MASHOGAGAR,AC1,1,Outbreak Districts,Zungli AR Camp,Camp With In UC,COMNet,,,,,,,117,19,2,,,,,,,,,,,,,,,,,,,,,,,,,6,,,4,,,4,,,,,,,,,56,,,,,,,1,,,,,,,,,1,,,,,,421,,,152
+NID December 2026,PESHAWAR,MATTANI,SULEMAN KHEIL,AC1,1,Outbreak Districts,,,COMNet,,,,,,,50,24,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,3,,,,,,,,,22,,,,,,,,,,,608,,,,,,,,454,,,242,,,93
+NID December 2026,PESHAWAR,CITY,LAHORI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,19,4,2,,,,,,,,,,,,,,,,,,,,,,,,,16,,,1,,,,,,,,,,,,2,,,,,,,,,,,228,,,,,,,,55,,,83,,,43
+NID December 2026,KHYBER,BARA,NOGAZI BABA,AC3,1,Risk Reduction,,,COMNet,,,,,,,59,1,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,204,,,109
+NID December 2026,PESHAWAR,CITY,KHALSA 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,142,13,12,,,,,,,,,,,,,,,,,,,,,,,,,24,,,6,,,9,,28,,,,,,,54,,,,,,,,,,,,,,,,,,,,,,584,,,229
+NID December 2026,PESHAWAR,SHAH ALAM,BUDHNI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,21,13,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,3,,,,,,,2,,,,1404,,,,,,,,554,,,138,,,47
+NID December 2026,PESHAWAR,SADDAR,URMAR MIANA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,355,,,24
+NID December 2026,PESHAWAR,SHAH ALAM,WADPAGA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,43,27,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,,,,10,,,,,,,3,,,,1590,,,,,,,,720,,,252,,,88
+NID December 2026,KHYBER,JAMRUD,NEW ABADI,AC3,1,Risk Reduction,,,COMNet,,,,,,,68,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,,,,,2,,,,,,,,,,,,,,,362,,,78
+NID December 2026,PESHAWAR,CITY,GULBAHAR,AC1,1,Outbreak Districts,,,COMNet,,,,,,,9,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,3
+NID December 2026,PESHAWAR,CITY,PALOSI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,84,26,2,,,,,,,,,,,,,,,,,,,,,,,,,58,,,4,,,3,,4,,,,,,,4,,,,,,,1,,,,,,,,,,,,,,,356,,,208
+NID December 2026,PESHAWAR,SMT,SHEIKH JUNAID ABAD,AC1,1,Outbreak Districts,,,COMNet,,,,,,,23,9,7,,,,,,,,,,,,,,,,,,,,,,,,,54,,,1,,,,,,,,,,,,7,,,,,,,3,,,,1197,,,,,,,,232,,,206,,,56
+NID December 2026,KHYBER,BARA,JANBAZ B,AC3,1,Risk Reduction,,,COMNet,,,,,,,77,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,281,,,92
+NID December 2026,PESHAWAR,CITY,GUNJ,AC1,1,Outbreak Districts,,,COMNet,,,,,,,4,12,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,4,,,1,,1,,,,,,,2,,,,,,,2,,,,338,,,,,,,,54,,,137,,,32
+NID December 2026,PESHAWAR,CITY,SHAHI BAGH,AC1,1,Outbreak Districts,,,COMNet,,,,,,,11,10,,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,1,,,,,,,,,,,1466,,,,,,,,379,,,145,,,26
+NID December 2026,PESHAWAR,SADDAR,BADABER MARYAMZAI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,27,19,,,,,,,,,,,,,,,,,,,,,,,,,,6,,,2,,,5,,,,,,,,,1,,,,,,,2,,,,,,,,,,,,,,,168,,,58
+NID December 2026,PESHAWAR,SADDAR,CHAMKANI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,105,38,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,21,,,,,,,,,,,2871,,,,,,,,784,,,387,,,80
+NID December 2026,PESHAWAR,SADDAR,URMAR BALA,AC1,1,Outbreak Districts,"Miskeen AR Camp, Maulvi Khalis AR Camp, Nusrat Maina AR Camp and Baghbanan AR Camp",Camp With In UC,COMNet,,,,,,,97,9,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,55,,,,,,,,,,,1144,,,,,,,,722,,,270,,,52
+NID December 2026,PESHAWAR,SHAH ALAM,GULBELA,AC1,1,Outbreak Districts,Naguman AR Camp,Camp With In UC,COMNet,,,,,,,26,,4,,,,,,,,,,,,,,,,,,,,,,,,,97,,,,,,,,,,,,,,,12,,,,,,,1,,,,643,,,,,,,,327,,,343,,,133
+NID December 2026,PESHAWAR,SMT,AKHOON ABAD,AC1,1,Outbreak Districts,,,COMNet,,,,,,,26,26,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,35,,,,,,,,,,,730,,,,,,,,114,,,284,,,55
+NID December 2026,PESHAWAR,SHAH ALAM,PAJAGI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,82,46,9,,,,,,,,,,,,,,,,,,,,,,,,,10,,,,,,9,,,,,,,,,79,,,,,,,,,,,995,,,,,,,,513,,,439,,,176
+NID December 2026,PESHAWAR,SMT,HAZARKHWANI 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,84,60,9,,,,,,,,,,,,,,,,,,,,,,,,,19,,,7,,,1,,,,,,,,,44,,,,,,,4,,,,906,,,,,,,,200,,,480,,,185
+NID December 2026,PESHAWAR,SMT,YAKATOOT 3,AC1,1,Outbreak Districts,,,COMNet,,,,,,,92,15,10,,,,,,,,,,,,,,,,,,,,,,,,,2,,,1,,,14,,,,,,,,,81,,,,,,,,,,,123,,,,,,,,37,,,199,,,142
+NID December 2026,PESHAWAR,SMT,KAKSHAL 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,25,6,3,,,,,,,,,,,,,,,,,,,,,,,,,23,,,,,,,,,,,,,,,4,,,,,,,1,,,,156,,,,,,,,25,,,161,,,36
+NID December 2026,PESHAWAR,SMT,NOTHIA JADEED,AC1,1,Outbreak Districts,,,COMNet,,,,,,,77,49,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,3,,,,,,,,,92,,,,,,,1,,,,,,,,,,,,,,,713,,,130
+NID December 2026,PESHAWAR,SHAH ALAM,PAKHA GHULAM,AC1,1,Outbreak Districts,,,COMNet,,,,,,,88,5,,,,,,,,,,,,,,,,,,,,,,,,,,14,,,10,,,,,,,,,,,,29,,,,,,,,,,,,,,,,,,,,,,896,,,114
+NID December 2026,PESHAWAR,CITY,HASAN GARHI 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,93,21,6,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,52,,,,,,,1,,,,,,,,,,,,,,,539,,,131
+NID December 2026,PESHAWAR,CITY,MEHAL TERAI 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,48,16,1,,,,,,,,,,,,,,,,,,,,,,,,,51,,,5,,,,,,,,,,,,19,,,,,,,,,,,,,,,,,,,,,,629,,,273
+NID December 2026,KHYBER,JAMRUD,TIDI BAZAR,AC3,1,Risk Reduction,,,COMNet,,,,,,,32,7,1,,,,,,,,,,,,,,,,,,,,,,,,,1,,,9,,,6,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,325,,,57
+NID December 2026,PESHAWAR,CITY,TEHKAL BALA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,70,19,10,,,,,,,,,,,,,,,,,,,,,,,,,3,,,17,,,1,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,306,,,88
+NID December 2026,PESHAWAR,CITY,UNIVERSITY TOWN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,38,8,4,,,,,,,,,,,,,,,,,,,,,,,,,97,,,10,,,3,,17,,,,,,,23,,,,,,,,,,,202,,,,,,,,15,,,817,,,184
+NID December 2026,PESHAWAR,MATTANI,SHEIKH MOHAMMADI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,66,60,2,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,2,,,,,,,,,14,,,,,,,,,,,523,,,,,,,,219,,,273,,,194
+NID December 2026,PESHAWAR,SADDAR,ADEZAI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,49,8,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,21,,,,,,,,,,,,,,,,,,,,,,252,,,65
+NID December 2026,PESHAWAR,SADDAR,AZAKHEL TELABAND,AC1,1,Outbreak Districts,,,COMNet,,,,,,,72,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,,,,2,,,,,,,,,,,107,,,,,,,,95,,,179,,,82
+NID December 2026,PESHAWAR,SADDAR,MERA KACHORI,AC1,1,Outbreak Districts,Mera Kachori AR Camp,Camp With In UC,COMNet,,,,,,,99,49,7,,,,,,,,,,,,,,,,,,,,,,,,,6,,,9,,,,,,,,,,,,71,,,,,,,,,,,,,,,,,,,,,,558,,,153
+NID December 2026,KHYBER,BARA,MANDI KAS,AC3,1,Risk Reduction,,,COMNet,,,,,,,92,11,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,2,,,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,547,,,139
+NID December 2026,PESHAWAR,SMT,SHAHEEN MUSLIM TWN2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,34,1,1,,,,,,,,,,,,,,,,,,,,,,,,,5,,,1,,,1,,,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,174,,,45
+NID December 2026,PESHAWAR,CITY,SHAHEEN TOWN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,18,7,4,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,3,,,,,,,,,10,,,,,,,,,,,864,,,,,,,,128,,,224,,,38
+NID December 2026,PESHAWAR,CITY,SUFAID DHERI,AC1,1,Outbreak Districts,Sufaid Dheri,Camp With In UC,COMNet,,,,,,,131,11,7,,,,,,,,,,,,,,,,,,,,,,,,,30,,,5,,,9,,72,,,,,,,55,,,,,,,1,,,,,,,,,,,,,,,508,,,262
+NID December 2026,KHYBER,BARA,MILWARD B,AC3,1,Risk Reduction,,,COMNet,,,,,,,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,193,,,57
+NID December 2026,PESHAWAR,CITY,TEHKAL PAYAN 2 IRRIG,AC1,1,Outbreak Districts,Kababian AR Camp,Camp With In UC,COMNet,,,,,,,54,17,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,,,8,,,,,,,,,42,,,,,,,2,,,,368,,,,,,,,86,,,328,,,133
+NID December 2026,KHYBER,BARA,MASTAK,AC3,1,Risk Reduction,,,COMNet,,,,,,,62,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,234,,,68
+NID December 2026,PESHAWAR,SADDAR,BADABER HUREZAI,AC1,1,Outbreak Districts,Badaber AR Camp,Camp With In UC,COMNet,,,,,,,30,23,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,17,,,,,,,8,,,,,,,,,,,,,,,111,,,33
+NID December 2026,KHYBER,BARA,ABDULLAH JAN,AC3,1,Risk Reduction,,,COMNet,,,,,,,54,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,251,,,54
+NID December 2026,PESHAWAR,SHAH ALAM,JOGANI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,11,7,2,,,,,,,,,,,,,,,,,,,,,,,,,5,,,2,,,4,,9,,,,,,,3,,,,,,,,,,,932,,,,,,,,401,,,211,,,44
+NID December 2026,PESHAWAR,CITY,ANDERSHEHER,AC1,1,Outbreak Districts,,,COMNet,,,,,,,4,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,1289,,,,,,,,174,,,50,,,3
+NID December 2026,PESHAWAR,SHAH ALAM,CHAGARMATI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,31,5,2,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,103,,,37
+NID December 2026,PESHAWAR,SHAH ALAM,SHAHI BALA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,102,162,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,17,,,,,,,5,,,,,,,,,,,,,,,376,,,119
+NID December 2026,PESHAWAR,SMT,DERI BAGHBANAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,25,14,2,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,3,,,,,,,,,7,,,,,,,2,,,,203,,,,,,,,71,,,238,,,53
+NID December 2026,PESHAWAR,SMT,SHAHEEN MUSLIM TWN1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,112,31,3,,,,,,,,,,,,,,,,,,,,,,,,,38,,,,,,2,,,,,,,,,44,,,,,,,1,,,,,,,,,,,,,,,629,,,181
+NID December 2026,KHYBER,JAMRUD,CHAPARI,AC3,1,Risk Reduction,,,COMNet,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,70,,,13
+NID December 2026,PESHAWAR,SHAH ALAM,LALA KALAY,AC1,1,Outbreak Districts,,,COMNet,,,,,,,37,11,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,8,,,,,,,22,,,,,,,1,,,,1839,,,,,,,,752,,,217,,,46
+NID December 2026,PESHAWAR,CITY,HAYAT ABAD 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,128,49,1,,,,,,,,,,,,,,,,,,,,,,,,,66,,,,,,8,,30,,,,,,,76,,,,,,,,,,,7837,,,,,,,,220,,,462,,,164
+NID December 2026,PESHAWAR,CITY,KHALSA 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,44,16,7,,,,,,,,,,,,,,,,,,,,,,,,,17,,,,,,,,,,,,,,,4,,,,,,,,,,,2850,,,,,,,,717,,,431,,,113
+NID December 2026,PESHAWAR,MATTANI,MATTANI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,58,14,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,32,,,,,,,1,,,,835,,,,,,,,725,,,277,,,84
+NID December 2026,PESHAWAR,CITY,MALAKANDHER,AC1,1,Outbreak Districts,,,COMNet,,,,,,,103,15,,,,,,,,,,,,,,,,,,,,,,,,,,10,,,2,,,,,,,,,,,,,,,,,,,2,,,,1132,,,,,,,,816,,,278,,,129
+NID December 2026,PESHAWAR,CITY,MEHAL TERAI 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,76,19,19,,,,,,,,,,,,,,,,,,,,,,,,,33,,,,,,11,,45,,,,,,,23,,,,,,,7,,,,,,,,,,,,,,,1006,,,502
+NID December 2026,PESHAWAR,CITY,CANTT WARD 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,25,,9,,,,,,,,,,,,,,,,,,,,,,,,,8,,,1,,,4,,,,,,,,,,,,,,,,,,,,706,,,,,,,,334,,,139,,,56
+NID December 2026,PESHAWAR,CITY,CANTT WARD 4,AC1,1,Outbreak Districts,,,COMNet,,,,,,,7,5,5,,,,,,,,,,,,,,,,,,,,,,,,,9,,,,,,4,,,,,,,,,,,,,,,,1,,,,828,,,,,,,,344,,,128,,,26
+NID December 2026,PESHAWAR,SMT,CANTT WARD 5,AC1,1,Outbreak Districts,,,COMNet,,,,,,,12,3,,,,,,,,,,,,,,,,,,,,,,,,,,16,,,9,,,5,,,,,,,,,,,,,,,,,,,,110,,,,,,,,12,,,175,,,51
+NID December 2026,PESHAWAR,SADDAR,SHERAKERA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,25,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,,,,,,,,,,,,,,,,,,,,,,126,,,56
+NID December 2026,PESHAWAR,SHAH ALAM,KANIZA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,58,23,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,9,,,,,,,13,,,,,,,1,,,,,,,,,,,,,,,244,,,130
+NID December 2026,PESHAWAR,SHAH ALAM,MATHRA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,100,15,8,,,,,,,,,,,,,,,,,,,,,,,,,3,,,2,,,3,,,,,,,,,24,,,,,,,5,,,,36,,,,,,,,18,,,509,,,200
+NID December 2026,PESHAWAR,SADDAR,MUSAZAI,AC1,1,Outbreak Districts,Zindai AR Camp,Camp With In UC,COMNet,,,,,,,62,18,2,,,,,,,,,,,,,,,,,,,,,,,,,7,,,9,,,2,,,,,,,,,21,,,,,,,1,,,,1106,,,,,,,,532,,,411,,,162
+NID December 2026,PESHAWAR,MATTANI,SHEIKHAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,78,10,1,,,,,,,,,,,,,,,,,,,,,,,,,5,,,,,,,,2,,,,,,,29,,,,,,,,,,,549,,,,,,,,390,,,355,,,203
+NID December 2026,PESHAWAR,MATTANI,SARBAND,AC1,1,Outbreak Districts,,,COMNet,,,,,,,105,43,4,,,,,,,,,,,,,,,,,,,,,,,,,10,,,4,,,9,,,,,,,,,85,,,,,,,3,,,,,,,,,,,,,,,585,,,203
+NID December 2026,PESHAWAR,SMT,HAZARKHWANI 2,AC1,1,Outbreak Districts,,,COMNet,,,,,,,175,32,8,,,,,,,,,,,,,,,,,,,,,,,,,8,,,5,,,10,,,,,,,,,71,,,,,,,3,,,,,,,,,,,,,,,842,,,528
+NID December 2026,PESHAWAR,CITY,ASIA DABGARI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,21,6,3,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,5,,25,,,,,,,21,,,,,,,1,,,,447,,,,,,,,58,,,195,,,50
+NID December 2026,PESHAWAR,CITY,FAQIR ABAD,AC1,1,Outbreak Districts,,,COMNet,,,,,,,20,7,4,,,,,,,,,,,,,,,,,,,,,,,,,16,,,,,,,,1,,,,,,,12,,,,,,,,,,,1295,,,,,,,,592,,,253,,,67
+NID December 2026,PESHAWAR,CITY,HASAN GARHI 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,96,51,9,,,,,,,,,,,,,,,,,,,,,,,,,21,,,3,,,2,,,,,,,,,85,,,,,,,,,,,2404,,,,,,,,846,,,583,,,224
+NID December 2026,PESHAWAR,CITY,TEHKAL PAYAN,AC1,1,Outbreak Districts,,,COMNet,,,,,,,113,57,1,,,,,,,,,,,,,,,,,,,,,,,,,10,,,5,,,18,,3,,,,,,,13,,,,,,,,,,,,,,,,,,,,,,400,,,159
+NID December 2026,PESHAWAR,MATTANI,ACHINI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,143,33,11,,,,,,,,,,,,,,,,,,,,,,,,,11,,,,,,7,,18,,,,,,,79,,,,,,,5,,,,2041,,,,,,,,707,,,710,,,331
+NID December 2026,PESHAWAR,MATTANI,BAZID KHEL,AC1,1,Outbreak Districts,,,COMNet,,,,,,,76,25,5,,,,,,,,,,,,,,,,,,,,,,,,,6,,,,,,7,,20,,,,,,,,,,,,,,4,,,,291,,,,,,,,207,,,624,,,274
+NID December 2026,PESHAWAR,MATTANI,PISHTAKHARA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,117,19,6,,,,,,,,,,,,,,,,,,,,,,,,,26,,,2,,,10,,,,,,,,,60,,,,,,,5,,,,2029,,,,,,,,890,,,855,,,391
+NID December 2026,PESHAWAR,SADDAR,MARYAM ZAI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,27,12,1,,,,,,,,,,,,,,,,,,,,,,,,,5,,,1,,,1,,,,,,,,,2,,,,,,,1,,,,477,,,,,,,,520,,,210,,,103
+NID December 2026,PESHAWAR,SADDAR,SUREZAI BALA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,20,24,,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,1,,,,55,,,,,,,,92,,,121,,,42
+NID December 2026,PESHAWAR,SHAH ALAM,HARYANA PAYAN,AC1,1,Outbreak Districts,Khurasan AR Camp,Camp With In UC,COMNet,,,,,,,63,13,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,,,,,,,,,23,,,,,,,4,,,,1981,,,,,,,,696,,,444,,,138
+NID December 2026,PESHAWAR,SHAH ALAM,KANKOLA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,68,25,5,,,,,,,,,,,,,,,,,,,,,,,,,8,,,,,,2,,,,,,,,,28,,,,,,,,,,,,,,,,,,,,,,321,,,110
+NID December 2026,PESHAWAR,SHAH ALAM,LARAMA,AC1,1,Outbreak Districts,,,COMNet,,,,,,,78,11,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,2,,,,,,,,,,,,662,,,,,,,1,,,,1126,,,,,,,,686,,,309,,,118
+NID December 2026,PESHAWAR,SMT,BHANA MARI,AC1,1,Outbreak Districts,,,COMNet,,,,,,,27,8,1,,,,,,,,,,,,,,,,,,,,,,,,,8,,,1,,,2,,,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,147,,,56
+NID December 2026,PESHAWAR,SMT,DEH BAHADAR,AC1,1,Outbreak Districts,,,COMNet,,,,,,,107,29,5,,,,,,,,,,,,,,,,,,,,,,,,,122,,,11,,,1,,,,,,,,,25,,,,,,,,,,,,,,,,,,,,,,1042,,,383
+NID December 2026,PESHAWAR,SMT,LANDI ARBAB,AC1,1,Outbreak Districts,,,COMNet,,,,,,,50,41,1,,,,,,,,,,,,,,,,,,,,,,,,,1,,,,,,8,,,,,,,,,23,,,,,,,,,,,,,,,,,,,,,,443,,,144
+NID December 2026,PESHAWAR,SMT,YAKATOOT 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,63,55,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,,,,,,,,,63,,,,,,,,,,,,,,,,,,,,,,169,,,157
+NID December 2026,PESHAWAR,CITY,HAYAT ABAD 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,59,10,18,,,,,,,,,,,,,,,,,,,,,,,,,151,,,6,,,6,,,,,,,,,35,,,,,,,1,,,,,,,,,,,,,,,1254,,,447
+NID December 2026,PESHAWAR,CITY,CANTT WARD 1,AC1,1,Outbreak Districts,,,COMNet,,,,,,,7,3,,,,,,,,,,,,,,,,,,,,,,,,,,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,185,,,40
+NID December 2026,PESHAWAR,CITY,CANTT WARD 3,AC1,1,Outbreak Districts,,,COMNet,,,,,,,5,,2,,,,,,,,,,,,,,,,,,,,,,,,,14,,,4,,,6,,,,,,,,,,,,,,,,,,,,1132,,,,,,,,168,,,95,,,31
+NID December 2026,MOHMAND,EKKAGHUND,EKKAGHUND,,2,Outbreak Districts,AR CAMP,Camp With In UC,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,,,4
+NID December 2026,MOHMAND,KHAWEZAI,JUMA KHEL,,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20,,,4
+NID December 2026,MOHMAND,HALEEMZAI,KASSI,,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,24
+NID December 2026,MOHMAND,HALEEMZAI,GHALLANAI,,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,30,,,6
 NID FEB 2026,KHYBER,TIRAH MAIDAN,NULL,LO3,,,,,,,,,,,,,,,,,,248,,,,,,,311,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID FEB 2026,KHYBER,BARA,GANDAO,,1,Risk Reduction,,,COMNet,,,,,,,,,,,34,,,,,,,94,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID FEB 2026,KHYBER,BARA,JANBAZ B,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -11040,14 +11341,14 @@ SNID November 2026,PESHAWAR,CITY,HAYAT ABAD 2,LO2,1,Outbreak Districts,,,COMNet,
 NID December 2026,KHYBER,BARA,JANBAZ B,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,8,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,JANBAZ B,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,8,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,JANBAZ B,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,6,,,,,,,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-NID December 2026,KHYBER,BARA,MASTAK,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,8,,,,,,,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,BARA,MASTAK,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,20,,,,,,,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,MASTAK,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,MASTAK,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,MASTAK,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,MASTAK,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-NID December 2026,KHYBER,BARA,MILWARD A,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,,,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-NID December 2026,KHYBER,BARA,MILWARD A,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,8,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-NID December 2026,KHYBER,BARA,MILWARD A,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,3,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,BARA,MILWARD A,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,36,,,,,,,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,BARA,MILWARD A,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,16,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,BARA,MILWARD A,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,7,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,KHYBER,BARA,TAUDA CHEENA,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,34,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,MOHMAND,AMBAR,CHARGOLAI,LO1,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,203,87,,,,,,203,87,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,MOHMAND,AMBAR,CHARGOLAI,LO2,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,27,,,,,,,28,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -11070,17 +11371,25 @@ NID December 2026,MOHMAND,BAIZAI,WARSAK,LO1,2,Outbreak Districts,,,COMNet,,,,,,,
 NID December 2026,MOHMAND,BAIZAI,WARSAK,LO2,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,101,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,MOHMAND,BAIZAI,WARSAK,LO3,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,,,,,,,,82,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NID December 2026,MOHMAND,KHAWEZAI,KHADI KHEL,LO3,2,Outbreak Districts,,,COMNet,,,,,,,,,,,,,15,,,,,,,49,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-NID December 2026,KHYBER,TIRAH MAIDAN,QAMBAR KHEL B TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,32,,,,,,,510,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,TIRAH MAIDAN,NAKAY,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,258,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,TIRAH MAIDAN,NAKAY,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,TIRAH MAIDAN,QAMBAR KHEL B TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,36,,,,,,,510,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,TIRAH MAIDAN,ZAKHAKHEL TIRAH,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,1106,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NID December 2026,KHYBER,TIRAH MAIDAN,ZAKHAKHEL TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,9,,,,,,,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,9,,,,,,,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,JANBAZ B,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,5,,,,,,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,5,,,,,,,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,9,,,,,,,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,5,,,,,,,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MASTAK,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,4,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,2,,,,,,,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,,,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,13,,,,,,,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,LO4,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,18,,,,,,,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,MILWARD A,,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,15,,,,,,,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Ext. Age Peshawar/Khyber Dec 26,KHYBER,BARA,TAUDA CHEENA,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,QAMBAR KHEL B TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,22,,,,,,,530,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,NAKAY,LO1,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,186,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,NAKAY,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,QAMBAR KHEL B TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,25,,,,,,,530,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,ZAKHAKHEL TIRAH,LO2,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,991,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ext. Age Peshawar/Khyber Dec 26,KHYBER,TIRAH MAIDAN,ZAKHAKHEL TIRAH,LO3,1,Risk Reduction,,,COMNet,,,,,,,,,,,,,,,,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
