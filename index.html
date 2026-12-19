@@ -338,14 +338,18 @@ function pgCovIntel(r){
   if((pm.rg||0)>=0.3)acts.push("Re-check recall in the clusters where children were missed.");
   if((pm.cg||0)>=0.3)acts.push("Review HH coverage gaps with the team in this council.");
   if(!acts.length)acts.push("No priority action from the current data.");
+  const icmPM=icmAgg(icmRows({camp,geo:"noUC"}),ucKey).get(ucNow)||{};
+  const ncl=+icmPM.clusters||0;
+  const adq=(ncl<5?`<p style="font-size:13px;margin:0 0 8px;color:#b45309"><b>Monitoring too small to judge:</b> ${ncl} cluster${ncl===1?"":"s"} checked this round (fewer than 5). Scores here are provisional.</p>`:`<p class="muted" style="font-size:12px;margin:0 0 8px">${ncl} ICM clusters checked this round.</p>`)+
+    `<p class="muted" style="font-size:12px;margin:0 0 8px">Recorded zero-dose children are not necessarily still unvaccinated: a rise can also reflect better identification.</p>`;
   const profHTML=ucNow?`<div class="card lift"><div class="card-h"><div><h3>Council profile \u2014 ${esc(pname)}</h3><p>${esc(tc(ucNow.split("|")[0]))} \u00b7 ${esc(shortCamp(camp))} \u00b7 ${esc(icls(pm.score))}</p></div></div>`+
     `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px">`+
     `<div><span class="muted" style="font-size:12px">Risk score</span><br><b style="font-size:20px;color:${icol(pm.score)}">${pm.score==null?"\u2013":pm.score}</b></div>`+
     `<div><span class="muted" style="font-size:12px">Data confidence</span><br><b style="font-size:20px">${Math.round((pm.conf||0)*100)}%</b></div>`+
     `<div><span class="muted" style="font-size:12px">Still missed</span><br><b style="font-size:20px">${inum(pm.still||0)}</b></div>`+
-    `<div><span class="muted" style="font-size:12px">Zero dose</span><br><b style="font-size:20px">${inum(pm.zerod||0)}</b></div>`+
+    `<div><span class="muted" style="font-size:12px">Recorded zero dose</span><br><b style="font-size:20px">${inum(pm.zerod||0)}</b></div>`+
     `<div><span class="muted" style="font-size:12px">HH coverage</span><br><b style="font-size:20px">${ipct(pm.hhcovPct)}</b></div></div>`+
-    `<p class="muted" style="font-size:12px;margin:0 0 6px">Risk factors, 0\u2013100 (a missing indicator is left out, never counted as zero)</p>`+
+    adq+`<p class="muted" style="font-size:12px;margin:0 0 6px">Risk factors, 0\u2013100 (a missing indicator is left out, never counted as zero)</p>`+
     fac.map(([l,v])=>`<div class="ibar"><span>${l}</span><div class="ibt"><i style="width:${v==null?0:Math.round(v*100)}%;background:${v==null?"transparent":icol(v*100)}"></i></div><b>${v==null?"no data":Math.round(v*100)}</b></div>`).join("")+
     `<p style="margin:12px 0 4px"><b>Recommended field action</b></p>`+acts.map(a=>`<div style="font-size:13px;padding:2px 0">\u2022 ${esc(a)}</div>`).join("")+`</div>`:"";
   const fnd=[];
