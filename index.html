@@ -205,7 +205,7 @@ function intelMetrics(camp){
     const parts=[[INTEL_W.m,icap(c.msTar,INTEL_CAP.m)],[INTEL_W.z,icap(zdT,INTEL_CAP.z)],[INTEL_W.f,icap(fnd,INTEL_CAP.f)],[INTEL_W.i,icap(rg,INTEL_CAP.i)],[INTEL_W.c,icap(cg,INTEL_CAP.c)]].filter(p=>p[1]!=null);
     const ws=parts.reduce((a,p)=>a+p[0],0);
     const score=ws?Math.round(parts.reduce((a,p)=>a+p[0]*p[1],0)/ws*100):null;
-    out.set(k,{...c,score,cls:icls(score),zdT,fnd,rg,cg});
+    out.set(k,{...c,score,cls:icls(score),zdT,fnd,rg,cg,conf:parts.length/5});
   }
   intelCache.set(ik,out);
   return out;
@@ -312,7 +312,7 @@ function pgCovIntel(r){
   const def=L[INTEL.layer],mp=new Map(rows.map(x=>[x._k,x]));
   const d=mapSVG(mp,def,{});
   const st=intelStyleMap(INTEL.style,d,def,mp,recs,scope);
-  const cols=[{k:"name",t:"Union council",l:1},{k:"score",t:"Risk score",fn:c=>`<b style="color:${icol(c.score)}">${c.score}</b> <span class="muted">${icls(c.score)}</span>`},{k:"msTar",t:"Missed % of target",fn:c=>ipct(c.msTar)},{k:"zdT",t:"Zero dose % of target",fn:c=>ipct(c.zdT)},{k:"fnd",t:"ICM findings %",fn:c=>ipct(c.fnd)},{k:"hhcovPct",t:"HH coverage",fn:c=>ipct(c.hhcovPct)},{k:"rep",t:"Rounds with ICM findings",fn:c=>`${c.rep} of ${nR}`}];
+  const cols=[{k:"name",t:"Union council",l:1},{k:"score",t:"Risk score",fn:c=>`<b style="color:${icol(c.score)}">${c.score}</b> <span class="muted">${icls(c.score)}</span>`},{k:"msTar",t:"Missed % of target",fn:c=>ipct(c.msTar)},{k:"zdT",t:"Zero dose % of target",fn:c=>ipct(c.zdT)},{k:"fnd",t:"ICM findings %",fn:c=>ipct(c.fnd)},{k:"hhcovPct",t:"HH coverage",fn:c=>ipct(c.hhcovPct)},{k:"conf",t:"Data confidence",fn:c=>Math.round((c.conf||0)*100)+"%"+(c.conf<.8?' <span class="muted">provisional</span>':"")},{k:"rep",t:"Rounds with ICM findings",fn:c=>`${c.rep} of ${nR}`}];
   const hrows=hot.map(x=>({name:x.name,trail:H.last.map(cm=>intelMetrics(cm).get(x._k)?.score)}));
   const hcols=[{k:"name",t:"Union council",l:1},{k:"trail",t:"Risk score by round",fn:c=>c.trail.map(v=>v==null?"\u2013":v).join(" \u2192 ")}];
   const ucNow=scope.has(INTEL.uc)&&cur.has(INTEL.uc)?INTEL.uc:(top[0]?._k||"");
@@ -328,6 +328,41 @@ function pgCovIntel(r){
   const donut=intelDonut([{l:"Still NA",v:naT,c:"#2563eb"},{l:"Still refusals",v:refT,c:"#f59e0b"},{l:"Still leftover",v:loT,c:"#dc2626"}]);
   const tw=h=>`<div style="overflow-x:auto;max-width:100%">${h}</div>`;
   const style=`<style>.igrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin:14px 0}.igrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}@media (max-width:900px){.igrid,.igrid3{grid-template-columns:1fr}}.irk{display:grid;grid-template-columns:22px minmax(0,1fr) 90px 34px;gap:8px;align-items:center;padding:5px 0;font-size:13px}.irn{opacity:.6}.irname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ibt{height:8px;border-radius:4px;background:rgba(127,127,127,.18);overflow:hidden}.ibt i{display:block;height:100%;border-radius:4px}.ibar{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr) 56px;gap:8px;align-items:center;padding:6px 0;font-size:13px}.ibar .ibt{height:12px}.ichips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.ichip{font-size:12px;padding:5px 9px;border-radius:999px;border:1px solid rgba(127,127,127,.35)}.idonut{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.ilg{font-size:13px;margin:4px 0;display:flex;gap:6px;align-items:center}.ilg i{width:10px;height:10px;border-radius:3px;display:inline-block}.imapfade use.u{opacity:.3}.imapleg{font-size:12px;display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}.imapleg i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:4px}</style>`;
+  const pm=cur.get(ucNow)||{};
+  const pname=ucNow?tc(ucNow.split("|")[1]||""):"";
+  const fac=[["Missed children",icap(pm.msTar,INTEL_CAP.m)],["Zero-dose children",icap(pm.zdT,INTEL_CAP.z)],["ICM findings",icap(pm.fnd,INTEL_CAP.f)],["Recall gap",icap(pm.rg,INTEL_CAP.i)],["HH coverage gap",icap(pm.cg,INTEL_CAP.c)]];
+  const acts=[];
+  if((pm.msTar||0)>=0.02)acts.push("Conduct targeted missed-child verification.");
+  if((pm.zdT||0)>=0.02)acts.push("Review the zero-dose line list with the team.");
+  if((pm.fnd||0)>=0.2)acts.push("Investigate recurring ICM findings and arrange a focused supervisory visit.");
+  if((pm.rg||0)>=0.3)acts.push("Re-check recall in the clusters where children were missed.");
+  if((pm.cg||0)>=0.3)acts.push("Review HH coverage gaps with the team in this council.");
+  if(!acts.length)acts.push("No priority action from the current data.");
+  const profHTML=ucNow?`<div class="card lift"><div class="card-h"><div><h3>Council profile \u2014 ${esc(pname)}</h3><p>${esc(tc(ucNow.split("|")[0]))} \u00b7 ${esc(shortCamp(camp))} \u00b7 ${esc(icls(pm.score))}</p></div></div>`+
+    `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px">`+
+    `<div><span class="muted" style="font-size:12px">Risk score</span><br><b style="font-size:20px;color:${icol(pm.score)}">${pm.score==null?"\u2013":pm.score}</b></div>`+
+    `<div><span class="muted" style="font-size:12px">Data confidence</span><br><b style="font-size:20px">${Math.round((pm.conf||0)*100)}%</b></div>`+
+    `<div><span class="muted" style="font-size:12px">Still missed</span><br><b style="font-size:20px">${inum(pm.still||0)}</b></div>`+
+    `<div><span class="muted" style="font-size:12px">Zero dose</span><br><b style="font-size:20px">${inum(pm.zerod||0)}</b></div>`+
+    `<div><span class="muted" style="font-size:12px">HH coverage</span><br><b style="font-size:20px">${ipct(pm.hhcovPct)}</b></div></div>`+
+    `<p class="muted" style="font-size:12px;margin:0 0 6px">Risk factors, 0\u2013100 (a missing indicator is left out, never counted as zero)</p>`+
+    fac.map(([l,v])=>`<div class="ibar"><span>${l}</span><div class="ibt"><i style="width:${v==null?0:Math.round(v*100)}%;background:${v==null?"transparent":icol(v*100)}"></i></div><b>${v==null?"no data":Math.round(v*100)}</b></div>`).join("")+
+    `<p style="margin:12px 0 4px"><b>Recommended field action</b></p>`+acts.map(a=>`<div style="font-size:13px;padding:2px 0">\u2022 ${esc(a)}</div>`).join("")+`</div>`:"";
+  const fnd=[];
+  if(hot.length)fnd.push(["Critical hotspot",`${hot.length} council${hot.length>1?"s":""} High risk in every one of the last three rounds: ${hot.slice(0,4).map(x=>esc(tc(x.name))).join(", ")}${hot.length>4?" and others":""}.`]);
+  if(nR>=2){
+    const pvM=rounds[nR-2];let cz=0,pz=0;
+    for(const k of scope){const a=cur.get(k),b=pvM.get(k);if(a)cz+=+a.zerod||0;if(b)pz+=+b.zerod||0}
+    if(pz>0){const chg=(cz-pz)/pz;fnd.push([chg>0?"Increasing zero-dose burden":"Zero-dose burden down",`Zero-dose children ${chg>=0?"up":"down"} ${Math.abs(Math.round(chg*100))}% compared with ${esc(shortCamp(H.last[nR-2]))}.`])}
+    const pers=rows.filter(x=>x.rep===nR&&x.fnd>0).sort((a,b)=>b.fnd-a.fnd);
+    if(pers.length)fnd.push(["Monitoring concern",`${pers.length} council${pers.length>1?"s":""} reported ICM findings in every one of the last ${nR} rounds, for example ${pers.slice(0,3).map(x=>esc(tc(x.name))).join(", ")}.`]);
+    let best=null;
+    for(const x of rows){const a=pvM.get(x._k);if(a&&a.msTar>0&&x.msTar!=null){const dd=(a.msTar-x.msTar)/a.msTar;if(dd>=.35&&(!best||dd>best.d))best={n:x.name,d:dd}}}
+    if(best)fnd.push(["Positive improvement",`${esc(tc(best.n))} reduced its missed-children share by ${Math.round(best.d*100)}% compared with the previous round.`]);
+  }
+  const findHTML=`<div class="card lift"><div class="card-h"><div><h3>Key intelligence findings</h3><p>Generated automatically from this round and the rounds before it</p></div></div>`+
+    (fnd.length?fnd.map(([t,x])=>`<div style="padding:8px 0;border-top:1px solid rgba(127,127,127,.2)"><b>${esc(t)}</b><div class="muted" style="font-size:13px;margin-top:2px">${x}</div></div>`).join(""):'<p class="muted">No automatic finding for this round.</p>')+`</div>`;
+
   r.innerHTML=`${style}
   <div class="frow" style="justify-content:space-between;align-items:flex-end">
     <div class="fld"><label for="intel-layer">Map layer</label><select id="intel-layer">${lopts}</select></div>
@@ -345,8 +380,10 @@ function pgCovIntel(r){
     <div class="card"><div class="card-h"><div><h3>ICM visits by designation</h3><p>Monitoring records, top 8</p></div></div>${intelBars(desRows)}</div>
     <div class="card"><div class="card-h"><div><h3>ICM findings by distance to nearest cluster</h3><p>Records with a finding, by the distance field (metres)</p></div></div>${intelBars(bandRows)}</div>
   </div>
+  ${findHTML}
   <div class="card lift"><div class="card-h"><div><h3>Highest-risk union councils</h3><p>Top 15 by overall risk score \u00b7 ${esc(shortCamp(camp))}</p></div></div>${tw(tableHTML(cols,top.slice(0,15),{rank:1}))}</div>
   <div class="card lift"><div class="card-h"><div><h3>Hotspots \u2014 High risk in every recent round</h3><p>${esc(histTxt)}</p></div></div>${hrows.length?tw(tableHTML(hcols,hrows,{rank:1})):'<p class="muted">No union council is High risk in all of the last three rounds.</p>'}</div>
+  ${profHTML}
   <div class="card lift"><div class="card-h"><div><h3>One union council across rounds</h3><p>How the score and its parts changed round by round</p></div><div class="fld"><label for="intel-uc">Union council</label><select id="intel-uc">${ucOpts}</select></div></div>${tw(tableHTML(ccols,crow,{}))}</div><div class="card lift"><div class="card-h"><div><h3>Repeated field issues — ${esc(tc(ucNow.split("|")[1]||""))}</h3><p>Clusters with each finding in the last three comparable rounds. Persistent = every round; Increasing = more in the latest round than the first; Improved = fewer in the latest round.</p></div></div>${tw(tableHTML(RI_COLS(H.last),RI_ROWS(H.last,ucNow),{}))}</div>
   <div class="card" style="padding:12px 16px"><details class="defs"><summary>How the risk score is calculated</summary><div class="defs-g">
     <div><b>Overall risk score (0\u2013100)</b><br>Weighted average of five indicators, each scaled to 0\u2013100 against a proposed cap: missed children 25% (cap 5% of NEAP target), zero dose 25% (cap 5% of target), ICM findings 20% (cap: all clusters with a missed area, poorly covered area or fake finger-mark), ICM recall gap 20% (cap 50%), coverage gap 10% (cap 50%). An indicator with no data is left out and the rest are re-weighted.<br><b>Bands (proposed):</b> Low under 25, Moderate 25\u201349, High 50\u201374, Critical 75 and above.</div>
