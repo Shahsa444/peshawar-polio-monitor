@@ -280,6 +280,7 @@ function intelStyleMap(style,d,def,mp,recs,scope){
   }
   return{svg:d.svg,legend:d.legend};
 }
+function RI_LIST(){return[["ma","Missed area"],["pc","Poorly covered area"],["ff","Fake finger-mark"],["nt","No team visited houses"],["tv","Team visited, child missed"]]}function RI_ROWS(last,uc){const rd=last.map(cm=>icmAgg(icmRows({camp:cm,geo:"noUC"}),ucKey).get(uc)||{});return RI_LIST().map(([k,l])=>{const v=rd.map(x=>x[k]||0);const n=v.length;const pat=!n?"None":v.every(x=>x>0)?"Persistent":n>1&&v[n-1]>v[0]?"Increasing":n>1&&v[0]>v[n-1]?"Improved":v.some(x=>x>0)?"Occasional":"None";const o={l:l,pat:pat};v.forEach((x,i)=>o["r"+i]=x);return o})}function RI_COLS(last){return[{k:"l",t:"Finding",l:1},...last.map((cm,i)=>({k:"r"+i,t:shortCamp(cm)})),{k:"pat",t:"Pattern",fn:c=>"<b>"+c.pat+"</b>"}]}
 function pgCovIntel(r){
   const camp=S.cov.camp,H=intelHist(),cur=intelMetrics(camp),scope=new Set(scopeUCs().map(u=>u.key));
   const rounds=H.last.map(intelMetrics),nR=H.last.length;
@@ -346,7 +347,7 @@ function pgCovIntel(r){
   </div>
   <div class="card lift"><div class="card-h"><div><h3>Highest-risk union councils</h3><p>Top 15 by overall risk score \u00b7 ${esc(shortCamp(camp))}</p></div></div>${tw(tableHTML(cols,top.slice(0,15),{rank:1}))}</div>
   <div class="card lift"><div class="card-h"><div><h3>Hotspots \u2014 High risk in every recent round</h3><p>${esc(histTxt)}</p></div></div>${hrows.length?tw(tableHTML(hcols,hrows,{rank:1})):'<p class="muted">No union council is High risk in all of the last three rounds.</p>'}</div>
-  <div class="card lift"><div class="card-h"><div><h3>One union council across rounds</h3><p>How the score and its parts changed round by round</p></div><div class="fld"><label for="intel-uc">Union council</label><select id="intel-uc">${ucOpts}</select></div></div>${tw(tableHTML(ccols,crow,{}))}</div>
+  <div class="card lift"><div class="card-h"><div><h3>One union council across rounds</h3><p>How the score and its parts changed round by round</p></div><div class="fld"><label for="intel-uc">Union council</label><select id="intel-uc">${ucOpts}</select></div></div>${tw(tableHTML(ccols,crow,{}))}</div><div class="card lift"><div class="card-h"><div><h3>Repeated field issues — ${esc(tc(ucNow.split("|")[1]||""))}</h3><p>Clusters with each finding in the last three comparable rounds. Persistent = every round; Increasing = more in the latest round than the first; Improved = fewer in the latest round.</p></div></div>${tw(tableHTML(RI_COLS(H.last),RI_ROWS(H.last,ucNow),{}))}</div>
   <div class="card" style="padding:12px 16px"><details class="defs"><summary>How the risk score is calculated</summary><div class="defs-g">
     <div><b>Overall risk score (0\u2013100)</b><br>Weighted average of five indicators, each scaled to 0\u2013100 against a proposed cap: missed children 25% (cap 5% of NEAP target), zero dose 25% (cap 5% of target), ICM findings 20% (cap: all clusters with a missed area, poorly covered area or fake finger-mark), ICM recall gap 20% (cap 50%), coverage gap 10% (cap 50%). An indicator with no data is left out and the rest are re-weighted.<br><b>Bands (proposed):</b> Low under 25, Moderate 25\u201349, High 50\u201374, Critical 75 and above.</div>
     <div><b>Hotspot</b><br>High risk (score 50 or more) in each of the last three comparable rounds. Ext. Age and special rounds are not used.</div>
