@@ -193,7 +193,8 @@ const icls=s=>s==null?"No data":s>=75?"Critical":s>=50?"High":s>=25?"Moderate":"
 const icol=s=>s==null?"inherit":s>=75?"var(--fail)":s>=50?"#c2410c":s>=25?"#b45309":"var(--pass)";
 const intelCache=new Map();
 function intelMetrics(camp){
-  if(intelCache.has(camp))return intelCache.get(camp);
+  const ik=JSON.stringify([camp,S.geo,S.cov.tier,S.cov.risk,S.cov.days,S.icm.days,S.icm.designation,S.icm.org,S.icm.pop]);
+  if(intelCache.has(ik))return intelCache.get(ik);
   const cov=covAgg(covRows({camp,geo:"noUC"}),ucKey),icm=icmAgg(icmRows({camp,geo:"noUC"}),ucKey),out=new Map();
   for(const[k,c]of cov){
     const ic=icm.get(k)||{},neap=c.neap||0,zd=c.zerod||0,cl=ic.clusters||0;
@@ -206,7 +207,7 @@ function intelMetrics(camp){
     const score=ws?Math.round(parts.reduce((a,p)=>a+p[0]*p[1],0)/ws*100):null;
     out.set(k,{...c,score,cls:icls(score),zdT,fnd,rg,cg});
   }
-  intelCache.set(camp,out);
+  intelCache.set(ik,out);
   return out;
 }
 function intelHist(){
